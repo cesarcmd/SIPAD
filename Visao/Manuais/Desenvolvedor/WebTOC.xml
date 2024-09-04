@@ -1,0 +1,606 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpTOC>
+
+  <HelpTOCNode Id="660067a6-3a09-4372-bf29-b452170afaa3" Title="Negocio.BO" Url="html/8d27a22a-90ce-2174-4c1d-805b461c734f.htm">
+    <HelpTOCNode Id="bf985a27-0761-46ce-b9b6-6c5829e7701a" Title="Criptografar Class" Url="html/6400c81f-ebad-81d8-56fc-a30676cf1845.htm">
+      <HelpTOCNode Title="Criptografar Constructor " Url="html/d98c37c1-3a15-4e28-653e-cef2c94a1254.htm" />
+      <HelpTOCNode Id="135473ff-b43c-4874-b393-a3c50779f7ab" Title="Criptografar Fields" Url="html/b962aa96-467c-4ec0-5714-554b69d6ec1f.htm">
+        <HelpTOCNode Title="_chave Field" Url="html/83671889-f343-6836-b9b2-c2a96cb7bf6a.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="1ef8e712-31a0-45a0-891e-59a0375ae54e" Title="Criptografar Methods" Url="html/9de16092-11c8-7b7c-9eb5-34a123c69859.htm">
+        <HelpTOCNode Title="compararStrings Method " Url="html/29cf85f6-7761-61fc-4cb6-1e331c4c5059.htm" />
+        <HelpTOCNode Id="be980968-4650-484a-98a2-fec67d460098" Title="CriptografaSenha Method " Url="html/69961917-dfce-6938-b99c-3b07cb1711c2.htm">
+          <HelpTOCNode Title="CriptografaSenha Method (String)" Url="html/483d3e61-786f-3059-c38c-fc0076f48491.htm" />
+          <HelpTOCNode Title="CriptografaSenha Method (String, String)" Url="html/8972cb31-a774-0397-8839-88409d1a2c5d.htm" />
+        </HelpTOCNode>
+        <HelpTOCNode Id="5fcfc3cb-979d-42af-a621-a568393b94e1" Title="DescriptografaSenha Method " Url="html/f459085f-f3fc-9a87-c92c-757fb9739e49.htm">
+          <HelpTOCNode Title="DescriptografaSenha Method (String)" Url="html/b5705303-ea94-7d99-f1f0-dfb080c89794.htm" />
+          <HelpTOCNode Title="DescriptografaSenha Method (String, String)" Url="html/f95b5a1e-9d31-8586-a0b3-f9e6d80c8165.htm" />
+        </HelpTOCNode>
+      </HelpTOCNode>
+      <HelpTOCNode Id="def45070-635e-45a8-9557-ac39d408f97e" Title="Criptografar Properties" Url="html/12d04262-a0cf-655c-68ed-dae218a3d762.htm">
+        <HelpTOCNode Title="Chave Property " Url="html/dc0ffd75-0eaf-8a44-5553-f7d718b490d4.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="52999613-3b8d-4e2d-82e5-6a4b6bbf2bcf" Title="DepartamentoBO Class" Url="html/9723a2f4-6d2f-73d7-d541-6fa27f7b77cf.htm">
+      <HelpTOCNode Title="DepartamentoBO Constructor " Url="html/724b01d9-94c3-6ed2-0309-0379d36ac9cd.htm" />
+      <HelpTOCNode Id="b7472ec0-e3e9-45f9-9b2a-db8e4b42ed59" Title="DepartamentoBO Fields" Url="html/a22f05dd-906b-4d9d-f01b-ac72c6d7b70e.htm">
+        <HelpTOCNode Title="lista Field" Url="html/137f7a3b-f608-43bc-c7cd-165247d86398.htm" />
+        <HelpTOCNode Title="objDepartamentoDao Field" Url="html/7287eae3-8c1c-8d67-cf29-af90f0526ec2.htm" />
+        <HelpTOCNode Title="objFuncionarioBO Field" Url="html/3ed5dde0-19ed-bc24-5eeb-dca36a841720.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="51519cd4-8eae-4a25-a447-5ba83a750189" Title="DepartamentoBO Methods" Url="html/1f71d564-1168-e3d8-c83f-65a365ef7da8.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/a5092fa4-3c00-5ab7-a983-a4191f03051b.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/0b1a1d81-eacf-20c9-5bea-6ef2f2096c6c.htm" />
+        <HelpTOCNode Title="BuscarPorID Method " Url="html/6b037513-a5bb-9d29-7524-3ba661d72ed0.htm" />
+        <HelpTOCNode Title="BuscarTodos Method " Url="html/02854d6d-ed2e-4386-a3e7-c595d03ed258.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/e0e9263f-2d68-b204-984e-47038c821973.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/55e97889-fb37-a252-e86d-31471512570b.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/bb4371fa-91cb-ab92-c1ea-ca9794b9007d.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="144fbe58-7a9c-46a6-852f-ca64d45d1c19" Title="DocumentoBO Class" Url="html/370a4e4d-5daf-e545-efd7-9df4c96d94c3.htm">
+      <HelpTOCNode Title="DocumentoBO Constructor " Url="html/06d357cc-6d46-0f6e-220b-a2429528f93b.htm" />
+      <HelpTOCNode Id="9a47a2e5-84f9-45dd-8b5e-dbceabdfe4ce" Title="DocumentoBO Fields" Url="html/3222d264-b573-b529-dd00-0c352cac02e5.htm">
+        <HelpTOCNode Title="objDepartamentoBO Field" Url="html/9a8bea12-aa62-3862-f312-e07457be74f0.htm" />
+        <HelpTOCNode Title="objDocumento Field" Url="html/e9aeb878-a2f6-87da-26ae-2dc525e04774.htm" />
+        <HelpTOCNode Title="objDocumentoDao Field" Url="html/43af92dd-2e64-35c8-12d0-86640bfc6417.htm" />
+        <HelpTOCNode Title="objEntidadeBO Field" Url="html/b59d5132-9823-6b24-ac6b-2c4e69a08394.htm" />
+        <HelpTOCNode Title="objMembrosBO Field" Url="html/cb463221-dfc2-118e-2296-d99d03ad08fc.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="502066e9-0471-4d2f-bc50-70f8620f3243" Title="DocumentoBO Methods" Url="html/b9a2587f-6578-9925-f317-47f157d18053.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/af839cbd-e73b-8619-9a41-621626e3108f.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/552251a0-6c95-8e05-d426-8471f56efc64.htm" />
+        <HelpTOCNode Title="BuscarPorId Method " Url="html/938cd422-2f7e-4507-7ded-686bc307c3fb.htm" />
+        <HelpTOCNode Title="BuscarTodosCrescente Method " Url="html/5b124f52-82c0-144f-94e2-25a7055085ae.htm" />
+        <HelpTOCNode Title="BuscarTodosDecrecente Method " Url="html/19a5ccf3-e93c-2cff-c5d0-4a1bb7fde031.htm" />
+        <HelpTOCNode Title="BuscarUltimoRegistro Method " Url="html/0127841e-a9f8-1411-3b7d-3f1e3695a012.htm" />
+        <HelpTOCNode Title="ControleNumeroDocumento Method " Url="html/acf4beab-6482-c921-c352-dc473ca31e09.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/00209e88-b385-f92a-1ff6-d93beb98511b.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/0a7ad309-6e2a-8ff1-5d28-40152a303230.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/1dfd577b-83cd-65a0-23ec-179f608d2e24.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3a5f7195-3999-4f80-aa88-63f4bde471b0" Title="EntidadeBO Class" Url="html/d9eb1c1c-3ea8-30c8-d2be-803dfb7c78f8.htm">
+      <HelpTOCNode Title="EntidadeBO Constructor " Url="html/90c8f4c7-f510-9c13-c321-dccae84cd1b4.htm" />
+      <HelpTOCNode Id="307a9534-aeb4-4c0b-9b63-adbc5bc165a2" Title="EntidadeBO Fields" Url="html/04d4071b-d25e-9b9d-1a78-abed0746bf8a.htm">
+        <HelpTOCNode Title="objEntidadeDao Field" Url="html/cc5fb6f0-8984-f4e4-7aff-b941cf5608ad.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f3829f0d-8bae-44ca-a34c-d2c4c19706a1" Title="EntidadeBO Methods" Url="html/b7c25ee1-6a43-aaf4-3e2a-4b6984ee47f0.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/8fc75ec3-5146-1467-ae43-d9a746208614.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/56d16ba2-d94d-0f43-3566-d8790eee8266.htm" />
+        <HelpTOCNode Title="BuscarPorID Method " Url="html/46544a7d-2443-8b9d-337c-bedb3e951f61.htm" />
+        <HelpTOCNode Title="BuscarTodos Method " Url="html/905991b7-2c40-4a46-f6ab-28f7a5ec7f7a.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/c4d5b8a5-0749-7503-29c0-e4014829f08b.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/bfd82e0c-c553-12b6-c0f4-9e4aefc3072a.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/cb346448-c644-07f0-25eb-d95988027103.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="2e0dc1fe-4305-4269-87a7-0990fbf2808a" Title="FuncionarioBO Class" Url="html/a4c18b21-84c4-f956-ac46-8c177baeffa6.htm">
+      <HelpTOCNode Title="FuncionarioBO Constructor " Url="html/02eb8aa7-0e84-9863-8f57-a45b525c1319.htm" />
+      <HelpTOCNode Id="e3c7ab6c-330f-4883-9177-80b092602377" Title="FuncionarioBO Fields" Url="html/38f1079d-5146-b79a-941c-a8fbd52fa5c1.htm">
+        <HelpTOCNode Title="objFuncionarioDao Field" Url="html/01d8ad35-db32-f0d7-0e92-5c4580efe70e.htm" />
+        <HelpTOCNode Title="objPerfilBO Field" Url="html/7fd523eb-272c-b6f3-da29-b0188ca9ee11.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="05af286e-56d0-4310-af70-6e2cf864bf7e" Title="FuncionarioBO Methods" Url="html/cee75dd9-17e1-d6ac-96c6-bf17642f1d0f.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/d91cc9bf-3896-e6df-ecef-7f0d7368552e.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/c8f06a9e-f543-3be3-1249-5e3a5f58bcbe.htm" />
+        <HelpTOCNode Title="BuscarPorId Method " Url="html/57ef7726-19e4-e4d0-3f1b-532d4b3c0e15.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/0ab57655-cec2-5d2f-9195-bdfff1abe16c.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/dd1e7213-dc6d-fc92-13dc-0f7d992e907a.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/3b576a15-8f55-0521-0e70-83f6fe25e0e3.htm" />
+        <HelpTOCNode Title="ValidaUsuario Method " Url="html/d757b344-77e8-e99d-4a1f-0ebe6c138166.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e5183d46-e5c8-4e93-bc63-546787dfc1e6" Title="ItemEntidadeDocumentoBo Class" Url="html/8b2a8fb6-767c-05ab-95bd-cd390d087943.htm">
+      <HelpTOCNode Title="ItemEntidadeDocumentoBo Constructor " Url="html/fc9b1b92-a9bf-8595-ede8-e48b9013ec93.htm" />
+      <HelpTOCNode Id="777b4ebb-79ef-4439-ae8f-8d9fadb92b57" Title="ItemEntidadeDocumentoBo Fields" Url="html/a1cdf92b-886c-8670-8f24-55e645b00bc9.htm">
+        <HelpTOCNode Title="_Documento Field" Url="html/715be0ec-975c-65f7-6625-f6d0d57c3c72.htm" />
+        <HelpTOCNode Title="_Entidade Field" Url="html/4688ff27-0d99-be3d-91bc-aa8497389879.htm" />
+        <HelpTOCNode Title="lista Field" Url="html/4fd55349-da0f-092f-d83e-015720d40502.htm" />
+        <HelpTOCNode Title="objItemEntidadeDocumentoDao Field" Url="html/5ed32730-8471-ef9d-1669-43c39b8097a0.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="5c248b1d-fe1b-4ebe-ab57-54b25ed14534" Title="ItemEntidadeDocumentoBo Methods" Url="html/ab5922fd-ef82-9f95-eedf-fa33bff629b9.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/335fe019-28ea-a0ae-4187-0877bf0063f2.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/093de506-93dc-1541-e2ea-707d2af151d2.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/10fbda3a-7f30-016a-a47c-dbf2e4b2532b.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/b097aabd-a0f5-b1f7-4913-4c3885ae6dad.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/8a3d45b9-45ea-e835-6637-181dd4117778.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3474ec50-63e7-4974-b4e3-8040248ed531" Title="ItemMembrosDocumentosBo Class" Url="html/1701d7dc-67cf-eeb6-d7dc-da1fb7787a3e.htm">
+      <HelpTOCNode Title="ItemMembrosDocumentosBo Constructor " Url="html/7c8c8e1b-f352-29bf-6675-9f2b8222890d.htm" />
+      <HelpTOCNode Id="197463aa-fd6f-42a5-9069-c9b3e626fd98" Title="ItemMembrosDocumentosBo Fields" Url="html/e37e5823-9df1-5411-84fc-4beb41c4eef1.htm">
+        <HelpTOCNode Title="_Documento Field" Url="html/d5ec03f9-cc00-4f2d-9aba-b219a8d09dd4.htm" />
+        <HelpTOCNode Title="_Membros Field" Url="html/cf1553ea-7bdb-cffc-30d2-5b356f97abc3.htm" />
+        <HelpTOCNode Title="lista Field" Url="html/bffa7ba6-455b-aae0-cf15-6d3f58110e84.htm" />
+        <HelpTOCNode Title="objItemMembrosDocumentoDao Field" Url="html/30391401-d130-1987-8f67-fb0c4e5d8f3f.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="83e0c591-6308-4f68-aaa4-7dc59ade4b8e" Title="ItemMembrosDocumentosBo Methods" Url="html/331d358b-94a8-e2b0-e70a-9a699b554e6c.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/e3e5848a-35b5-6e92-bcce-3c9a69f3f133.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/f54fab09-b2ed-d8be-734b-6eb4743d345d.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/2577886f-5139-6f48-1530-4be8eb6bc759.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/403997d6-260f-d499-cc95-4471df7ceccd.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/aca962fc-82f7-3660-8720-f23468c7b3de.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5d1cbac0-0d19-460f-8b05-d4b036f37396" Title="MembrosBO Class" Url="html/e0ef2282-ea57-ef9e-9c7b-75b5b8511a9b.htm">
+      <HelpTOCNode Title="MembrosBO Constructor " Url="html/12871f4e-9f6a-3b7e-91fe-1699d7fe5156.htm" />
+      <HelpTOCNode Id="5effb326-d6bb-4a48-addd-92757c77de74" Title="MembrosBO Fields" Url="html/90b9a9af-67e5-ec87-6ee7-a15f19b033b6.htm">
+        <HelpTOCNode Title="lista Field" Url="html/a7c300cb-6b07-d597-70e8-b4388e85498f.htm" />
+        <HelpTOCNode Title="objMembrosDao Field" Url="html/e9736d4c-5e60-d283-94fa-411deccce958.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="e3052741-bd8f-4bb2-a58b-9ef7d9d451ff" Title="MembrosBO Methods" Url="html/fd1b3db9-21ab-8543-765a-d7e289acb1c5.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/32c17bae-10eb-7d57-282e-3898ac076541.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/0ef17a5b-9fae-8bb5-a6e9-bde9eb3b22e8.htm" />
+        <HelpTOCNode Title="BuscarPorID Method " Url="html/87e5bc93-d464-a6aa-4eb8-8dfc8ad27f16.htm" />
+        <HelpTOCNode Title="BuscarTodos Method " Url="html/d6203901-f5eb-8d22-d35f-86c8dceca929.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/1a26ae84-165f-a73e-ce18-9cf16858ed68.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/55f1e206-f4f7-600a-d53f-342051827208.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/eba953d0-264c-92a4-2334-207fcb252f7c.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="6fd540a5-a0d9-4da7-920a-59919c495b46" Title="PerfilBO Class" Url="html/4dd233a8-4e2d-79a9-5f35-74956955e9d5.htm">
+      <HelpTOCNode Title="PerfilBO Constructor " Url="html/17fb8cf1-908a-695b-00fc-17a0f4ffc833.htm" />
+      <HelpTOCNode Id="d110a7cb-80bb-4579-9fc0-6c4ae3e66f49" Title="PerfilBO Fields" Url="html/b71f0704-20a8-3123-97df-65887452d59a.htm">
+        <HelpTOCNode Title="lista Field" Url="html/a64931e0-5e57-4d62-664d-8c468f555479.htm" />
+        <HelpTOCNode Title="objPerfil Field" Url="html/7ae7b116-9c0a-7062-8390-3c66c26bcd46.htm" />
+        <HelpTOCNode Title="objPerfilDao Field" Url="html/8a1c4f7f-9cc4-01d3-6f41-35ab01a4fc06.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="dae1a0ad-76d9-4e4f-83f6-6a27d5d2a1eb" Title="PerfilBO Methods" Url="html/1cd06ae7-5607-9c24-67af-8c72f2b46a11.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/6b366f05-ed1d-54c1-ba6c-77ba903fe09b.htm" />
+        <HelpTOCNode Title="BuscaPorId Method " Url="html/3a957976-be19-b1a7-68cd-80188017aebc.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/425e85fb-61f8-1c82-3973-b5d9f79a7f9d.htm" />
+        <HelpTOCNode Title="BuscarTodos Method " Url="html/c3283123-4026-1dd7-526f-4def56d6d9cd.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/43ada7dd-d943-b21e-8878-0ea387823bfc.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/483ce402-7cfd-3546-f9d3-f568b4828c63.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/0086e94e-4023-b607-360b-46b58ceea864.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="6ce59d4d-c6e7-4861-9380-38587dfcfc48" Title="TipoDocumentoBO Class" Url="html/580fc266-33e6-0aa2-432c-3727753012bf.htm">
+      <HelpTOCNode Title="TipoDocumentoBO Constructor " Url="html/c612ca34-a071-f1af-6b59-ca502ad597f6.htm" />
+      <HelpTOCNode Id="f595bd1d-a257-451f-b27e-3970aa3a80ff" Title="TipoDocumentoBO Fields" Url="html/0b063d2d-d514-ba32-6e5f-78b7f3ac131e.htm">
+        <HelpTOCNode Title="objTipoDocumentoDao Field" Url="html/9fb6a01c-7fa2-0aeb-71a6-79ac078cd015.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="5b16b978-291c-435e-a20e-a7ae34da095b" Title="TipoDocumentoBO Methods" Url="html/3ec1db2e-bdf5-d6fc-36d0-12269cfc984d.htm">
+        <HelpTOCNode Title="Apagar Method " Url="html/1b80a716-8c2c-0229-331d-38756b13747b.htm" />
+        <HelpTOCNode Title="Buscar Method " Url="html/f616f736-a1d3-1010-5ecc-4a0d553e25d6.htm" />
+        <HelpTOCNode Title="BuscarPorId Method " Url="html/cdec05f1-f8e2-d448-52fa-0349a0f92336.htm" />
+        <HelpTOCNode Title="BuscarTodos Method " Url="html/bc82de68-b560-fa72-d10a-728afa5249e2.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/4b0b1991-061e-3a50-0726-3aca5c54ee06.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/dd7a43f7-e1f7-f73d-8b1b-d3aeca942d3a.htm" />
+        <HelpTOCNode Title="Gravar Method " Url="html/e04209b2-0d90-4cd1-f0fe-ea24a10f2c04.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="3d6f3242-d936-4bf2-806b-4add0e079d8b" Title="Negocio.DAO" Url="html/65529f27-6e5e-9bd1-edc4-09edf187fdc8.htm">
+    <HelpTOCNode Id="4c00010f-9aee-496b-9466-18188a2e4436" Title="ConexaoBanco Class" Url="html/f09ef7a1-32e6-4670-db34-09ea5a4cfaed.htm">
+      <HelpTOCNode Title="ConexaoBanco Constructor " Url="html/ae9e451e-0072-227f-7357-db57c8d6d913.htm" />
+      <HelpTOCNode Id="c2e182af-99a7-462c-b032-6c08ed8b90b3" Title="ConexaoBanco Methods" Url="html/e6647660-db79-4134-0320-e55a658b4a49.htm">
+        <HelpTOCNode Title="Busca Method " Url="html/4a0c49ae-f7e6-a5a2-1d90-bc855e8414d2.htm" />
+        <HelpTOCNode Title="Conectar Method " Url="html/42fcd7ac-1706-bd5a-3091-7138f715e72a.htm" />
+        <HelpTOCNode Title="Crud Method " Url="html/be3fa34e-4c53-6c77-72d2-8afd0c4af053.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/63290319-1cef-5e7b-c778-2c8a76bc4fed.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/15d8efde-d2a0-a36f-0053-8ab99e0e1d9d.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="006e121c-89ac-48c4-9734-599fc83a198b" Title="DepartamentoDAO Class" Url="html/dd0105f6-f241-b17e-580b-d7ce4e879932.htm">
+      <HelpTOCNode Title="DepartamentoDAO Constructor " Url="html/decd20b6-dc9d-13ef-c84c-4123286b7078.htm" />
+      <HelpTOCNode Id="c2c58db6-5fd2-49d6-84ed-3c5c10951637" Title="DepartamentoDAO Fields" Url="html/322d2a15-972e-71f9-2cce-db84893c6b18.htm">
+        <HelpTOCNode Title="comando Field" Url="html/0403ed6d-4d08-61a3-1e4f-beebb3ba2883.htm" />
+        <HelpTOCNode Title="objFuncionarioDAO Field" Url="html/83b26ba0-ec2f-edf0-0f62-c65dfd7b01e6.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/890bf226-3643-ae78-79bb-57c243e03f93.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="973e4216-1df2-4ed2-961a-4fc90f3be240" Title="DepartamentoDAO Methods" Url="html/9da2d09f-94c5-3745-3892-927585937e2e.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/cd61bef0-67eb-b2cd-c25c-8b1edf8edd8b.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/713842cd-beb9-00c0-8bd5-d16e2d60b332.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/a781cbd7-bb29-6f0d-4034-41921e1a7e71.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/35e323d7-3acf-f5e8-80a0-cf27e1e60400.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/04e717c5-90bb-503a-224e-5f8ba08ec941.htm" />
+        <HelpTOCNode Title="Localizar Method " Url="html/81724ae6-c4ea-c791-1031-51d4961d2431.htm" />
+        <HelpTOCNode Title="LocalizarPorID Method " Url="html/bf109599-005f-493b-967c-ef1eca23fde1.htm" />
+        <HelpTOCNode Title="LocalizarTodos Method " Url="html/0cf4c4fb-7965-44ff-5df1-8931ebc0ec9e.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="0afef95f-9635-4f41-a65d-7bac4ab85ecd" Title="DocumentoDAO Class" Url="html/f968109d-77bc-413d-48ea-2e9b68b2bbe9.htm">
+      <HelpTOCNode Title="DocumentoDAO Constructor " Url="html/11491a11-253d-6c2c-3416-8ff568e208c3.htm" />
+      <HelpTOCNode Id="cbb8435c-930a-4bee-a986-2d3633b43628" Title="DocumentoDAO Fields" Url="html/27432f9c-ad23-b4fb-f7ed-c5e6fd46648e.htm">
+        <HelpTOCNode Title="comando Field" Url="html/c9b2b5de-1080-b0b9-95f8-a95f554ad8e6.htm" />
+        <HelpTOCNode Title="objDepartamento Field" Url="html/7a7f01ea-2c9e-cbf9-8cdc-f535b8779376.htm" />
+        <HelpTOCNode Title="objEntidade Field" Url="html/2f4a8356-9a87-9b95-83a3-c4538c197959.htm" />
+        <HelpTOCNode Title="objMembros Field" Url="html/e245d5da-9431-9c48-54b0-ef0fc40bb07b.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/b518111d-bf5f-3418-e379-3616c77aa80e.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="24afc9fb-5aca-4682-bd2e-3acc35edbd85" Title="DocumentoDAO Methods" Url="html/55d6d211-bf1a-40d0-c2ba-380527bec220.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/86bd1310-1b2f-20c5-bab2-df63599ec14e.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/11b61106-e812-b046-cdde-43e82061900f.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/1e776b71-f934-fafa-86d4-35974753e2c8.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/e5696bbe-6563-88f2-34f3-82db911fbe4f.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/fcb714a0-0e76-f0f0-01ad-f749a201f3ff.htm" />
+        <HelpTOCNode Title="Localizar Method " Url="html/4a65c1b7-a4ea-4983-0742-13dd55004709.htm" />
+        <HelpTOCNode Title="LocalizarPorId Method " Url="html/b27d3a49-cd67-e063-d402-d7b649bb2472.htm" />
+        <HelpTOCNode Title="LocalizarTodosCrescente Method " Url="html/05ee35d0-9414-40ac-0aee-13327f3854c7.htm" />
+        <HelpTOCNode Title="LocalizarTodosDecrescente Method " Url="html/700f2fda-a229-d1aa-1b4f-feeb9053157e.htm" />
+        <HelpTOCNode Title="LocalizarUltimoRegistro Method " Url="html/e28dc5a6-424e-380c-560f-1abf81aa1703.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="ba75c3bf-c04e-4068-b615-7442e1a1bcec" Title="EntidadeDAO Class" Url="html/1cbdc279-0c8a-7b1c-93ac-6caa1a2a7920.htm">
+      <HelpTOCNode Title="EntidadeDAO Constructor " Url="html/f9dcae52-347d-e119-9805-954bddafe258.htm" />
+      <HelpTOCNode Id="3fbe6a52-80d7-41de-b9f7-ccabf1176dde" Title="EntidadeDAO Fields" Url="html/967bd848-34f4-a28d-03c0-27c665b67724.htm">
+        <HelpTOCNode Title="comando Field" Url="html/f85bd821-8fbc-31f4-d38c-3125957cafa5.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/b281d19f-ed8b-3250-e4f4-cfa22fd2c565.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f6dee949-584f-4196-96b5-f00996937cdb" Title="EntidadeDAO Methods" Url="html/de28ccab-6080-6dfe-6ff1-7dfdfc724704.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/b0052bf4-63c9-b1e2-7c5a-10c1849b3a89.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/1e4c2616-46d0-fead-b16e-986791dca204.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/9701bffc-df53-afa3-d013-da244e6a3fb4.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/5d43709f-dee1-7056-3dd0-20da022bdfa2.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/d2ca775d-d478-08e3-5965-a1ea4fdac904.htm" />
+        <HelpTOCNode Title="LocalizaPorID Method " Url="html/a756c7cf-c70d-dd40-39f3-6f2c67284c53.htm" />
+        <HelpTOCNode Title="LocalizaPorNome Method " Url="html/4569c4a9-6eaa-4410-df4e-c32c5aaeee03.htm" />
+        <HelpTOCNode Title="LocalizaTodos Method " Url="html/d693af29-0ce6-f9e6-4fe5-f145e53e6511.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="2b5742a6-ec07-420b-8743-5f3b49a4fa41" Title="FuncionarioDAO Class" Url="html/d45c7b72-f833-7eb5-f5de-b3445868d0be.htm">
+      <HelpTOCNode Title="FuncionarioDAO Constructor " Url="html/73d7f348-e1a0-0609-f112-10b9583636fc.htm" />
+      <HelpTOCNode Id="6048ad7d-8616-414a-96f8-a118c2d68634" Title="FuncionarioDAO Fields" Url="html/b4b435bf-4586-f181-51c3-6b17d3edaef0.htm">
+        <HelpTOCNode Title="comando Field" Url="html/98e24bfb-9a7c-82c8-c0b5-f5c857496764.htm" />
+        <HelpTOCNode Title="PerfilDAO Field" Url="html/68dfc539-f794-daae-084d-103263cd6d8c.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/0f398642-50ea-3d33-ba9a-acfc190d28d1.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="dc003b49-2404-4f28-b601-7ecb15953ddc" Title="FuncionarioDAO Methods" Url="html/5d2a5542-67e4-5577-f78a-79286ed3a8ab.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/1a67abed-b5c7-a042-9305-63327acd6a9a.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/a471062c-1e22-936b-ddfe-22cfd140c9cb.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/fd9838e0-7da2-796e-063c-1f74ea01aae3.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/ac3843df-4187-1bc0-5c7a-4bf29a25deff.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/a7ae92ef-7932-6d36-56dd-f1abace88318.htm" />
+        <HelpTOCNode Title="Localizar Method " Url="html/f0b89c70-f167-6a91-bc4c-1a364a52e837.htm" />
+        <HelpTOCNode Title="LocalizarUsuario Method " Url="html/26941fcc-19ed-0272-656d-42eaeb4d870c.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="38484dd0-1097-4e3e-9619-f2f9e537daf3" Title="ItemEntidadeDocumentoDAO Class" Url="html/57e612dc-d638-75b3-5aff-537295124172.htm">
+      <HelpTOCNode Title="ItemEntidadeDocumentoDAO Constructor " Url="html/16698580-fd3f-5c55-efb9-3def041e051c.htm" />
+      <HelpTOCNode Id="53713ab8-0e4b-47fb-ad92-6d13d2f24ba8" Title="ItemEntidadeDocumentoDAO Fields" Url="html/d9531aa1-2e7c-c3a9-a4d5-848dfb20f10e.htm">
+        <HelpTOCNode Title="_Entidade Field" Url="html/f697cc32-78e0-2f02-5b10-1ee53e9548c6.htm" />
+        <HelpTOCNode Title="comando Field" Url="html/b400db9b-81c2-cdbc-8fd2-fa081e8a6029.htm" />
+        <HelpTOCNode Title="objDocumento Field" Url="html/cb80c577-0ec7-16ed-f4c8-359ede349bf4.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/6a6aad61-5caf-cfa5-8ea2-b907321f8507.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="3e92407b-2220-492e-83fd-9b415a50157d" Title="ItemEntidadeDocumentoDAO Methods" Url="html/59230d60-e99c-1f62-841c-b7957e5dc36c.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/f9d1ee02-6982-57d8-ab0b-94ef00706171.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/9436f50d-a646-dfdf-12e1-010106f22fb0.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/a6813091-c4bb-2bdb-e717-30225494055e.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/5a45c698-a5cd-7db7-0961-59a4ca30db56.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/232b1e65-afca-6d14-3ef0-87953ef17735.htm" />
+        <HelpTOCNode Title="LocalizarPorDocumentoID Method " Url="html/57f3108c-557f-421a-e424-bec66c42c1fc.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="7a6f7ebe-2f9a-4d6e-9fe5-7193bdedcb7e" Title="ItemMembrosDocumentoDAO Class" Url="html/7ce4d24f-4433-4446-8f50-a479b8adc792.htm">
+      <HelpTOCNode Title="ItemMembrosDocumentoDAO Constructor " Url="html/01d65518-b5e4-eb83-05a2-15aaed926167.htm" />
+      <HelpTOCNode Id="2cb7751c-e119-4ff6-a9a4-7cd577f8fbd8" Title="ItemMembrosDocumentoDAO Fields" Url="html/dbfac11d-5a03-dca2-eb11-051fced19677.htm">
+        <HelpTOCNode Title="comando Field" Url="html/f81bb9f6-71cd-4d40-6a64-234a52231811.htm" />
+        <HelpTOCNode Title="objDocumento Field" Url="html/0264c4c5-c28f-d074-f0a7-2d654668787d.htm" />
+        <HelpTOCNode Title="objMembros Field" Url="html/0c7536ca-53f9-10f3-207b-c076678c65a2.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/06fb59d3-fab2-c703-0fef-03ce4246111b.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="c79307a1-8c78-49ec-baa7-50b5762ab1fd" Title="ItemMembrosDocumentoDAO Methods" Url="html/43be3e13-37d4-5d8d-f805-17514179d8d5.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/8597e33b-0f2f-659b-9302-e6298ad308dc.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/d509587b-c42c-9ba2-43c0-e2cf57630d62.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/1a2f54b9-3182-88ed-fd79-fe288d4e5b20.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/94b4cd7d-ba67-bac9-fac7-30c4a67471fe.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/0b3cd235-f35f-ab62-62de-516c7bed73e5.htm" />
+        <HelpTOCNode Title="LocalizarPorMembrosID Method " Url="html/59d24c44-f9bd-839a-efb0-e67c9bd589a6.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="0e4db130-18d9-4377-90dc-609f1c20ae7e" Title="MembrosDAO Class" Url="html/c1d92287-54f8-c531-a0b4-1b07b1a108b1.htm">
+      <HelpTOCNode Title="MembrosDAO Constructor " Url="html/a0e1fe7a-5b02-f1d2-e624-3fd31b25ca74.htm" />
+      <HelpTOCNode Id="2f4f6bdb-b55c-404d-af88-07462d3cee9b" Title="MembrosDAO Fields" Url="html/2f184e03-c266-d66e-b971-6d5112117d1b.htm">
+        <HelpTOCNode Title="comando Field" Url="html/97fc217b-9abe-1588-78fb-82e5f4bb437e.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/ea118f4f-20bc-f2e8-0410-c775c69ef919.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="04218bbf-374d-4af2-9d03-d9f5ba70b7be" Title="MembrosDAO Methods" Url="html/0492e82e-1880-dc07-f8e4-be64229d8584.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/6683d4b4-ed61-63f6-b008-92c5d80c51cd.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/9c5224c5-1865-2dac-0a56-2df691310530.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/9f9dfb42-5a2c-ef7b-8d78-23eda42ac45f.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/a08c8ba7-c27d-71b7-d703-2d4c75c41d7d.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/7150074a-701a-6e87-0059-3982fb2170bd.htm" />
+        <HelpTOCNode Title="LocalizarPorID Method " Url="html/05a633fe-6b8d-f432-bd66-e14237e7c9fb.htm" />
+        <HelpTOCNode Title="LocalizarPorNome Method " Url="html/7ae4c80a-7c3f-2634-2299-64abc362f424.htm" />
+        <HelpTOCNode Title="LocalizarTodos Method " Url="html/61d59631-ec5a-05d9-dace-942a4101e757.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="00fc93e4-4d2e-4180-bc60-da8005ee0a1a" Title="PerfilDAO Class" Url="html/e65c05e2-d110-6de4-8040-6898ad0b6cec.htm">
+      <HelpTOCNode Title="PerfilDAO Constructor " Url="html/3a6ba3c4-737d-c7ae-a16e-84a3070e7215.htm" />
+      <HelpTOCNode Id="fc302f53-e5ce-4e2d-9d9c-404e425e14a9" Title="PerfilDAO Fields" Url="html/36f4120f-c697-a576-1d88-216d1e529957.htm">
+        <HelpTOCNode Title="comando Field" Url="html/e163d92e-7894-5c4c-1c57-cbc74ddf97b0.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/31863559-0e0c-b14f-7df5-0a4e3de71a91.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="de4b0f87-32d8-45c8-ac8a-b79846b51bd1" Title="PerfilDAO Methods" Url="html/d2685ca9-62c1-dedd-39a3-c0a593a2a281.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/7d481682-a3e2-7b8e-243f-4f8ae422b24c.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/980de785-10de-543a-27b4-827643a36077.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/f3779e38-e677-4cff-4da6-4e8a24865f2a.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/58c7f826-f677-0e7a-b8c4-63d36a29440a.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/df73a40e-3978-2b27-89eb-dbe9efc91968.htm" />
+        <HelpTOCNode Title="Localizar Method " Url="html/f6f291a4-79e7-c0fa-27d7-61efd861ba8a.htm" />
+        <HelpTOCNode Title="LocalizarPorId Method " Url="html/f80d4878-8fdb-a92a-9276-d02667bff6bd.htm" />
+        <HelpTOCNode Title="LocalizarTodos Method " Url="html/9d15a8e0-48a9-c880-1b4a-7c34f9e1f792.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="db5371ed-6c73-4ae3-be30-34bb4974075d" Title="TipoDocumentoDAO Class" Url="html/0915183b-4b50-abfa-724c-df054e1b63ed.htm">
+      <HelpTOCNode Title="TipoDocumentoDAO Constructor " Url="html/447c4666-3947-4aca-66f8-bf6cd2df882d.htm" />
+      <HelpTOCNode Id="b1853298-cb6c-4b44-b524-5ca1e4a71a59" Title="TipoDocumentoDAO Fields" Url="html/01392c29-3c81-f81b-f9b1-375a3c2808de.htm">
+        <HelpTOCNode Title="comando Field" Url="html/6a2eaa68-8e28-8b1d-0df1-00f0ace666c5.htm" />
+        <HelpTOCNode Title="sql Field" Url="html/7f3e49b1-db44-6b20-1932-1f031105713b.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="12ca1bf1-6d11-45f3-adf4-03444d1be39d" Title="TipoDocumentoDAO Methods" Url="html/6af01e28-1c9e-6453-c14a-97347c961641.htm">
+        <HelpTOCNode Title="Alterar Method " Url="html/545aea31-618e-0cd5-a8ac-3a3aabe8ebd2.htm" />
+        <HelpTOCNode Title="Apagar Method " Url="html/274b8791-158d-a175-c5f0-577900568cd8.htm" />
+        <HelpTOCNode Title="Dispose Method " Url="html/12f4cb0d-dad6-5587-2559-fca9d2fb67ae.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/929c92f6-c9b9-257b-c216-a8c84fcd7efd.htm" />
+        <HelpTOCNode Title="Inserir Method " Url="html/4d4f8ed0-63a2-3206-9697-02ab2ba5da87.htm" />
+        <HelpTOCNode Title="LocalizarPorID Method " Url="html/f860d089-c36e-44b0-b272-9770f8340f9e.htm" />
+        <HelpTOCNode Title="LocalizarPorNome Method " Url="html/8f054e10-299c-09e2-dcb4-a2c3baf7f737.htm" />
+        <HelpTOCNode Title="LocalizarTodos Method " Url="html/729e2365-c771-09ce-5fdc-ee9180b6642e.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+  <HelpTOCNode Id="921dee88-a47f-4232-bc93-7a24f41197f4" Title="Negocio.Model" Url="html/27b2c957-f7b8-bff7-2caa-c9136c521f37.htm">
+    <HelpTOCNode Id="10bc5491-a208-4d05-b665-40ccd9a0199b" Title="Departamento Class" Url="html/d6a0a0d0-0fe0-320f-8332-2d39b5bffa2b.htm">
+      <HelpTOCNode Title="Departamento Constructor " Url="html/ffc1acbc-f783-9bcf-4a41-26c5429bb5b2.htm" />
+      <HelpTOCNode Id="7e4bf8e1-0264-46c9-9608-5ae3efd01053" Title="Departamento Fields" Url="html/72c7765b-b1dd-894c-e583-b8e756a038d4.htm">
+        <HelpTOCNode Title="departamentoID Field" Url="html/486db376-41eb-d01b-2726-bac4e13dd387.htm" />
+        <HelpTOCNode Title="descricao Field" Url="html/0d27e534-787a-3aa7-641c-d5bc05facdbf.htm" />
+        <HelpTOCNode Title="Funcionario Field" Url="html/ef088514-d8ce-5fa8-fff2-6dcc1ee8f870.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/aef7828d-e4e6-9e26-f619-cd2950f9fe1a.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="2114401b-5ebc-4d8b-b52a-75d0204207a3" Title="Departamento Methods" Url="html/a958be04-f8bc-eb90-9bbe-eae2c6ac48a4.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/58b0cc07-f5b9-df62-d856-b3d49453127a.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/d8c97e15-b3b2-ec22-6411-e62abc7fe119.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="e7de0a72-6585-42d9-a0a1-b6860080ec04" Title="Departamento Properties" Url="html/046bd99d-c46b-03b5-b891-53908f9450e7.htm">
+        <HelpTOCNode Title="_DepartamentoID Property " Url="html/2c35b165-d429-9f95-3434-c95db9023273.htm" />
+        <HelpTOCNode Title="_Descricao Property " Url="html/c912ab7e-cee5-8ab7-cc87-0393112d9115.htm" />
+        <HelpTOCNode Title="_Funcionario Property " Url="html/e7e40792-207d-f963-997e-5cd3afd970e9.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/d92e17c3-91d4-24fe-1749-2e9cee28cceb.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5f72073c-3537-4060-8153-d68f24e846c2" Title="Documento Class" Url="html/8353d3b2-69a9-1c70-e05c-5138eb03b239.htm">
+      <HelpTOCNode Title="Documento Constructor " Url="html/6aa89e2e-e4bf-3f4e-81ea-c208de535871.htm" />
+      <HelpTOCNode Id="dc2c18f6-60ef-40c1-981d-d46559806816" Title="Documento Fields" Url="html/5397b90a-fa18-6779-11ff-049dcfc8d8ab.htm">
+        <HelpTOCNode Title="anoDocumento Field" Url="html/01cb612f-dd78-3ff5-a4e0-93ba81dae719.htm" />
+        <HelpTOCNode Title="departamento Field" Url="html/d0d31d0c-7583-54b9-4abe-b0177c002c86.htm" />
+        <HelpTOCNode Title="digitalizacao Field" Url="html/96ff3c43-3b4a-7183-445e-94273d262903.htm" />
+        <HelpTOCNode Title="documentoID Field" Url="html/c3f965c0-7f5a-e38d-e6fa-57efc4b9cb8e.htm" />
+        <HelpTOCNode Title="numeroDocumento Field" Url="html/0b1f0012-b91c-7154-b8ce-2295f15db786.htm" />
+        <HelpTOCNode Title="paragrafo Field" Url="html/675d23ae-52b2-7ea0-9bfb-c1d9d9e58e8e.htm" />
+        <HelpTOCNode Title="texto Field" Url="html/b394504f-52c8-ecf8-2a90-24790f071c0d.htm" />
+        <HelpTOCNode Title="tipoDocumento Field" Url="html/17c7db4c-5f9c-6b8a-c172-662954261289.htm" />
+        <HelpTOCNode Title="tratamento Field" Url="html/1ffe1bad-5b6c-5e5e-86d6-d73a68c131d3.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="9375bc12-9552-4098-a36a-7490e5380164" Title="Documento Methods" Url="html/4e7d9a63-d297-476c-7a2e-ae1cd9c180ff.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/bb30fd25-7609-563a-4009-ad8d036069e0.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/cbc6dfb6-9e40-2127-0bbe-12d74b595cee.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="a485d8f1-33f5-4ba7-a361-f76e474c9397" Title="Documento Properties" Url="html/3f0d9462-0c02-7222-9671-5569582a21f0.htm">
+        <HelpTOCNode Title="_AnoDocumento Property " Url="html/b399bce3-3bab-b143-1010-bfef7b225c77.htm" />
+        <HelpTOCNode Title="_Departamento Property " Url="html/b8d31168-99d5-f110-1021-5230f8759169.htm" />
+        <HelpTOCNode Title="_Digitalizacao Property " Url="html/b3c2c5f0-5abf-7838-bea8-dd893520a171.htm" />
+        <HelpTOCNode Title="_DocumentoID Property " Url="html/9b1cab48-13b7-eb6e-24fa-52feb0ae936b.htm" />
+        <HelpTOCNode Title="_NumeroDocumento Property " Url="html/18038971-6a6e-5524-4e02-1791cc9afbd0.htm" />
+        <HelpTOCNode Title="_Paragrafo Property " Url="html/3c2760e5-36d1-a5fa-00cf-c08820a18f3f.htm" />
+        <HelpTOCNode Title="_Texto Property " Url="html/4b60bd85-27a5-4cf0-4d07-853cbe81eae0.htm" />
+        <HelpTOCNode Title="_TipoDocumento Property " Url="html/4113480f-b099-ed99-ebdc-f531d3e7d7e0.htm" />
+        <HelpTOCNode Title="_Tratamento Property " Url="html/80530de5-8e8a-b673-d58f-869de8222d20.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="5316a6f4-5f91-4074-8f3a-74c02bdfaaa5" Title="Entidade Class" Url="html/235575e4-a305-d9b0-a35f-7b72c2007cfa.htm">
+      <HelpTOCNode Title="Entidade Constructor " Url="html/85a0a038-5e73-36ff-bcc8-057404a2373a.htm" />
+      <HelpTOCNode Id="5a0f2c77-ef23-4fb3-9994-04ea8a7d308a" Title="Entidade Fields" Url="html/f1b03751-7c43-bcef-75ce-f6638887de5e.htm">
+        <HelpTOCNode Title="bairro Field" Url="html/ed89ac3e-9408-2e14-277a-f4da85f6415e.htm" />
+        <HelpTOCNode Title="cep Field" Url="html/cdaf3b02-d069-e78a-50c7-feb77ac09d85.htm" />
+        <HelpTOCNode Title="cidade Field" Url="html/e0cb2b17-adee-7e99-d712-82b568d928fa.htm" />
+        <HelpTOCNode Title="cnpj Field" Url="html/2a97b340-04d8-be4e-27e4-c79b4d19408c.htm" />
+        <HelpTOCNode Title="contato Field" Url="html/3d7aea57-1e23-9b99-8878-1f0aba52871b.htm" />
+        <HelpTOCNode Title="entidadeID Field" Url="html/599ca5a8-657b-9dd1-edd7-a4e5a5602b22.htm" />
+        <HelpTOCNode Title="estado Field" Url="html/2a979814-9bbd-add3-4113-80d144a9f0f9.htm" />
+        <HelpTOCNode Title="logradouro Field" Url="html/52965f6e-937a-c1dc-3832-eda434537ca1.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/3c66a070-df67-c566-57d3-0c0ce30ebc9a.htm" />
+        <HelpTOCNode Title="numero Field" Url="html/6c43e850-9292-f150-d3e6-6745067f58be.htm" />
+        <HelpTOCNode Title="telefone Field" Url="html/18c17d88-5912-7887-a326-068dc37b2433.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="fc83a4e1-7ca8-4017-bce6-af97d712977b" Title="Entidade Methods" Url="html/86db3115-29c6-0ada-2d1f-687ef0f7c89e.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/9b900296-fd06-177f-700e-13ef778a59d5.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/1511780c-cb78-85d3-e6aa-0125735a7349.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="b46cd176-4b3b-4a86-9742-deb7acecb57a" Title="Entidade Properties" Url="html/adf29223-0c42-1a79-0086-7d7455761437.htm">
+        <HelpTOCNode Title="_Bairro Property " Url="html/51d51635-d910-97e3-2cba-e77c2ff7eaff.htm" />
+        <HelpTOCNode Title="_Cep Property " Url="html/51082884-d326-5476-d73e-55b1386cfeae.htm" />
+        <HelpTOCNode Title="_Cidade Property " Url="html/6b8e94bb-2056-e7d3-707e-5d88c0b81c27.htm" />
+        <HelpTOCNode Title="_Cnpj Property " Url="html/39371333-d30b-2c4d-1b90-80d61a86ea99.htm" />
+        <HelpTOCNode Title="_Contato Property " Url="html/f278a25e-3483-d945-a210-c84182b89456.htm" />
+        <HelpTOCNode Title="_EntidadeID Property " Url="html/56e76644-6b2c-efca-b658-c3499d0852ec.htm" />
+        <HelpTOCNode Title="_Estado Property " Url="html/63eb5a50-a1b1-3f70-7ada-13c3f591561d.htm" />
+        <HelpTOCNode Title="_Logradouro Property " Url="html/11a5cf8b-220f-149c-1908-9b4e72b15ff1.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/628f5850-972f-6ac8-e70e-d9c29c906aef.htm" />
+        <HelpTOCNode Title="_Numero Property " Url="html/87bf3a07-ec1c-3d21-d5d5-f320099b9b9a.htm" />
+        <HelpTOCNode Title="_Telefone Property " Url="html/8bf01681-b064-e974-0a0d-4a6b7c94f16f.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="3bb55cd1-094f-489c-bcf9-2b0807315a90" Title="Funcionario Class" Url="html/d26863d7-cb8a-afd6-bb75-ed70f6e6560f.htm">
+      <HelpTOCNode Title="Funcionario Constructor " Url="html/5056113e-7390-ab25-a896-b603d031ed45.htm" />
+      <HelpTOCNode Id="62615452-5fb9-4438-b976-01fc3493f0b8" Title="Funcionario Fields" Url="html/d3396d9c-dc38-e5f8-cf6e-537b5c039713.htm">
+        <HelpTOCNode Title="bairro Field" Url="html/7e67cae1-5437-be71-9f5e-50de438f60e5.htm" />
+        <HelpTOCNode Title="cep Field" Url="html/06a6499d-c12f-749c-048d-1fb0f29aa3b0.htm" />
+        <HelpTOCNode Title="cidade Field" Url="html/c192defa-f058-c2e4-5e1b-18eff391c934.htm" />
+        <HelpTOCNode Title="Departamento Field" Url="html/6c1ac68a-4953-8770-1c3f-5d1f23dd3502.htm" />
+        <HelpTOCNode Title="dtNascimento Field" Url="html/49bd1e69-387f-a7b1-3454-73dbdcc12a0e.htm" />
+        <HelpTOCNode Title="email Field" Url="html/fec4bec3-244f-43c1-8214-041e4fb3cf08.htm" />
+        <HelpTOCNode Title="estado Field" Url="html/96339403-fd61-9880-0645-8dd7fb3e66f6.htm" />
+        <HelpTOCNode Title="estadoCivil Field" Url="html/5614821c-31cb-4513-5966-5fbdeb0a6690.htm" />
+        <HelpTOCNode Title="foto Field" Url="html/1e8fd39e-d473-0e2b-eada-b5d9f83faab8.htm" />
+        <HelpTOCNode Title="funcionarioID Field" Url="html/a5c2de76-f0dc-ceab-c574-fbf64e8ee6d1.htm" />
+        <HelpTOCNode Title="logradouro Field" Url="html/2ae128b7-dee0-f6a3-78bc-0c65040e19e2.htm" />
+        <HelpTOCNode Title="mae Field" Url="html/5d249ebe-f1e0-102f-5d09-16ecc81d2538.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/4c03d5a9-bbed-bf32-491e-b66da4c99240.htm" />
+        <HelpTOCNode Title="numero Field" Url="html/1a4fd915-734a-8d85-cf0c-745658cbf6a3.htm" />
+        <HelpTOCNode Title="pai Field" Url="html/0462893f-a49b-4acf-5e13-1c3a3efb1c6a.htm" />
+        <HelpTOCNode Title="Perfil Field" Url="html/283bd2c1-0996-717e-bbbd-4e6ae2cf113f.htm" />
+        <HelpTOCNode Title="salario Field" Url="html/82c27fac-169a-12cf-5cdc-ce1c66ae637c.htm" />
+        <HelpTOCNode Title="senha Field" Url="html/dbdaf0eb-d704-29c9-1e94-646510f6dc1e.htm" />
+        <HelpTOCNode Title="telefone Field" Url="html/8dd27ed5-97d1-fa8f-408a-8c7c72cf3f63.htm" />
+        <HelpTOCNode Title="usuario Field" Url="html/70cfc6ef-c9cd-74a8-b2f5-19dadcc6954a.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f193e99e-dde6-41db-8f20-a1b88115ac98" Title="Funcionario Methods" Url="html/8514db50-0e51-5419-2b3d-05e2f3a60df4.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/0823f372-6ba1-11b0-aaec-b702161b3e62.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/d4404636-7d5f-f65a-61c0-12a7a135f687.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="fe23db78-0dd3-40e4-88fb-ddea573a6f00" Title="Funcionario Properties" Url="html/e698a853-b611-ad6d-de02-aa0a95e18f52.htm">
+        <HelpTOCNode Title="_Bairro Property " Url="html/62bebf99-56cf-d4e2-778f-6fc6eee0aa21.htm" />
+        <HelpTOCNode Title="_Cep Property " Url="html/40affffc-e3b5-6fba-0f5e-502f903bd311.htm" />
+        <HelpTOCNode Title="_Cidade Property " Url="html/3f65eeb3-c941-bb98-166e-1bc8c65c6838.htm" />
+        <HelpTOCNode Title="_Departamento Property " Url="html/d5d1d5da-2f00-8082-95b5-78cd19f5f5ac.htm" />
+        <HelpTOCNode Title="_DtNascimento Property " Url="html/a5780984-8638-a90c-5f8d-ccb9d080fbc2.htm" />
+        <HelpTOCNode Title="_Email Property " Url="html/09b06b7e-3572-6df8-b78b-e24d3ecff5bd.htm" />
+        <HelpTOCNode Title="_Estado Property " Url="html/1297acec-2d53-f2e6-4750-bebbf259ba6b.htm" />
+        <HelpTOCNode Title="_EstadoCivil Property " Url="html/22d4de7b-6ba9-892e-8325-2579830e78de.htm" />
+        <HelpTOCNode Title="_Foto Property " Url="html/fec07dce-4c09-7f6b-0c80-f43f5582ead4.htm" />
+        <HelpTOCNode Title="_FuncionarioID Property " Url="html/e09128a3-4215-0f2a-8acf-f5f0a47c471c.htm" />
+        <HelpTOCNode Title="_Logradouro Property " Url="html/527e10aa-213f-4dba-5c7f-6fd2c2f885b0.htm" />
+        <HelpTOCNode Title="_Mae Property " Url="html/12bc7d74-332e-d2fc-c072-21bbf0e52c38.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/f64685b6-0597-8bb2-1ff0-c0beaa7eb86a.htm" />
+        <HelpTOCNode Title="_Numero Property " Url="html/139d21ae-c115-46b6-09c1-3dfe174d5541.htm" />
+        <HelpTOCNode Title="_Pai Property " Url="html/7c9319a7-0665-9e91-294b-dd664b22320d.htm" />
+        <HelpTOCNode Title="_Perfil Property " Url="html/256cc65d-a812-ff2f-a94b-50ccae3b15dd.htm" />
+        <HelpTOCNode Title="_Salario Property " Url="html/c624feb3-7bca-d790-26d8-329b9bdb199a.htm" />
+        <HelpTOCNode Title="_Senha Property " Url="html/1f3fc663-7d19-b98a-d6dd-c3e2779204ba.htm" />
+        <HelpTOCNode Title="_Telefone Property " Url="html/2d8ebfca-d0c3-2ca3-ae85-8f93a8caff83.htm" />
+        <HelpTOCNode Title="_Usuario Property " Url="html/9c02a5a7-29d8-5857-4f9c-d39dfcb4d645.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="b297f434-8483-4302-99bf-c6df88ebd40a" Title="ItemEntidadeDocumentos Class" Url="html/0dd9321c-522b-0423-f7d2-beea24767d45.htm">
+      <HelpTOCNode Title="ItemEntidadeDocumentos Constructor " Url="html/d2a5a39d-8298-fd22-9d56-a0aa23e719b6.htm" />
+      <HelpTOCNode Id="3b8799ee-c48e-43ca-8088-0ceae1539f23" Title="ItemEntidadeDocumentos Fields" Url="html/05c03140-fb81-ab46-b064-d4c538289fb2.htm">
+        <HelpTOCNode Title="_Documento Field" Url="html/34024b6d-ef43-73b8-5adc-70be638b1e3e.htm" />
+        <HelpTOCNode Title="_Entidade Field" Url="html/ed4225e7-d34b-f923-58ca-c3870b180f09.htm" />
+        <HelpTOCNode Title="itemEntidadeDocumentosID Field" Url="html/1c57878f-0a85-5d0a-f8ec-f564d639b63b.htm" />
+        <HelpTOCNode Title="ListaEntidade Field" Url="html/9bd73c16-758e-cee3-5053-3aacd00b8410.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="4c0a3dbd-d666-4416-9e51-0b4a7900bb66" Title="ItemEntidadeDocumentos Methods" Url="html/97b4d071-609d-6ccd-1e72-6a310a9280c4.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/4c4a7294-8c45-23b7-3373-72c0dcd32ba4.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/9dfa9bf0-67cc-cb41-85eb-6a502a82e3c4.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="b1e8145e-bff5-48eb-bcf6-5aa707a9ba9f" Title="ItemEntidadeDocumentos Properties" Url="html/7145af7d-cb39-5a67-64c1-528dedd969eb.htm">
+        <HelpTOCNode Title="_ItemEntidadeDocumentosID Property " Url="html/9d15a2e1-4063-8da4-32ef-94aa5502d564.htm" />
+        <HelpTOCNode Title="_ListaEntidade Property " Url="html/d41e18d9-67de-4d90-d3c5-cd1cdee47123.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="e74f8bbe-195d-42ae-9d0e-50cbc31bb183" Title="ItemMembrosDocumentos Class" Url="html/cbafda1c-ffb6-8f8c-5e9e-b0f2ab4acf5a.htm">
+      <HelpTOCNode Title="ItemMembrosDocumentos Constructor " Url="html/5ab90346-d266-f500-99f0-0cae7534fb7a.htm" />
+      <HelpTOCNode Id="e846e45d-1c58-48c7-8c1d-298b67ae39be" Title="ItemMembrosDocumentos Fields" Url="html/8258166f-a277-9856-f052-34e982fdc6e3.htm">
+        <HelpTOCNode Title="_Documento Field" Url="html/b183d467-f2bb-2114-e228-5abbe48d9425.htm" />
+        <HelpTOCNode Title="_Membros Field" Url="html/24d169d2-7e1b-cb07-c918-56366b3036f8.htm" />
+        <HelpTOCNode Title="itemMembrosDocumentosID Field" Url="html/21f8985d-4047-652b-1490-3adb02d826f0.htm" />
+        <HelpTOCNode Title="ListaMembros Field" Url="html/9a66626e-79bc-8ad6-960c-ae7913b9e2d0.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="0363f5f1-b6c4-4682-a704-5392ecd88a0e" Title="ItemMembrosDocumentos Methods" Url="html/b377658e-696f-c79d-2ec1-95590d0e645d.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/df1d2146-4819-22cb-2283-7efd88ca7adc.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/b3aa33a4-60af-671c-8622-2c00036e8adb.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="bbf93955-119d-41a7-b9ab-3586ad59cf1f" Title="ItemMembrosDocumentos Properties" Url="html/d8ba8943-cc74-3178-4adc-e6a9ef2902e0.htm">
+        <HelpTOCNode Title="_ItemMembrosDocumentosID Property " Url="html/e14eb3ab-5d6c-534f-b7ce-aefe9833f597.htm" />
+        <HelpTOCNode Title="_ListaMembros Property " Url="html/98107ef0-cf2a-321d-e6ce-b554c155b28c.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Id="86026815-e57e-475c-b501-0687e2d633c4" Title="Membros Class" Url="html/3dd9d023-d781-6331-3586-37742f5e5448.htm">
+      <HelpTOCNode Title="Membros Constructor " Url="html/34af3d93-f8ba-4582-1001-1542e7b64529.htm" />
+      <HelpTOCNode Id="955a95a3-f520-4f89-9c2b-d27a14b5a037" Title="Membros Fields" Url="html/4fbc5997-e1d9-19a0-cb48-4cb5108cf30c.htm">
+        <HelpTOCNode Title="bairro Field" Url="html/7ce4a4f0-fcb5-0ccf-16c5-252b7a5a3b79.htm" />
+        <HelpTOCNode Title="cep Field" Url="html/f7c5aa9b-acfd-7f50-854b-82ebb8ae5ef4.htm" />
+        <HelpTOCNode Title="cidade Field" Url="html/5ac9e6b9-37ba-0100-a0db-26528d4b4803.htm" />
+        <HelpTOCNode Title="conjugue Field" Url="html/5c3141cd-2761-fd9c-78e2-0c088fe58578.htm" />
+        <HelpTOCNode Title="dtCasamento Field" Url="html/7ea6620d-bcde-0edf-2311-1f61bfccd37f.htm" />
+        <HelpTOCNode Title="dtNascimento Field" Url="html/574c1b73-6ea4-b235-82bb-09a6c8df114e.htm" />
+        <HelpTOCNode Title="email Field" Url="html/fc7de6e8-ee8a-5135-e02b-69ebd943edcb.htm" />
+        <HelpTOCNode Title="estado Field" Url="html/b812b307-cb91-dd06-51e9-1cc49a78cf2e.htm" />
+        <HelpTOCNode Title="estadoCivil Field" Url="html/d9d39cb7-0118-80e9-1d91-2d69618e40f7.htm" />
+        <HelpTOCNode Title="firmaTrabalho Field" Url="html/e0c963af-9c7e-e083-8153-e66807d6c482.htm" />
+        <HelpTOCNode Title="foto Field" Url="html/1ebe2c2f-2aa5-39e2-7b8d-0f0805268b35.htm" />
+        <HelpTOCNode Title="logradouro Field" Url="html/9f91b2fc-dbb0-6eab-b99e-8910938e5244.htm" />
+        <HelpTOCNode Title="mae Field" Url="html/610d6872-f348-4394-4d62-c1452f0491e8.htm" />
+        <HelpTOCNode Title="membrosID Field" Url="html/788e9de7-9078-8a86-5dc5-fca5c21550b7.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/d5ba7b6c-f575-45f1-e757-f8aef43c5bea.htm" />
+        <HelpTOCNode Title="numero Field" Url="html/686cf876-8cbb-7b2a-3f69-f4c3d8932459.htm" />
+        <HelpTOCNode Title="pai Field" Url="html/7325b182-0c2e-b369-7a73-9c6742379162.htm" />
+        <HelpTOCNode Title="telefone Field" Url="html/3f4ea665-b7e2-8087-c7e9-4f55307efef4.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="5d58deb6-bb0d-477d-aaa6-a460e3ec151f" Title="Membros Methods" Url="html/3b7bb7cd-5cbb-46d4-512b-66e9f7b2e125.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/19eb3f35-e936-3599-70f2-d38027e78061.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/66c9a0ca-5ce3-2a22-5dc4-b9dc85176b20.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="44d4bd99-0340-4776-8470-bb10af116afd" Title="Membros Properties" Url="html/8809799a-7a66-8c64-c8ed-6d375676b2f0.htm">
+        <HelpTOCNode Title="_Bairro Property " Url="html/ac81f104-9f34-db6d-a548-31270c659e22.htm" />
+        <HelpTOCNode Title="_Cep Property " Url="html/ab184308-7300-15dd-f026-a57b89f63912.htm" />
+        <HelpTOCNode Title="_Cidade Property " Url="html/02e6733d-8e97-f85a-1070-f393c34e9c53.htm" />
+        <HelpTOCNode Title="_Conjugue Property " Url="html/9ec374d5-b2c0-0199-8314-06d531554b25.htm" />
+        <HelpTOCNode Title="_DtCasamento Property " Url="html/3a2adc98-8e9e-b092-0820-c7c36a15d9a3.htm" />
+        <HelpTOCNode Title="_DtNascimento Property " Url="html/d998fdaf-1050-d9d1-2639-94947359a1bc.htm" />
+        <HelpTOCNode Title="_Email Property " Url="html/1752dbc5-5e15-39c4-2223-a8207c48af21.htm" />
+        <HelpTOCNode Title="_Estado Property " Url="html/a7d6b1b0-6eb5-1c62-11b1-06042ec2015a.htm" />
+        <HelpTOCNode Title="_EstadoCivil Property " Url="html/d9ef11dd-85a2-16f7-0e50-f65e81caca36.htm" />
+        <HelpTOCNode Title="_FirmaTrabalho Property " Url="html/7c1d4371-4bdf-ecb5-e3c0-8e070bf2e34a.htm" />
+        <HelpTOCNode Title="_Foto Property " Url="html/c8f8fddb-dbb8-5a06-1fa6-931fa9cbf79e.htm" />
+        <HelpTOCNode Title="_Logradouro Property " Url="html/cbafa889-92b4-8032-9d59-9465116d6e2f.htm" />
+        <HelpTOCNode Title="_Mae Property " Url="html/9180fffe-2a90-2a74-cbb2-56b44f0465f6.htm" />
+        <HelpTOCNode Title="_MembrosID Property " Url="html/76d39f85-668c-98f4-06ac-dd1d437975f2.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/64dcc5c3-658d-0a7d-1d58-5ac9316d8126.htm" />
+        <HelpTOCNode Title="_Numero Property " Url="html/e761b4d8-0703-29c4-26e4-caf7dd974f49.htm" />
+        <HelpTOCNode Title="_Pai Property " Url="html/d29fba4e-40d7-deb0-1d39-cbc42876a351.htm" />
+        <HelpTOCNode Title="_Telefone Property " Url="html/04b98eb1-4d66-dd62-447e-2d4c5e7b2999.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Title="Paginas Enumeration" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+    <HelpTOCNode Id="01b0c65a-52be-482f-8b2b-a598a9e15338" Title="Perfil Class" Url="html/6aeb8197-b73b-6174-4009-77995c53df8b.htm">
+      <HelpTOCNode Title="Perfil Constructor " Url="html/23a678d9-d7a1-024d-1dca-db83d780bbc3.htm" />
+      <HelpTOCNode Id="67b018d0-dc8b-46e0-b53a-ea0186b5f987" Title="Perfil Fields" Url="html/3527362b-3b67-d8c6-5380-affe50d62cdc.htm">
+        <HelpTOCNode Title="alterar Field" Url="html/394fb653-e86b-6a84-54c6-a2b6c7d901ad.htm" />
+        <HelpTOCNode Title="descricao Field" Url="html/570f6c1c-9d21-c99a-9419-15c6fb3e9bed.htm" />
+        <HelpTOCNode Title="excluir Field" Url="html/9a68266c-4086-24fa-b685-7ef01b7ba17f.htm" />
+        <HelpTOCNode Title="incluir Field" Url="html/8adb8f28-0411-257b-124e-02c52161b1ba.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/b4fac3ef-f69e-c9ea-9f0a-58cc03410c45.htm" />
+        <HelpTOCNode Title="perfilID Field" Url="html/45ec2be8-d711-8810-4854-11ffa738ddd6.htm" />
+        <HelpTOCNode Title="pesquisar Field" Url="html/521972ed-10e9-05d4-c081-7be113292581.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="f93ec4b8-5da1-4867-926d-91b4057ee1e9" Title="Perfil Methods" Url="html/c900e63a-b699-efca-c2b2-7f2149e9f23b.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/7c26ecb3-bc76-e039-e797-d789b5f11730.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/ca700284-26dd-c45d-b418-13bd7a92933b.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="42a35538-4c10-4a7b-bf0d-84955f084951" Title="Perfil Properties" Url="html/25604198-b2b1-1874-20a5-0d243e946b08.htm">
+        <HelpTOCNode Title="_Alterar Property " Url="html/5b3cbe90-8f83-4265-1531-3f4c57961af6.htm" />
+        <HelpTOCNode Title="_Descricao Property " Url="html/4e6a7f83-9eb5-0f00-dadb-c6a9b2949294.htm" />
+        <HelpTOCNode Title="_Excluir Property " Url="html/61adcc50-283c-dac8-4a1e-dd438473d97a.htm" />
+        <HelpTOCNode Title="_Incluir Property " Url="html/72629460-3532-64ff-934c-cd217e9e172f.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/e6679c6c-619e-2384-dae2-deb465204602.htm" />
+        <HelpTOCNode Title="_PerfilID Property " Url="html/88f580ae-d798-dc33-8f55-d83be135a4ef.htm" />
+        <HelpTOCNode Title="_Pesquisar Property " Url="html/8e7c7c9e-bc6b-4999-b179-e1555753c23b.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+    <HelpTOCNode Title="Status Enumeration" Url="html/7a2f6542-0e9d-43ac-0096-bf5da43095bf.htm" />
+    <HelpTOCNode Id="c26158cf-3f16-4e27-b0e9-636ba3479b7f" Title="TipoDocumento Class" Url="html/948e254d-4945-e146-a49a-549de3828acf.htm">
+      <HelpTOCNode Title="TipoDocumento Constructor " Url="html/a0773e36-5be8-0fb5-f171-fa35f717305e.htm" />
+      <HelpTOCNode Id="b2ab55b1-31dd-4b6f-8ffd-980872ea5ed9" Title="TipoDocumento Fields" Url="html/5aefc91a-4d37-f626-4620-bd6a2fc5151f.htm">
+        <HelpTOCNode Title="modelo Field" Url="html/6917dce7-2006-7568-bfc8-0163ac916495.htm" />
+        <HelpTOCNode Title="nome Field" Url="html/5ad606d5-e0ee-bfc1-3afc-55d7a9f3e63a.htm" />
+        <HelpTOCNode Title="tipoDocumentoID Field" Url="html/e8b1fbd0-60f6-6bda-6377-15a42c923733.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="d24dad62-1827-4ce2-b5d0-21b6a4cf2c8c" Title="TipoDocumento Methods" Url="html/a5e41087-716f-5dea-a16d-f4a6da30e820.htm">
+        <HelpTOCNode Title="Dispose Method " Url="html/c5a813a5-a9a4-0199-b8ee-3f1faafe0aa4.htm" />
+        <HelpTOCNode Title="Finalize Method " Url="html/3c8311be-a551-16af-8d47-2a69e17c8db6.htm" />
+      </HelpTOCNode>
+      <HelpTOCNode Id="3d2a5de9-79b2-46b3-af92-675deb07a518" Title="TipoDocumento Properties" Url="html/acb5ebd6-6476-4308-a8e0-c9e5e9683a19.htm">
+        <HelpTOCNode Title="_Modelo Property " Url="html/27b46734-2767-fbc7-47b5-714547c2dede.htm" />
+        <HelpTOCNode Title="_Nome Property " Url="html/6a318e65-e361-7f0d-192a-4d92fe8155f8.htm" />
+        <HelpTOCNode Title="_TipoDocumentoID Property " Url="html/5593916f-a7c9-161f-240b-a41d22324fc1.htm" />
+      </HelpTOCNode>
+    </HelpTOCNode>
+  </HelpTOCNode>
+</HelpTOC>

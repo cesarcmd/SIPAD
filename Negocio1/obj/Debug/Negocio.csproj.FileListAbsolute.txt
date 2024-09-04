@@ -1,0 +1,13 @@
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.XML
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.dll
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.pdb
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\obj\Debug\Negocio.csprojResolveAssemblyReference.cache
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\obj\Debug\Negocio.dll
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\obj\Debug\Negocio.pdb
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\bin\Debug\Negocio.XML
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\bin\Debug\Negocio.dll
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\bin\Debug\Negocio.pdb
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\obj\Debug\Negocio.dll
+C:\Users\94021589287\Downloads\SIPAD - Final\SIPAD\Negocio1\obj\Debug\Negocio.pdb

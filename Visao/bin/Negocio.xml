@@ -1,0 +1,1208 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Negocio</name>
+    </assembly>
+    <members>
+        <member name="T:Negocio.BO.Criptografar">
+            <summary>
+            Esta classe refere-se a criptografia de senhas de usuarios.
+            </summary>
+        </member>
+        <!-- Badly formed XML comment ignored for member "M:Negocio.BO.Criptografar.CriptografaSenha(System.String)" -->
+        <!-- Badly formed XML comment ignored for member "M:Negocio.BO.Criptografar.DescriptografaSenha(System.String)" -->
+        <!-- Badly formed XML comment ignored for member "M:Negocio.BO.Criptografar.CriptografaSenha(System.String,System.String)" -->
+        <!-- Badly formed XML comment ignored for member "M:Negocio.BO.Criptografar.DescriptografaSenha(System.String,System.String)" -->
+        <!-- Badly formed XML comment ignored for member "M:Negocio.BO.Criptografar.compararStrings(System.String,System.String)" -->
+        <member name="T:Negocio.BO.DepartamentoBO">
+            <summary>
+            Esta classe refere-se a um departamento com lotação em determinado local.
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.DepartamentoBO.Apagar(Negocio.Model.Departamento)">
+            <summary>
+            Método que contém as condições para apaga um departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.DepartamentoBO.Buscar(Negocio.Model.Departamento)">
+            <summary>
+            Método que contém as condições para buscar um departamento
+            </summary>
+            <param name="objDepartamento">Parte do departamento que será localizado</param>
+        </member>
+        <member name="M:Negocio.BO.DepartamentoBO.BuscarPorID(System.Int32)">
+            <summary>
+            Método que contém as condições para buscar um departamento
+            </summary>
+            <param name="objDepartamentoID">ID do departamento que será localizado</param>
+        </member>
+        <member name="M:Negocio.BO.DepartamentoBO.Gravar(Negocio.Model.Departamento)">
+            <summary>
+            Método que contém as condições para gravar um departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será inserido ou alterado</param>
+        </member>
+        <member name="M:Negocio.BO.DepartamentoBO.BuscarTodos">
+            <summary>
+            Método que contém as condições para buscar todos departamento
+            </summary>
+        </member>
+        <member name="T:Negocio.BO.DocumentoBO">
+            <summary>
+            Classe que tem as condições em que um documento será recebido ou enviado.
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para apaga um documento
+            </summary>
+            <param name="objDocumento">Documento que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.Buscar(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para buscar um documento
+            </summary>
+            <param name="objDocumento">Parte do documento que será localizado</param>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.BuscarTodosCrescente">
+            <summary>
+            Método que contém as condições para buscar todos os documentos e exibi-lo em ordem crescente
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.BuscarTodosDecrecente">
+            <summary>
+            Método que contém as condições para buscar todos os documentos e exibi-lo em ordem decrescente
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.ControleNumeroDocumento(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para emitir o numero de um documento
+            </summary>
+            <param name="objDocumento">Documento usado para controle do numero do documento</param>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.Gravar(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para gravar ou alterar um documento
+            </summary>
+            <param name="objDocumento">Documento que será gravado</param>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.BuscarPorId(System.Int32)">
+            <summary>
+            Método que contém as condições para Buscar por ID um documento
+            </summary>
+            <param name="id">ID do documento que será localizado</param>
+        </member>
+        <member name="M:Negocio.BO.DocumentoBO.BuscarUltimoRegistro">
+            <summary>
+            Método que contém as condições para Bucar o ultimo documento inserido
+            </summary>
+        </member>
+        <member name="T:Negocio.BO.EntidadeBO">
+            <summary>
+            Classe de condição em relação a documento que foram enviou ou recebidos de
+            entidades (orgãos públicos, membros ou empresas) externas.
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.EntidadeBO.Apagar(Negocio.Model.Entidade)">
+            <summary>
+            Método que contém as condições para apaga uma entidade
+            </summary>
+            <param name="objEntidade">Entidade que será apagada</param>
+        </member>
+        <member name="M:Negocio.BO.EntidadeBO.Buscar(Negocio.Model.Entidade)">
+            <summary>
+            Método que contém as condições para busca uma entidade
+            </summary>
+            <param name="objEntidade">Entidade que será localizada por nome</param>
+        </member>
+        <member name="M:Negocio.BO.EntidadeBO.BuscarPorID(System.Int32)">
+            <summary>
+            Método que contém as condições para busca uma entidade
+            </summary>
+            <param name="entidadeID">ID da entidade que será localizada</param>
+        </member>
+        <member name="M:Negocio.BO.EntidadeBO.BuscarTodos">
+            <summary>
+            Método que contém as condições para busca todos entidade
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.EntidadeBO.Gravar(Negocio.Model.Entidade)">
+            <summary>
+            Método que contém as condições para grava ou altera uma entidade
+            </summary>
+            <param name="objEntidade">Entidade que será gravada</param>
+        </member>
+        <member name="T:Negocio.BO.FuncionarioBO">
+            <summary>
+            Esta classe refere-se a um funcionário com lotação em determinado local.
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.FuncionarioBO.Apagar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que contém as condições para apaga um funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.FuncionarioBO.Buscar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que contém as condições para buscar um funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será logalizado por nome</param>
+        </member>
+        <member name="M:Negocio.BO.FuncionarioBO.Gravar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que contém as condições para gravar ou alterar um funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será gravado</param>
+        </member>
+        <member name="M:Negocio.BO.FuncionarioBO.ValidaUsuario(System.String,System.String)">
+            <summary>
+            Método que contém as condições para validar usuario
+            </summary>
+            <param name="login">Usuario do funcionário</param>
+            <param name="senha">Senha do funcionário</param>
+        </member>
+        <member name="M:Negocio.BO.FuncionarioBO.BuscarPorId(System.Int32)">
+            <summary>
+            Método que contém as condições para buscar funcionario por ID
+            </summary>
+            <param name="id">ID do funcionário que será localizado</param>
+        </member>
+        <member name="T:Negocio.BO.ItemEntidadeDocumentoBo">
+            <summary>
+            Classe de condição em relação o item dos documento que foram enviou ou
+            recebidos de entidades (orgãos públicos, membros ou empresas) externas.
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.ItemEntidadeDocumentoBo.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para apaga o item do documento da entidade
+            </summary>
+            <param name="objDocumento">Parametro para apagar todos os itens de entidade do documento</param>
+        </member>
+        <member name="M:Negocio.BO.ItemEntidadeDocumentoBo.Buscar(Negocio.Model.ItemEntidadeDocumentos)">
+            <summary>
+            Método que contém as condições para busca o item do documento da entidade
+            </summary>
+            <param name="ItemEntidadeDocumento">Parametro para buscar todos os itens de entidade do documento</param>
+        </member>
+        <member name="M:Negocio.BO.ItemEntidadeDocumentoBo.Gravar(Negocio.Model.ItemEntidadeDocumentos)">
+            <summary>
+            Método que contém as condições para grava o item do documento da entidade
+            </summary>
+            <param name="ItemEntidadeDocumento">Parametro para gravar ou alterar todos os itens de entidade do documento</param>
+        </member>
+        <member name="T:Negocio.BO.ItemMembrosDocumentosBo">
+            <summary>
+            Método que contém as condições para gravar ou alterar e bucar o item de um
+            membro
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.ItemMembrosDocumentosBo.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Método que contém as condições para apaga o item do documento da membro
+            </summary>
+            <param name="objDocumento">Parametro para apagar todos os itens de membros do documento</param>
+        </member>
+        <member name="M:Negocio.BO.ItemMembrosDocumentosBo.Buscar(Negocio.Model.ItemMembrosDocumentos)">
+            <summary>
+            Método que contém as condições para busca o item do documento da membro
+            </summary>
+            <param name="ItemMembrosDocumento">Parametro para buscar todos os itens de membros do documento</param>
+        </member>
+        <member name="M:Negocio.BO.ItemMembrosDocumentosBo.Gravar(Negocio.Model.ItemMembrosDocumentos)">
+            <summary>
+            Método que contém as condições para grava o item do documento da membro
+            </summary>
+            <param name="ItemMembrosDocumento">Parametro para gravar ou alterar todos os itens de membros do documento</param>
+        </member>
+        <member name="T:Negocio.BO.MembrosBO">
+            <summary>
+            Esta classe vai armazenar as condições em que um membro da organização
+            inserido
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.MembrosBO.Apagar(Negocio.Model.Membros)">
+            <summary>
+            Método que contém as condições para apaga um membro
+            </summary>
+            <param name="objMembro">Membro que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.MembrosBO.Buscar(Negocio.Model.Membros)">
+            <summary>
+            Método que contém as condições para buscar um membro
+            </summary>
+            <param name="objMembro">Membro que será buscado pelo nome</param>
+        </member>
+        <member name="M:Negocio.BO.MembrosBO.BuscarPorID(System.Int32)">
+            <summary>
+            Método que contém as condições para buscar um membro
+            </summary>
+            <param name="id">Membro que será localizado pelo ID</param>
+        </member>
+        <member name="M:Negocio.BO.MembrosBO.BuscarTodos">
+            <summary>
+            Método que contém as condições para buscar todos membro
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.MembrosBO.Gravar(Negocio.Model.Membros)">
+            <summary>
+            Método que contém as condições para gravar ou alterar um membro
+            </summary>
+            <param name="objMembro">Membro que será gravado</param>
+        </member>
+        <member name="T:Negocio.BO.PerfilBO">
+            <summary>
+            Classe de condição em relação aos perfis dos funcionários
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.PerfilBO.Apagar(Negocio.Model.Perfil)">
+            <summary>
+            Método que contém as condições para apaga um perfil
+            </summary>
+            <param name="objPerfil">Perfil que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.PerfilBO.Buscar(Negocio.Model.Perfil)">
+            <summary>
+            Método que contém as condições para buscar um perfil
+            </summary>
+            <param name="objPerfil">Perfil que será localizado pelo nome</param>
+        </member>
+        <member name="M:Negocio.BO.PerfilBO.Gravar(Negocio.Model.Perfil)">
+            <summary>
+            Método que contém as condições para gravar ou alterar um perfil
+            </summary>
+            <param name="objPerfil">Perfil que será gravado</param>
+        </member>
+        <member name="M:Negocio.BO.PerfilBO.BuscaPorId(System.Int32)">
+            <summary>
+            Valida o Funcionario atribuindo des permições de acesso
+            </summary>
+            <param name="perfilID">Perfil que será localizado pelo ID</param>
+        </member>
+        <member name="M:Negocio.BO.PerfilBO.BuscarTodos">
+            <summary>
+            Método que contém as condições para buscar todos perfil
+            </summary>
+        </member>
+        <member name="T:Negocio.BO.TipoDocumentoBO">
+            <summary>
+            Classe de condição em relação aos tipos de documentos
+            </summary>
+        </member>
+        <member name="M:Negocio.BO.TipoDocumentoBO.Apagar(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que contém as condições para apaga um tipo de documento
+            </summary>
+            <param name="objTipoDocumento">Tipo de documento que será apagado</param>
+        </member>
+        <member name="M:Negocio.BO.TipoDocumentoBO.Buscar(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que contém as condições para buscar um tipo de documento
+            </summary>
+            <param name="objTipoDocumento">Tipo de documento que será logalizado pelo nome</param>
+        </member>
+        <member name="M:Negocio.BO.TipoDocumentoBO.BuscarTodos">
+            <summary>
+            Método que contém as condições para buscar todos os tipos de documentos
+            </summary> 
+        </member>
+        <member name="M:Negocio.BO.TipoDocumentoBO.Gravar(Negocio.Model.TipoDocumento)">
+            <summary>
+             Método que contém as condições para gravar um tipo de documento
+             </summary>
+             <param name="objTipoDocumento">Tipo de documento que será gravado ou alterado</param>
+        </member>
+        <member name="M:Negocio.BO.TipoDocumentoBO.BuscarPorId(System.Int32)">
+            <summary>
+             Método que contém as condições para buscar um tipo de documento pelo id
+             </summary>
+             <param name="id">Tipo de documento que será localizado pelo ID</param>
+        </member>
+        <member name="T:Negocio.DAO.ConexaoBanco">
+            <summary>
+            Classe de conexão com o banco de dados
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.ConexaoBanco.Busca(System.Data.SqlClient.SqlCommand)">
+            <summary>
+            Método que faz a busca no banco de dados
+            </summary>
+            <param name="comando">Comando SQL de busca</param>
+        </member>
+        <member name="M:Negocio.DAO.ConexaoBanco.Conectar">
+            <summary>
+            Método que faz a conexão com o banco de dados
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.ConexaoBanco.Crud(System.Data.SqlClient.SqlCommand)">
+            <summary>
+            Método que faz o CRUD no banco de dados
+            </summary>
+            <param name="comando">Comando SQL que será realizado o CRUD</param>
+        </member>
+        <member name="T:Negocio.DAO.DepartamentoDAO">
+            <summary>
+            Esta classe refere-se aos dados dos departamentos.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.Alterar(Negocio.Model.Departamento)">
+            <summary>
+            Método que altera o departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será alterado no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.Apagar(Negocio.Model.Departamento)">
+            <summary>
+            Método que apaga o departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será apagado no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.Inserir(Negocio.Model.Departamento)">
+            <summary>
+            Método que inseri o departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será inserido no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.Localizar(Negocio.Model.Departamento)">
+            <summary>
+            Método que localiza o departamento
+            </summary>
+            <param name="objDepartamento">Departamento que será localizado no banco pelo nome</param>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.LocalizarPorID(System.Int32)">
+            <summary>
+            Método que localiza o departamento
+            </summary>
+            <param name="ID">Departamento que será localizado no banco pelo ID</param>
+        </member>
+        <member name="M:Negocio.DAO.DepartamentoDAO.LocalizarTodos">
+            <summary>
+            Método que localiza todos os departamentos
+            </summary>
+        </member>
+        <member name="T:Negocio.DAO.DocumentoDAO">
+            <summary>
+            Classe que mantem o documento recebido ou enviado.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.Alterar(Negocio.Model.Documento)">
+            <summary>
+            Método que altera o documento
+            </summary>
+            <param name="objDocumento">Documento que será alterado no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Método que apaga o documento
+            </summary>
+            <param name="objDocumento">Documento que será apagado no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.Inserir(Negocio.Model.Documento)">
+            <summary>
+            Método que armazena o documento
+            </summary>
+            <param name="objDocumento">Documento que será inserido no banco</param>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.Localizar(System.String,System.String)">
+            <summary>
+            Método que localiza o documento
+            </summary>
+            <param name="ano">Ano do documento para ser localizado no banco de dados</param>
+            <param name="numeroDoc">Numero do documento para ser localizado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.LocalizarTodosDecrescente">
+            <summary>
+            Método que localiza todos os documentos na ordem decrescente
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.LocalizarTodosCrescente">
+            <summary>
+            Método que localiza todos os documentos na ordem crescente
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.LocalizarPorId(System.Int32)">
+            <summary>
+            Método que localiza o documento por id
+            </summary>
+            <param name="id">ID do documento para ser localizado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.LocalizarUltimoRegistro">
+            <summary>
+            Método que localiza o ultimo documento registrado
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.DocumentoDAO.LocalizarUltimoRegistroDigitalizado">
+            <summary>
+            Método que localiza o ultimo registro de documento que não foi digitalizado
+            </summary>
+        </member>
+        <member name="T:Negocio.DAO.EntidadeDAO">
+            <summary>
+            Mantem documentos que foram enviou ou recebidos de entidades (orgãos públicos,
+            membros ou empresas) externas.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.Alterar(Negocio.Model.Entidade)">
+            <summary>
+            Método que altera a entidade
+            </summary>
+            <param name="objEntidade">Entidade que será alterado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.Apagar(Negocio.Model.Entidade)">
+            <summary>
+            Método que apaga a entidade
+            </summary>
+            <param name="objEntidade">Entidade que será apagada no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.Inserir(Negocio.Model.Entidade)">
+            <summary>
+            Método que armazena a entidade
+            </summary>
+            <param name="objEntidade">Entidade que será inserida no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.LocalizaPorNome(Negocio.Model.Entidade)">
+            <summary>
+            Método que busca a entidade
+            </summary>
+            <param name="objEntidade">Entidade que será logalizada pelo nome no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.LocalizaPorID(System.Int32)">
+            <summary>
+            Método que busca uma entidade pelo id
+            </summary>
+            <param name="id">Entidade que será logalizada pelo ID no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.EntidadeDAO.LocalizaTodos">
+            <summary>
+            Método que busca todas as entidades
+            </summary>
+        </member>
+        <member name="T:Negocio.DAO.FuncionarioDAO">
+            <summary>
+            Esta classe refere-se aos dados dos funcionários com lotação em determinado
+            local.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.Alterar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que altera o funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será alterado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.Apagar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que apaga o funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será apagado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.Inserir(Negocio.Model.Funcionario)">
+            <summary>
+            Método que armazenado o funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será inserido no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.Localizar(Negocio.Model.Funcionario)">
+            <summary>
+            Método que localiza o funcionário
+            </summary>
+            <param name="objFuncionario">Funcionário que será localizado pelo nome no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.LocalizarUsuario(System.String)">
+            <summary>
+            Método que localiza o usuario
+            </summary>
+            <param name="usuario">Usuário do funcionário para ser localizado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.FuncionarioDAO.LocalizarPorId(System.Int32)">
+            <summary>
+            Método que localiza o funcionário pelo id
+            </summary>
+            <param name="id">Funcionário que será localizado através do seu ID no banco de dados</param>
+        </member>
+        <member name="T:Negocio.DAO.ItemEntidadeDocumentoDAO">
+            <summary>
+            Mantem o item do documentos que foram enviou ou recebidos de entidades (orgãos
+            públicos, membros ou empresas) externas.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.ItemEntidadeDocumentoDAO.Alterar(Negocio.Model.ItemEntidadeDocumentos)">
+            <summary>
+            Método que altera o item da entidade
+            </summary>
+            <param name="objItemEntidadeDocumento">Item de entidade que será altedado</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemEntidadeDocumentoDAO.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Metodo que Apaga o item
+            </summary>
+            <param name="objDocumento">Item de entidade que será apagado</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemEntidadeDocumentoDAO.Inserir(Negocio.Model.ItemEntidadeDocumentos)">
+            <summary>
+            Método que armazena o item da entidade
+            </summary>
+            <param name="itemEntidadeDocumento">Item de entidade que será inserido</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemEntidadeDocumentoDAO.LocalizarPorDocumentoID(Negocio.Model.ItemEntidadeDocumentos)">
+            <summary>
+            Método que busca a entidade
+            </summary>
+            <param name="itemEntidadeDocumento">Item de entidade que será localizado pelo seu ID</param>
+        </member>
+        <member name="T:Negocio.DAO.ItemMembrosDocumentoDAO">
+            <summary>
+            Esta classe vai armazenar item dos dados dos membros da organização
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.ItemMembrosDocumentoDAO.Alterar(Negocio.Model.ItemMembrosDocumentos)">
+            <summary>
+            Método que altera o item da membro
+            </summary>
+            <param name="ItemMembrosDocumento">Item de membro que será altedado</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemMembrosDocumentoDAO.Apagar(Negocio.Model.Documento)">
+            <summary>
+            Método que apaga o item da membro
+            </summary>
+            <param name="objDocumentos">Item de membro que será apagado</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemMembrosDocumentoDAO.Inserir(Negocio.Model.ItemMembrosDocumentos)">
+            <summary>
+            Metodo que Apaga o item
+            </summary>
+            <param name="ItemMembrosDocumento">Item de membro que será inserido</param>
+        </member>
+        <member name="M:Negocio.DAO.ItemMembrosDocumentoDAO.LocalizarPorMembrosID(Negocio.Model.ItemMembrosDocumentos)">
+            <summary>
+            Método que localiza o item da membro
+            </summary>
+            <param name="ItemMembrosDocumento">Item de membro que será localizado pelo seu ID</param>
+        </member>
+        <member name="T:Negocio.DAO.MembrosDAO">
+            <summary>
+            Esta classe vai armazenar os dados dos membros da organização
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.Alterar(Negocio.Model.Membros)">
+            <summary>
+            Método que altera o membro
+            </summary>
+            <param name="objMembros">Membro que será alterado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.Apagar(Negocio.Model.Membros)">
+            <summary>
+            Método que apaga o membro
+            </summary>
+            <param name="objMembros">Membro que será apagado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.Inserir(Negocio.Model.Membros)">
+            <summary>
+            Método que armazena o membro
+            </summary>
+            <param name="objMembros">Membro que será inserido no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.LocalizarPorNome(Negocio.Model.Membros)">
+            <summary>
+            Método que busca o membro
+            </summary>
+            <param name="objMembros">Membro que será localizado pelo seu nome no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.LocalizarPorID(System.Int32)">
+            <summary>
+            Método que busca o membro pelo id
+            </summary>
+            <param name="id">Membro que será localizado pelo seu ID no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.MembrosDAO.LocalizarTodos">
+            <summary>
+            Método que busca todos os membros
+            </summary>
+        </member>
+        <member name="T:Negocio.DAO.PerfilDAO">
+            <summary>
+            Classe responsável pelas permissões de cada Funcionário.
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.Alterar(Negocio.Model.Perfil)">
+            <summary>
+            Método que altera o perfil armazenado
+            </summary>
+            <param name="objPerfil">Perfil que será alterado</param>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.Apagar(Negocio.Model.Perfil)">
+            <summary>
+            Método que apaga o perfil armazenado
+            </summary>
+            <param name="objPerfil">Perfil que será apagado</param>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.Inserir(Negocio.Model.Perfil)">
+            <summary>
+            Método que armazenado o perfil
+            </summary>
+            <param name="objPerfil">Perfil que será inserido</param>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.LocalizarPorId(System.Int32)">
+            <summary>
+            Método que localiza o perfil por ID
+            </summary>
+            <param name="Id">ID do perfil para ser localizado</param>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.Localizar(Negocio.Model.Perfil)">
+            <summary>
+            Método que localiza o perfil
+            </summary>
+            <param name="objPerfil">Nome do perfil para ser localizado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.PerfilDAO.LocalizarTodos">
+            <summary>
+            Método que localiza todos os perfis
+            </summary>
+        </member>
+        <member name="T:Negocio.DAO.TipoDocumentoDAO">
+            <summary>
+            Esta classe vai armazenar os dados dos tipos de documentos da organização
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.Alterar(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que altera o tipo de documento armazenado
+            </summary>
+            <param name="objTipoDocumento">Tipo de documento para ser alterado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.Apagar(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que apagar o tipo de documento armazenado
+            </summary>
+            <param name="objTipoDocumento">Tipo de documento para ser apagado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.Inserir(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que inserir o tipo de documento no banco de dados
+            </summary>
+            <param name="objTipoDocumento">Tipo de documento para ser inserido no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.LocalizarPorNome(Negocio.Model.TipoDocumento)">
+            <summary>
+            Método que localizar o tipo de documento pelo nome
+            </summary>
+            <param name="objTipoDocumento">Nome do tipo de documento para ser localizado no banco de dados</param>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.LocalizarTodos">
+            <summary>
+            Método que localizar todos os tipo de documento
+            </summary>
+        </member>
+        <member name="M:Negocio.DAO.TipoDocumentoDAO.LocalizarPorID(System.Int32)">
+            <summary>
+            Método que localizar todos os tipo de documento
+            </summary>
+            <param name="ID">ID do tipo de documento para ser localizado no banco de dados</param>
+        </member>
+        <member name="T:Negocio.Model.Departamento">
+            <summary>
+            Esta classe vai armazenar os departamentos da organização
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Departamento.departamentoID">
+            <summary>
+            Atributo que recebe o ID do departamento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Departamento.descricao">
+            <summary>
+            Atributo que recebe a descrição do departamento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Departamento.nome">
+            <summary>
+            Atributo que recebe o nome do departamento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Departamento.Funcionario">
+            <summary>
+            Atributo que recebe o funcionario
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Documento">
+            <summary>
+            Classe que mantem o documento recebido ou enviado.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.anoDocumento">
+            <summary>
+            Atributo que recebe o ano do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.digitalizacao">
+            <summary>
+            Atributo que recebe o caminho do documento digitalizado
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.documentoID">
+            <summary>
+            Atributo que recebe o ID do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.numeroDocumento">
+            <summary>
+            Atributo que recebe o numero do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.paragrafo">
+            <summary>
+            Atributo que recebe o primeiro paragrafo do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.texto">
+            <summary>
+            Atributo que recebe a texto do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.tratamento">
+            <summary>
+            Atributo que recebe o tratamento para o destinatário do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.departamento">
+            <summary>
+            Atributo que recebe o departamento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Documento.tipoDocumento">
+            <summary>
+            Atributo que recebe o tipo de documento
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Entidade">
+            <summary>
+            Mantem documentos que foram enviou ou recebidos de entidades (orgãos públicos,
+            membros ou empresas) externas.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.bairro">
+            <summary>
+            Atributo que recebe o bairro da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.cep">
+            <summary>
+            Atributo que recebe o cep da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.cidade">
+            <summary>
+            Atributo que recebe a cidade da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.cnpj">
+            <summary>
+            Atributo que recebe o cnpj da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.contato">
+            <summary>
+            Atributo que recebe o contato da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.entidadeID">
+            <summary>
+            Atributo que recebe o ID da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.estado">
+            <summary>
+            Atributo que recebe o estado da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.logradouro">
+            <summary>
+            Atributo que recebe o logradouro da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.nome">
+            <summary>
+            Atributo que recebe o nome da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.numero">
+            <summary>
+            Atributo que recebe o cep da entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Entidade.telefone">
+            <summary>
+            Atributo que recebe o telefone da entidade
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Funcionario">
+            <summary>
+            Esta classe refere-se a um funcionário com lotação em determinado local.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.bairro">
+            <summary>
+            Atributo que recebe o bairro do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.cep">
+            <summary>
+            Atributo que recebe o cep do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.cidade">
+            <summary>
+            Atributo que recebe a cidade do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.dtNascimento">
+            <summary>
+            Atributo que recebe a data de nascimento do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.email">
+            <summary>
+            Atributo que recebe a e-mail do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.estado">
+            <summary>
+            Atributo que recebe o estado do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.estadoCivil">
+            <summary>
+            Atributo que recebe o estado civil do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.funcionarioID">
+            <summary>
+            Atributo que recebe o ID do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.logradouro">
+            <summary>
+            Atributo que recebe o logradouro do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.mae">
+            <summary>
+            Atributo que recebe a mãe do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.nome">
+            <summary>
+            Atributo que recebe o nome do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.numero">
+            <summary>
+            Atributo que recebe o número do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.pai">
+            <summary>
+            Atributo que recebe o pai do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.salario">
+            <summary>
+            Atributo que recebe o salário do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.senha">
+            <summary>
+            Atributo que recebe a senha do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.telefone">
+            <summary>
+            Atributo que recebe o telefone do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.foto">
+            <summary>
+            Atributo que recebe o usuário do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.usuario">
+            <summary>
+            Atributo que recebe o telefone do funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Funcionario.Perfil">
+            <summary>
+            Atributo que recebe o perfil do funcionário
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.ItemEntidadeDocumentos">
+            <summary>
+            Classe que mantem o item dos entidade para os documentos.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemEntidadeDocumentos.itemEntidadeDocumentosID">
+            <summary>
+            Atributo que recebe o ID do Item da Entidade para o Documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemEntidadeDocumentos._Entidade">
+            <summary>
+            Atributo que recebe a Entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemEntidadeDocumentos._Documento">
+            <summary>
+            Atributo que recebe o Documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemEntidadeDocumentos.ListaEntidade">
+            <summary>
+            Atributo que recebe uma lista de Entidade
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.ItemMembrosDocumentos">
+            <summary>
+            Classe que mantem o item dos Membros para os documentos.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemMembrosDocumentos.itemMembrosDocumentosID">
+            <summary>
+            Atributo que recebe o ID do item do membro para documentos.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemMembrosDocumentos._Membros">
+            <summary>
+            Atributo que recebe o membro.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemMembrosDocumentos._Documento">
+            <summary>
+            Atributo que recebe o documento.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.ItemMembrosDocumentos.ListaMembros">
+            <summary>
+            Atributo que recebe uma lista de membro.
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Membros">
+            <summary>
+            Esta classe vai armazenar os membros da organização
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.bairro">
+            <summary>
+            Atributo que recebe o bairro do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.cep">
+            <summary>
+            Atributo que recebe o cep do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.cidade">
+            <summary>
+            Atributo que recebe a cidade do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.conjugue">
+            <summary>
+            Atributo que recebe o conjugue do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.dtCasamento">
+            <summary>
+            Atributo que recebe a data do casamento do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.dtNascimento">
+            <summary>
+            Atributo que recebe a data de nascimento do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.email">
+            <summary>
+            Atributo que recebe o e-mail do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.estado">
+            <summary>
+            Atributo que recebe o estado do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.estadoCivil">
+            <summary>
+            Atributo que recebe o estado civil do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.firmaTrabalho">
+            <summary>
+            Atributo que recebe a firma ou órgão que o membro trabalha
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.logradouro">
+            <summary>
+            Atributo que recebe o logradouro do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.mae">
+            <summary>
+            Atributo que recebe a mãe do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.membrosID">
+            <summary>
+            Atributo que recebe o ID do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.nome">
+            <summary>
+            Atributo que recebe o nome do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.numero">
+            <summary>
+            Atributo que recebe o número do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.pai">
+            <summary>
+            Atributo que recebe o pai do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.telefone">
+            <summary>
+            Atributo que recebe o telefone do membro
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Membros.foto">
+            <summary>
+            Atributo que recebe o foto do membro
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Paginas">
+            <summary>
+            Essa classe armazena os valores dos formulários para ser dado a permissão de
+            acesso no perfil.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.departamento">
+            <summary>
+            Atribui valor para o formulario departamento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.documentos">
+            <summary>
+            Atribui valor para o formulario documentos
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.entidade">
+            <summary>
+            Atribui valor para o formulario entidade
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.funcionario">
+            <summary>
+            Atribui valor para o formulario funcionário
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.membros">
+            <summary>
+            Atribui valor para o formulario de membros
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.perfil">
+            <summary>
+            Atribui valor para o formulario perfil
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Paginas.tipoDocumento">
+            <summary>
+            Atribui valor para o formulario Tipo Documento
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Perfil">
+            <summary>
+            Esta classe diz qual será as permissões de cada Funcionário.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.alterar">
+            <summary>
+            Atributo que recebe a permissão de alterar os registros
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.descricao">
+            <summary>
+            Atributo que recebe a descrição do perfil
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.excluir">
+            <summary>
+            Atributo que recebe a permissão de excluir os registros
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.incluir">
+            <summary>
+            Atributo que recebe a permissão de incluir os registros
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.nome">
+            <summary>
+            Atributo que recebe o nome do perfil
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.perfilID">
+            <summary>
+            Atributo que recebe o ID
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Perfil.pesquisar">
+            <summary>
+            Atributo que recebe a permissão de perquisar os registros
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.Status">
+            <summary>
+            Essa Classe indicará se o documento foi recebido ou enviado
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Status.Recebido">
+            <summary>
+            Informa se documento foi recebido
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.Status.Enviado">
+            <summary>
+            Informa se documento foi enviado
+            </summary>
+        </member>
+        <member name="T:Negocio.Model.TipoDocumento">
+            <summary>
+            Classe que mantem o Tipo de Documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.TipoDocumento.modelo">
+            <summary>
+            O modelo de layout do documento será inserido, atraves de um arquivo .doc comum
+            com as tags especificadas, ou se seguirar o documento padrão.
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.TipoDocumento.nome">
+            <summary>
+            Atributo que recebe o nome do tipo do documento
+            </summary>
+        </member>
+        <member name="F:Negocio.Model.TipoDocumento.tipoDocumentoID">
+            <summary>
+            Atributo que recebe o ID do tipo de documento
+            </summary>
+        </member>
+        <member name="P:Negocio.Model.TipoDocumento._Modelo">
+            <summary>
+            O modelo de layout do documento será inserido, atraves de um arquivo .doc comum
+            com as tags especificadas, ou se seguirar o documento padrão.
+            </summary>
+        </member>
+    </members>
+</doc>

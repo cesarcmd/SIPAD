@@ -1,0 +1,38 @@
+﻿body {
+    background-color: darkblue;
+}
+
+#cabecalho {
+    background-image: linear-gradient(to right, #b2b3c8, darkblue, #b2b3c8);
+}
+
+#conteudo {
+    background-color: white;
+    height: auto;
+    width: auto;
+}
+
+#rodape h4, h5 {
+    text-align: center;
+    font-style: oblique;
+    color: white;
+}
+
+
+.centralizar {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.imgFoto {
+    width: 3cm;
+    height: 4cm;
+}
+
+/* Faz o drop down abrir automaticamente ao passar o mouse */
+.dropdown-menu { margin: 0px!important; }
+.dropdown-menu li { padding: 0px!important; }
+ul.nav li.dropdown:hover { background-color: #e5e5e5; }
+ul.nav li.dropdown:hover > ul.dropdown-menu { display: block; }
+a.menu:after, .dropdown-toggle:after { content: none; }

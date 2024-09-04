@@ -1,0 +1,83 @@
+﻿<%@ Master Language="C#" MasterPageFile="~/masterExterna.Master" AutoEventWireup="true" CodeBehind="masterInterna.master.cs" Inherits="Visao.masterInterna" %>
+
+<asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
+</asp:Content>
+<asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
+    <div class="row">
+        <div class="col-md-12 col-lg-12 col-sm-12 col-xs-12 navbar navbar-default container">
+            <nav role="navigation">
+                <div>
+                    <!-- Marca e alternância se agrupados para melhor visualização móvel-->
+                    <div class="navbar-header">
+                        <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#botaoMenu">
+                            <span class="sr-only">Toggle navigation</span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                            <span class="icon-bar"></span>
+                        </button>
+                    </div>
+                    <!-- Coletar os links de navegação, formulários e outros conteúdos para alternar -->
+                    <div class="collapse navbar-collapse" id="botaoMenu">
+                        <ul class="nav navbar-nav">
+
+                            <!-- Link Início -->
+
+                            <li><a href="WFIndex.aspx">Início</a></li>
+
+                            <!-- Menu Registrar -->
+
+                            <li id="liRegistrar" runat="server" class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Registrar <span class="caret"></span></a>
+                                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+                                    <li id="liMembros" runat="server"><a href="WFMembros.aspx">Membros</a></li>
+                                    <li id="liEntidade" runat="server"><a href="WFEntidade.aspx">Entidade</a></li>
+                                </ul>
+                            </li>
+
+                            <!-- Menu Administrar -->
+
+                            <li id="liAdministrar" runat="server" class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Administrar <span class="caret"></span></a>
+                                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+                                    <li id="liFuncionario" runat="server"><a href="WFFuncionario.aspx">Funcionário</a></li>
+                                    <li id="liDepartamento" runat="server"><a href="WFDepartamento.aspx">Departamento</a></li>
+                                    <li id="liPerfil" runat="server"><a href="WFPerfil.aspx">Perfil</a></li>
+                                </ul>
+                            </li>
+
+                            <!-- Menu Documentos -->
+
+                            <li id="liDocumentosMenu" runat="server" class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Documentos <span class="caret"></span></a>
+                                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+                                    <li id="liDocumento" runat="server"><a href="WFDocumentos.aspx">Documento</a></li>
+                                    <li id="liTipoDocumento" runat="server"><a href="WFTipoDocumento.aspx">Tipo de Documento</a></li>
+                                </ul>
+                            </li>
+
+
+                        </ul>
+
+                        <!-- Menu Manuais e Sair -->
+
+                        <ul class="nav navbar-nav navbar-right">
+                            <li id="li1" runat="server" class="dropdown">
+                                <a href="#" class="dropdown-toggle" data-toggle="dropdown">Manuais <span class="caret"></span></a>
+                                <ul class="dropdown-menu" role="menu" aria-labelledby="dLabel">
+                                    <li><a href="Manuais/Usuario/Manual do Usuario - SIPAD.html" target="_blank">Manual do Usuario</a></li>
+                                    <li><a href="Manuais/Desenvolvedor/index.html" target="_blank">Manual do Desenvolvedor</a></li>
+                                </ul>
+                            </li>
+                            <li><a href="WFLogin.aspx">Sair</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </div>
+
+        <div class="col-md-12 col-lg-12 col-sm-12 col-xs-12">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder2" runat="server">
+            </asp:ContentPlaceHolder>
+        </div>
+    </div>
+</asp:Content>

@@ -1,0 +1,469 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shfbBuild product="Sandcastle Help File Builder" version="2015.1.12.0" projectFile="D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\Manual do Desenvolvedor - SIPAD.shfbproj" started="03/06/2015 16:51:05">
+<buildStep step="Initializing">
+Finding tools...
+The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\&#39;
+Locating components in the following folder(s):
+   D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor
+Using presentation style &#39;VS2013&#39; located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013&#39;
+Loading and initializing plug-ins...
+Lightweight Website Style Version 2015.1.12.0
+Copyright &#169; 2006-2015, Eric Woodruff, All Rights Reserved
+Portions Copyright &#169; 2014, Sam Harwell, All Rights Reserved
+</buildStep>
+<buildStep step="ValidatingDocumentationSources">
+Validating and copying documentation source information
+Source: D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.dll
+    Found assembly &#39;D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.dll&#39;
+Source: D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.xml
+
+Copying XML comments files
+    D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Negocio1\bin\Debug\Negocio.XML -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Negocio.XML
+</buildStep>
+<buildStep step="GenerateSharedContent">
+Generating shared content files (pt-BR, Portugu&#234;s (Brasil))...
+SHFB: Warning BE0003: Sandcastle shared content for the &#39;pt-BR, Portugu&#234;s (Brasil)&#39; language could not be found.  Using &#39;en-US, English (US)&#39; defaults.
+<plugIn name="Lightweight Website Style" behavior="After" priority="1000">
+</plugIn>    Last step completed in 00:00:00,3160
+</buildStep>
+<buildStep step="GenerateApiFilter">
+Generating API filter for MRefBuilder...
+    Last step completed in 00:00:00,0170
+</buildStep>
+<buildStep step="GenerateReflectionInfo">
+Generating reflection information...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
+Compila‡&#198;o de 03/06/2015 16:51:07 iniciada.
+Projeto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\GenerateRefInfo.proj&quot; no n&#162; 1 (destinos padr&#198;o).
+PrepareForBuild:
+  Criando o diret&#162;rio &quot;obj\Debug\&quot;.
+GenerateRefInfo:
+  MRefBuilder (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Loaded 1 assemblies for reflection and 1 dependency assemblies.
+  Wrote information on 3 namespaces, 31 types, and 407 members
+  Copiando o arquivo de &quot;reflection.org&quot; para &quot;reflection.all&quot;.
+  XslTransform (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\MergeDuplicates.xsl&#39;.
+Projeto de compila‡&#198;o pronto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\GenerateRefInfo.proj&quot; (destinos padr&#198;o).
+
+Compila‡&#198;o com ˆxito.
+
+Tempo Decorrido 00:00:03.92
+    Last step completed in 00:00:04,8183
+</buildStep>
+<buildStep step="TransformReflectionInfo">
+Transforming reflection output...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
+Compila‡&#198;o de 03/06/2015 16:51:12 iniciada.
+Projeto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\TransformManifest.proj&quot; no n&#162; 1 (destinos padr&#198;o).
+TransformManifest:
+  XslTransform (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\ApplyVSDocModel.xsl&#39;.
+  Copiando o arquivo de &quot;reflection.xml&quot; para &quot;reflection.nofilenames&quot;.
+  XslTransform (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\AddFilenames.xsl&#39;.
+  XslTransform (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\ProductionTransforms\ReflectionToManifest.xsl&#39;.
+Projeto de compila‡&#198;o pronto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\TransformManifest.proj&quot; (destinos padr&#198;o).
+
+Compila‡&#198;o com ˆxito.
+
+Tempo Decorrido 00:00:05.14
+    Last step completed in 00:00:05,9223
+</buildStep>
+<buildStep step="GenerateNamespaceSummaries">
+Generating namespace summary information...
+    Last step completed in 00:00:00,1330
+</buildStep>
+<buildStep step="CopyAdditionalContent">
+Copying additional content files...
+No additional content to copy
+    Last step completed in 00:00:00,0190
+</buildStep>
+<buildStep step="MergeTablesOfContents">
+Merging conceptual and additional tables of contents...
+    Last step completed in 00:00:00,0050
+</buildStep>
+<buildStep step="GenerateIntermediateTableOfContents">
+Generating intermediate table of contents file...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
+Compila‡&#198;o de 03/06/2015 16:51:17 iniciada.
+Projeto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\GenerateIntermediateTOC.proj&quot; no n&#162; 1 (destinos padr&#198;o).
+GenerateIntermediateTOC:
+  XslTransform (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Applying XSL transformation &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\\ProductionTransforms\CreateVSToc.xsl&#39;.
+Projeto de compila‡&#198;o pronto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\GenerateIntermediateTOC.proj&quot; (destinos padr&#198;o).
+
+Compila‡&#198;o com ˆxito.
+
+Tempo Decorrido 00:00:00.47
+Generating conceptual content intermediate TOC file...
+    Last step completed in 00:00:00,6950
+</buildStep>
+<buildStep step="CreateBuildAssemblerConfigs">
+Creating Sandcastle configuration files...
+    sandcastle.config
+    Last step completed in 00:00:00,7520
+</buildStep>
+<buildStep step="MergeCustomConfigs">
+Merging custom build component configurations
+D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\sandcastle.config
+    Last step completed in 00:00:00,0940
+</buildStep>
+<buildStep step="BuildReferenceTopics">
+Building reference help topics...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
+Compila‡&#198;o de 03/06/2015 16:51:19 iniciada.
+Projeto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj&quot; no n&#162; 1 (destinos padr&#198;o).
+BuildReferenceTopics:
+  BuildAssembler (v2015.1.12.0)
+  Copyright &#184; 2006-2015, Microsoft Corporation, All Rights Reserved.
+  Portions Copyright &#184; 2006-2014, Eric Woodruff, All Rights Reserved.
+  Loading configuration...
+  ResolveReferenceLinksComponent: The MSDN content ID cache &#39;C:\Users\Cesar\AppData\Local\EWSoftware\Sandcastle Help File Builder\Cache\MsdnContentId.cache&#39; does not exist yet.  All IDs will be looked up in this build which will slow it down.
+  Processing topics...
+BuildAssembler : warning : ShowMissingComponent: [N:Negocio.BO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.Criptografar._chave] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.BO.Criptografar.Chave] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.compararStrings(System.String,System.String)] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.compararStrings(System.String,System.String)] Missing &lt;param name=&quot;num01&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.compararStrings(System.String,System.String)] Missing &lt;param name=&quot;num02&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.CriptografaSenha(System.String)] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.CriptografaSenha(System.String)] Missing &lt;param name=&quot;senhaCripto&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.CriptografaSenha(System.String,System.String)] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.CriptografaSenha(System.String,System.String)] Missing &lt;param name=&quot;senhaCripto&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.CriptografaSenha(System.String,System.String)] Missing &lt;param name=&quot;chave&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.DescriptografaSenha(System.String)] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.DescriptografaSenha(System.String)] Missing &lt;param name=&quot;senhaDescripto&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.DescriptografaSenha(System.String,System.String)] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.DescriptografaSenha(System.String,System.String)] Missing &lt;param name=&quot;senhaCripto&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.Criptografar.DescriptografaSenha(System.String,System.String)] Missing &lt;param name=&quot;chave&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.DepartamentoBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DepartamentoBO.lista] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DepartamentoBO.objDepartamentoDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DepartamentoBO.objFuncionarioBO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.DocumentoBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DocumentoBO.objDepartamentoBO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DocumentoBO.objDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DocumentoBO.objDocumentoDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DocumentoBO.objEntidadeBO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.DocumentoBO.objMembrosBO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.EntidadeBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.EntidadeBO.objEntidadeDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.FuncionarioBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.FuncionarioBO.objFuncionarioDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.FuncionarioBO.objPerfilBO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemEntidadeDocumentoBo._Documento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemEntidadeDocumentoBo._Entidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemEntidadeDocumentoBo.Buscar(Negocio.Model.ItemEntidadeDocumentos)] Missing &lt;param name=&quot;objItemEntidadeDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemEntidadeDocumentoBo.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemEntidadeDocumentoBo.Gravar(Negocio.Model.ItemEntidadeDocumentos)] Missing &lt;param name=&quot;objItemEntidadeDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemEntidadeDocumentoBo.lista] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemEntidadeDocumentoBo.objItemEntidadeDocumentoDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemMembrosDocumentosBo._Documento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemMembrosDocumentosBo._Membros] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemMembrosDocumentosBo.Buscar(Negocio.Model.ItemMembrosDocumentos)] Missing &lt;param name=&quot;objItemMembrosDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemMembrosDocumentosBo.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.ItemMembrosDocumentosBo.Gravar(Negocio.Model.ItemMembrosDocumentos)] Missing &lt;param name=&quot;objItemMembrosDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemMembrosDocumentosBo.lista] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.ItemMembrosDocumentosBo.objItemMembrosDocumentoDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.MembrosBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.MembrosBO.lista] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.MembrosBO.objMembrosDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.PerfilBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.PerfilBO.lista] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.PerfilBO.objPerfil] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.PerfilBO.objPerfilDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.BO.TipoDocumentoBO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.BO.TipoDocumentoBO.objTipoDocumentoDao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Negocio.DAO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ConexaoBanco.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DepartamentoDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.DepartamentoDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DepartamentoDAO.objFuncionarioDAO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DepartamentoDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DocumentoDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.DocumentoDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DocumentoDAO.objDepartamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DocumentoDAO.objEntidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DocumentoDAO.objMembros] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.DocumentoDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.EntidadeDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.EntidadeDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.EntidadeDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.FuncionarioDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.FuncionarioDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.FuncionarioDAO.PerfilDAO] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.FuncionarioDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemEntidadeDocumentoDAO._Entidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemEntidadeDocumentoDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemEntidadeDocumentoDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemEntidadeDocumentoDAO.Inserir(Negocio.Model.ItemEntidadeDocumentos)] Missing &lt;param name=&quot;objItemEntidadeDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemEntidadeDocumentoDAO.LocalizarPorDocumentoID(Negocio.Model.ItemEntidadeDocumentos)] Missing &lt;param name=&quot;objItemEntidadeDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemEntidadeDocumentoDAO.objDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemEntidadeDocumentoDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemMembrosDocumentoDAO.Alterar(Negocio.Model.ItemMembrosDocumentos)] Missing &lt;param name=&quot;objItemMembrosDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemMembrosDocumentoDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemMembrosDocumentoDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemMembrosDocumentoDAO.Inserir(Negocio.Model.ItemMembrosDocumentos)] Missing &lt;param name=&quot;objItemMembrosDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.ItemMembrosDocumentoDAO.LocalizarPorMembrosID(Negocio.Model.ItemMembrosDocumentos)] Missing &lt;param name=&quot;objItemMembrosDocumento&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemMembrosDocumentoDAO.objDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemMembrosDocumentoDAO.objMembros] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.ItemMembrosDocumentoDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.MembrosDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.MembrosDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.MembrosDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.PerfilDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.PerfilDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.PerfilDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.TipoDocumentoDAO.comando] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.DAO.TipoDocumentoDAO.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.DAO.TipoDocumentoDAO.sql] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [N:Negocio.Model] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Departamento._DepartamentoID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Departamento._Descricao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Departamento._Funcionario] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Departamento._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Departamento.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._AnoDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._Departamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._Digitalizacao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._DocumentoID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._NumeroDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._Paragrafo] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._Texto] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._TipoDocumento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Documento._Tratamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Documento.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Bairro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Cep] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Cidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Cnpj] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Contato] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._EntidadeID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Estado] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Logradouro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Numero] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Entidade._Telefone] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Entidade.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Bairro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Cep] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Cidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Departamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._DtNascimento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Email] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Estado] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._EstadoCivil] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Foto] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._FuncionarioID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Logradouro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Mae] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Numero] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Pai] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Perfil] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Salario] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Senha] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Telefone] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Funcionario._Usuario] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [F:Negocio.Model.Funcionario.Departamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Funcionario.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.ItemEntidadeDocumentos.#ctor(Negocio.Model.Documento)] Missing &lt;param name=&quot;doc&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.ItemEntidadeDocumentos._ItemEntidadeDocumentosID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.ItemEntidadeDocumentos._ListaEntidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.ItemEntidadeDocumentos.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.ItemMembrosDocumentos.#ctor(Negocio.Model.Documento)] Missing &lt;param name=&quot;doc&quot;/&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.ItemMembrosDocumentos._ItemMembrosDocumentosID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.ItemMembrosDocumentos._ListaMembros] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.ItemMembrosDocumentos.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Bairro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Cep] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Cidade] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Conjugue] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._DtCasamento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._DtNascimento] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Email] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Estado] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._EstadoCivil] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._FirmaTrabalho] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Foto] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Logradouro] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Mae] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._MembrosID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Numero] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Pai] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Membros._Telefone] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Membros.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Alterar] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Descricao] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Excluir] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Incluir] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._PerfilID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.Perfil._Pesquisar] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.Perfil.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.TipoDocumento._Nome] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [P:Negocio.Model.TipoDocumento._TipoDocumentoID] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+BuildAssembler : warning : ShowMissingComponent: [M:Negocio.Model.TipoDocumento.Finalize] Missing &lt;summary&gt; documentation [D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj]
+  Processed 501 topic(s)
+  185 warning(s)
+  CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 5 of 15.
+  CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 1 of 30.
+  ResolveReferenceLinksComponent: New MSDN content ID cache size: 13 entries
+Projeto de compila‡&#198;o pronto &quot;D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\BuildReferenceTopics.proj&quot; (destinos padr&#198;o).
+
+Compila‡&#198;o com ˆxito.
+
+Tempo Decorrido 00:01:03.69
+    Last step completed in 00:01:04,0937
+</buildStep>
+<buildStep step="CombiningIntermediateTocFiles">
+Combining conceptual and API intermediate TOC files...
+
+Clearing any prior web output
+    Last step completed in 00:00:00,0150
+</buildStep>
+<buildStep step="ExtractingHtmlInfo">
+Extracting HTML info for HTML Help 1 and/or website...
+[C:\Windows\Microsoft.NET\Framework64\v4.0.30319\MSBuild.exe]
+Sandcastle Help File Builder, version 2015.1.12.0
+Copyright &#184; 2006-2015, Eric Woodruff, All Rights Reserved
+E-Mail: Eric@EWoodruff.us
+
+Using LCID &#39;1046&#39;, code page &#39;1252&#39;, encoding charset &#39;Windows-1252&#39;.
+
+Processing website files in D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website
+Processed 501 HTML files
+Sorting keywords and generating See Also indices
+Saving website keyword index to D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\WebKI.xml
+Saving website table of contents to D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\WebTOC.xml
+    Last step completed in 00:00:03,0962
+</buildStep>
+<buildStep step="CopyStandardHelpContent">
+Copying standard help content...
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\AlertCaution.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\AlertCaution.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\AlertNote.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\AlertNote.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\AlertSecurity.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\AlertSecurity.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\CFW.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\CFW.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\CodeExample.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\CodeExample.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\favicon.ico -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\favicon.ico
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privclass.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privdelegate.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privenumeration.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privevent.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privextension.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privfield.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privinterface.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privmethod.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privproperty.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\privstructure.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\privstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protclass.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protdelegate.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protenumeration.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protevent.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protextension.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protfield.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protinterface.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protmethod.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protoperator.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protoperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protproperty.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\protstructure.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\protstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubclass.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubclass.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubdelegate.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubdelegate.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubenumeration.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubenumeration.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubevent.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubevent.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubextension.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubextension.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubfield.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubfield.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubinterface.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubinterface.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubmethod.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubmethod.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\puboperator.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\puboperator.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubproperty.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubproperty.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\pubstructure.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\pubstructure.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\SectionCollapsed.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\SectionCollapsed.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\SectionExpanded.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\SectionExpanded.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\slMobile.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\slMobile.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\static.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\static.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\icons\xna.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\xna.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\scripts\branding.js -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\scripts\branding.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-cs-CZ.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-cs-CZ.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-de-DE.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-de-DE.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-en-US.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-en-US.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-es-ES.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-es-ES.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-fr-FR.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-fr-FR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-Help1.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-Help1.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-Help2.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-Help2.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-HelpViewer.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-HelpViewer.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-it-IT.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-it-IT.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-ja-JP.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-ja-JP.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-ko-KR.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-ko-KR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-pl-PL.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-pl-PL.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-pt-BR.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-pt-BR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-ru-RU.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-ru-RU.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-tr-TR.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-tr-TR.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-Website.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-Website.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-zh-CN.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-zh-CN.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding-zh-TW.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding-zh-TW.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\styles\branding.css -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\styles\branding.css
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\index.html -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\index.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\search.html -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\search.html
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\SearchHelp.aspx -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\SearchHelp.aspx
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\SearchHelp.inc.php -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\SearchHelp.inc.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\SearchHelp.php -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\SearchHelp.php
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\Web.Config -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\Web.Config
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\icons\Search.png -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\Search.png
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\icons\TocClose.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\TocClose.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\icons\TocCollapsed.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\TocCollapsed.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\icons\TocExpanded.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\TocExpanded.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\icons\TocOpen.gif -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\icons\TocOpen.gif
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\scripts\branding-Website.js -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\scripts\branding-Website.js
+C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\PresentationStyles\VS2013\Web\scripts\jquery-1.11.0.min.js -&gt; D:\Cesar\Documents\Uniron\TCC\Projeto\Manual\Desenvolvedor\1 Tentativa\Working\Output\Website\scripts\jquery-1.11.0.min.js
+    Last step completed in 00:00:01,2971
+</buildStep>
+<buildStep step="GenerateHelpFormatTableOfContents">
+Generating website table of contents file...
+    Last step completed in 00:00:00,0130
+</buildStep>
+<buildStep step="GenerateFullTextIndex">
+Generating full-text index for the website...
+
+<plugIn name="Lightweight Website Style" behavior="After" priority="1000">
+Adding lightweight search and TOC elements to each topic...
+</plugIn>    Last step completed in 00:00:05,6593
+</buildStep>
+<buildStep step="CopyingWebsiteFiles">
+Copying website files to output folder...
+
+Copied 100 files
+Copied 200 files
+Copied 300 files
+Copied 400 files
+Copied 500 files
+Copied 600 files
+Copied 700 files
+Copied 702 files for the website content
+    Last step completed in 00:00:04,7323
+</buildStep>
+<buildStep step="CleanIntermediates">
+Removing intermediate files...
+    Last step completed in 00:00:00,9661
+</buildStep>
+<buildStep step="Completed">
+
+Build completed successfully at 03/06/2015 16:52:39.  Total time: 00:01:34,0834
+
+</buildStep>
+</shfbBuild>

@@ -1,0 +1,1131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<HelpKI>
+  <HelpKINode Title="alterar field" Url="html/394fb653-e86b-6a84-54c6-a2b6c7d901ad.htm" />
+  <HelpKINode Title="Alterar method">
+    <HelpKINode Title="DepartamentoDAO.Alterar Method " Url="html/cd61bef0-67eb-b2cd-c25c-8b1edf8edd8b.htm" />
+    <HelpKINode Title="DocumentoDAO.Alterar Method " Url="html/86bd1310-1b2f-20c5-bab2-df63599ec14e.htm" />
+    <HelpKINode Title="EntidadeDAO.Alterar Method " Url="html/b0052bf4-63c9-b1e2-7c5a-10c1849b3a89.htm" />
+    <HelpKINode Title="FuncionarioDAO.Alterar Method " Url="html/1a67abed-b5c7-a042-9305-63327acd6a9a.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.Alterar Method " Url="html/f9d1ee02-6982-57d8-ab0b-94ef00706171.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.Alterar Method " Url="html/8597e33b-0f2f-659b-9302-e6298ad308dc.htm" />
+    <HelpKINode Title="MembrosDAO.Alterar Method " Url="html/6683d4b4-ed61-63f6-b008-92c5d80c51cd.htm" />
+    <HelpKINode Title="PerfilDAO.Alterar Method " Url="html/7d481682-a3e2-7b8e-243f-4f8ae422b24c.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.Alterar Method " Url="html/545aea31-618e-0cd5-a8ac-3a3aabe8ebd2.htm" />
+  </HelpKINode>
+  <HelpKINode Title="anoDocumento field" Url="html/01cb612f-dd78-3ff5-a4e0-93ba81dae719.htm" />
+  <HelpKINode Title="Apagar method">
+    <HelpKINode Title="DepartamentoBO.Apagar Method " Url="html/a5092fa4-3c00-5ab7-a983-a4191f03051b.htm" />
+    <HelpKINode Title="DepartamentoDAO.Apagar Method " Url="html/713842cd-beb9-00c0-8bd5-d16e2d60b332.htm" />
+    <HelpKINode Title="DocumentoBO.Apagar Method " Url="html/af839cbd-e73b-8619-9a41-621626e3108f.htm" />
+    <HelpKINode Title="DocumentoDAO.Apagar Method " Url="html/11b61106-e812-b046-cdde-43e82061900f.htm" />
+    <HelpKINode Title="EntidadeBO.Apagar Method " Url="html/8fc75ec3-5146-1467-ae43-d9a746208614.htm" />
+    <HelpKINode Title="EntidadeDAO.Apagar Method " Url="html/1e4c2616-46d0-fead-b16e-986791dca204.htm" />
+    <HelpKINode Title="FuncionarioBO.Apagar Method " Url="html/d91cc9bf-3896-e6df-ecef-7f0d7368552e.htm" />
+    <HelpKINode Title="FuncionarioDAO.Apagar Method " Url="html/a471062c-1e22-936b-ddfe-22cfd140c9cb.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.Apagar Method " Url="html/335fe019-28ea-a0ae-4187-0877bf0063f2.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.Apagar Method " Url="html/9436f50d-a646-dfdf-12e1-010106f22fb0.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.Apagar Method " Url="html/d509587b-c42c-9ba2-43c0-e2cf57630d62.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.Apagar Method " Url="html/e3e5848a-35b5-6e92-bcce-3c9a69f3f133.htm" />
+    <HelpKINode Title="MembrosBO.Apagar Method " Url="html/32c17bae-10eb-7d57-282e-3898ac076541.htm" />
+    <HelpKINode Title="MembrosDAO.Apagar Method " Url="html/9c5224c5-1865-2dac-0a56-2df691310530.htm" />
+    <HelpKINode Title="PerfilBO.Apagar Method " Url="html/6b366f05-ed1d-54c1-ba6c-77ba903fe09b.htm" />
+    <HelpKINode Title="PerfilDAO.Apagar Method " Url="html/980de785-10de-543a-27b4-827643a36077.htm" />
+    <HelpKINode Title="TipoDocumentoBO.Apagar Method " Url="html/1b80a716-8c2c-0229-331d-38756b13747b.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.Apagar Method " Url="html/274b8791-158d-a175-c5f0-577900568cd8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="bairro field">
+    <HelpKINode Title="Entidade.bairro Field" Url="html/ed89ac3e-9408-2e14-277a-f4da85f6415e.htm" />
+    <HelpKINode Title="Funcionario.bairro Field" Url="html/7e67cae1-5437-be71-9f5e-50de438f60e5.htm" />
+    <HelpKINode Title="Membros.bairro Field" Url="html/7ce4a4f0-fcb5-0ccf-16c5-252b7a5a3b79.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Busca method" Url="html/4a0c49ae-f7e6-a5a2-1d90-bc855e8414d2.htm" />
+  <HelpKINode Title="BuscaPorId method" Url="html/3a957976-be19-b1a7-68cd-80188017aebc.htm" />
+  <HelpKINode Title="Buscar method">
+    <HelpKINode Title="DepartamentoBO.Buscar Method " Url="html/0b1a1d81-eacf-20c9-5bea-6ef2f2096c6c.htm" />
+    <HelpKINode Title="DocumentoBO.Buscar Method " Url="html/552251a0-6c95-8e05-d426-8471f56efc64.htm" />
+    <HelpKINode Title="EntidadeBO.Buscar Method " Url="html/56d16ba2-d94d-0f43-3566-d8790eee8266.htm" />
+    <HelpKINode Title="FuncionarioBO.Buscar Method " Url="html/c8f06a9e-f543-3be3-1249-5e3a5f58bcbe.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.Buscar Method " Url="html/093de506-93dc-1541-e2ea-707d2af151d2.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.Buscar Method " Url="html/f54fab09-b2ed-d8be-734b-6eb4743d345d.htm" />
+    <HelpKINode Title="MembrosBO.Buscar Method " Url="html/0ef17a5b-9fae-8bb5-a6e9-bde9eb3b22e8.htm" />
+    <HelpKINode Title="PerfilBO.Buscar Method " Url="html/425e85fb-61f8-1c82-3973-b5d9f79a7f9d.htm" />
+    <HelpKINode Title="TipoDocumentoBO.Buscar Method " Url="html/f616f736-a1d3-1010-5ecc-4a0d553e25d6.htm" />
+  </HelpKINode>
+  <HelpKINode Title="BuscarPorId method">
+    <HelpKINode Title="FuncionarioBO.BuscarPorId Method " Url="html/57ef7726-19e4-e4d0-3f1b-532d4b3c0e15.htm" />
+    <HelpKINode Title="DocumentoBO.BuscarPorId Method " Url="html/938cd422-2f7e-4507-7ded-686bc307c3fb.htm" />
+    <HelpKINode Title="TipoDocumentoBO.BuscarPorId Method " Url="html/cdec05f1-f8e2-d448-52fa-0349a0f92336.htm" />
+  </HelpKINode>
+  <HelpKINode Title="BuscarPorID method">
+    <HelpKINode Title="MembrosBO.BuscarPorID Method " Url="html/87e5bc93-d464-a6aa-4eb8-8dfc8ad27f16.htm" />
+    <HelpKINode Title="DepartamentoBO.BuscarPorID Method " Url="html/6b037513-a5bb-9d29-7524-3ba661d72ed0.htm" />
+    <HelpKINode Title="EntidadeBO.BuscarPorID Method " Url="html/46544a7d-2443-8b9d-337c-bedb3e951f61.htm" />
+  </HelpKINode>
+  <HelpKINode Title="BuscarTodos method">
+    <HelpKINode Title="DepartamentoBO.BuscarTodos Method " Url="html/02854d6d-ed2e-4386-a3e7-c595d03ed258.htm" />
+    <HelpKINode Title="EntidadeBO.BuscarTodos Method " Url="html/905991b7-2c40-4a46-f6ab-28f7a5ec7f7a.htm" />
+    <HelpKINode Title="MembrosBO.BuscarTodos Method " Url="html/d6203901-f5eb-8d22-d35f-86c8dceca929.htm" />
+    <HelpKINode Title="PerfilBO.BuscarTodos Method " Url="html/c3283123-4026-1dd7-526f-4def56d6d9cd.htm" />
+    <HelpKINode Title="TipoDocumentoBO.BuscarTodos Method " Url="html/bc82de68-b560-fa72-d10a-728afa5249e2.htm" />
+  </HelpKINode>
+  <HelpKINode Title="BuscarTodosCrescente method" Url="html/5b124f52-82c0-144f-94e2-25a7055085ae.htm" />
+  <HelpKINode Title="BuscarTodosDecrecente method" Url="html/19a5ccf3-e93c-2cff-c5d0-4a1bb7fde031.htm" />
+  <HelpKINode Title="BuscarUltimoRegistro method" Url="html/0127841e-a9f8-1411-3b7d-3f1e3695a012.htm" />
+  <HelpKINode Title="cep field">
+    <HelpKINode Title="Entidade.cep Field" Url="html/cdaf3b02-d069-e78a-50c7-feb77ac09d85.htm" />
+    <HelpKINode Title="Funcionario.cep Field" Url="html/06a6499d-c12f-749c-048d-1fb0f29aa3b0.htm" />
+    <HelpKINode Title="Membros.cep Field" Url="html/f7c5aa9b-acfd-7f50-854b-82ebb8ae5ef4.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Chave property" Url="html/dc0ffd75-0eaf-8a44-5553-f7d718b490d4.htm" />
+  <HelpKINode Title="cidade field">
+    <HelpKINode Title="Entidade.cidade Field" Url="html/e0cb2b17-adee-7e99-d712-82b568d928fa.htm" />
+    <HelpKINode Title="Funcionario.cidade Field" Url="html/c192defa-f058-c2e4-5e1b-18eff391c934.htm" />
+    <HelpKINode Title="Membros.cidade Field" Url="html/5ac9e6b9-37ba-0100-a0db-26528d4b4803.htm" />
+  </HelpKINode>
+  <HelpKINode Title="cnpj field" Url="html/2a97b340-04d8-be4e-27e4-c79b4d19408c.htm" />
+  <HelpKINode Title="comando field">
+    <HelpKINode Title="DepartamentoDAO.comando Field" Url="html/0403ed6d-4d08-61a3-1e4f-beebb3ba2883.htm" />
+    <HelpKINode Title="DocumentoDAO.comando Field" Url="html/c9b2b5de-1080-b0b9-95f8-a95f554ad8e6.htm" />
+    <HelpKINode Title="EntidadeDAO.comando Field" Url="html/f85bd821-8fbc-31f4-d38c-3125957cafa5.htm" />
+    <HelpKINode Title="FuncionarioDAO.comando Field" Url="html/98e24bfb-9a7c-82c8-c0b5-f5c857496764.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.comando Field" Url="html/b400db9b-81c2-cdbc-8fd2-fa081e8a6029.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.comando Field" Url="html/f81bb9f6-71cd-4d40-6a64-234a52231811.htm" />
+    <HelpKINode Title="MembrosDAO.comando Field" Url="html/97fc217b-9abe-1588-78fb-82e5f4bb437e.htm" />
+    <HelpKINode Title="PerfilDAO.comando Field" Url="html/e163d92e-7894-5c4c-1c57-cbc74ddf97b0.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.comando Field" Url="html/6a2eaa68-8e28-8b1d-0df1-00f0ace666c5.htm" />
+  </HelpKINode>
+  <HelpKINode Title="compararStrings method" Url="html/29cf85f6-7761-61fc-4cb6-1e331c4c5059.htm" />
+  <HelpKINode Title="Conectar method" Url="html/42fcd7ac-1706-bd5a-3091-7138f715e72a.htm" />
+  <HelpKINode Title="ConexaoBanco class">
+    <HelpKINode Title="ConexaoBanco Class" Url="html/f09ef7a1-32e6-4670-db34-09ea5a4cfaed.htm" />
+    <HelpKINode Title="about ConexaoBanco class" Url="html/f09ef7a1-32e6-4670-db34-09ea5a4cfaed.htm" />
+    <HelpKINode Title="constructor" Url="html/ae9e451e-0072-227f-7357-db57c8d6d913.htm" />
+    <HelpKINode Title="methods" Url="html/e6647660-db79-4134-0320-e55a658b4a49.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ConexaoBanco.Busca method" Url="html/4a0c49ae-f7e6-a5a2-1d90-bc855e8414d2.htm" />
+  <HelpKINode Title="ConexaoBanco.Conectar method" Url="html/42fcd7ac-1706-bd5a-3091-7138f715e72a.htm" />
+  <HelpKINode Title="ConexaoBanco.ConexaoBanco constructor" Url="html/ae9e451e-0072-227f-7357-db57c8d6d913.htm" />
+  <HelpKINode Title="ConexaoBanco.Crud method" Url="html/be3fa34e-4c53-6c77-72d2-8afd0c4af053.htm" />
+  <HelpKINode Title="ConexaoBanco.Dispose method" Url="html/63290319-1cef-5e7b-c778-2c8a76bc4fed.htm" />
+  <HelpKINode Title="ConexaoBanco.Finalize method" Url="html/15d8efde-d2a0-a36f-0053-8ab99e0e1d9d.htm" />
+  <HelpKINode Title="conjugue field" Url="html/5c3141cd-2761-fd9c-78e2-0c088fe58578.htm" />
+  <HelpKINode Title="contato field" Url="html/3d7aea57-1e23-9b99-8878-1f0aba52871b.htm" />
+  <HelpKINode Title="ControleNumeroDocumento method" Url="html/acf4beab-6482-c921-c352-dc473ca31e09.htm" />
+  <HelpKINode Title="Criptografar class">
+    <HelpKINode Title="Criptografar Class" Url="html/6400c81f-ebad-81d8-56fc-a30676cf1845.htm" />
+    <HelpKINode Title="about Criptografar class" Url="html/6400c81f-ebad-81d8-56fc-a30676cf1845.htm" />
+    <HelpKINode Title="constructor" Url="html/d98c37c1-3a15-4e28-653e-cef2c94a1254.htm" />
+    <HelpKINode Title="fields" Url="html/b962aa96-467c-4ec0-5714-554b69d6ec1f.htm" />
+    <HelpKINode Title="methods" Url="html/9de16092-11c8-7b7c-9eb5-34a123c69859.htm" />
+    <HelpKINode Title="properties" Url="html/12d04262-a0cf-655c-68ed-dae218a3d762.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Criptografar.Chave property" Url="html/dc0ffd75-0eaf-8a44-5553-f7d718b490d4.htm" />
+  <HelpKINode Title="Criptografar.compararStrings method" Url="html/29cf85f6-7761-61fc-4cb6-1e331c4c5059.htm" />
+  <HelpKINode Title="Criptografar.Criptografar constructor" Url="html/d98c37c1-3a15-4e28-653e-cef2c94a1254.htm" />
+  <HelpKINode Title="Criptografar.CriptografaSenha method" Url="html/69961917-dfce-6938-b99c-3b07cb1711c2.htm" />
+  <HelpKINode Title="Criptografar.DescriptografaSenha method" Url="html/f459085f-f3fc-9a87-c92c-757fb9739e49.htm" />
+  <HelpKINode Title="Criptografar._chave field" Url="html/83671889-f343-6836-b9b2-c2a96cb7bf6a.htm" />
+  <HelpKINode Title="CriptografaSenha method" Url="html/69961917-dfce-6938-b99c-3b07cb1711c2.htm" />
+  <HelpKINode Title="Crud method" Url="html/be3fa34e-4c53-6c77-72d2-8afd0c4af053.htm" />
+  <HelpKINode Title="Departamento class">
+    <HelpKINode Title="Departamento Class" Url="html/d6a0a0d0-0fe0-320f-8332-2d39b5bffa2b.htm" />
+    <HelpKINode Title="about Departamento class" Url="html/d6a0a0d0-0fe0-320f-8332-2d39b5bffa2b.htm" />
+    <HelpKINode Title="constructor" Url="html/ffc1acbc-f783-9bcf-4a41-26c5429bb5b2.htm" />
+    <HelpKINode Title="fields" Url="html/72c7765b-b1dd-894c-e583-b8e756a038d4.htm" />
+    <HelpKINode Title="methods" Url="html/a958be04-f8bc-eb90-9bbe-eae2c6ac48a4.htm" />
+    <HelpKINode Title="properties" Url="html/046bd99d-c46b-03b5-b891-53908f9450e7.htm" />
+  </HelpKINode>
+  <HelpKINode Title="departamento enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Departamento field" Url="html/6c1ac68a-4953-8770-1c3f-5d1f23dd3502.htm" />
+  <HelpKINode Title="departamento field" Url="html/d0d31d0c-7583-54b9-4abe-b0177c002c86.htm" />
+  <HelpKINode Title="Departamento.Departamento constructor" Url="html/ffc1acbc-f783-9bcf-4a41-26c5429bb5b2.htm" />
+  <HelpKINode Title="Departamento.departamentoID field" Url="html/486db376-41eb-d01b-2726-bac4e13dd387.htm" />
+  <HelpKINode Title="Departamento.descricao field" Url="html/0d27e534-787a-3aa7-641c-d5bc05facdbf.htm" />
+  <HelpKINode Title="Departamento.Dispose method" Url="html/58b0cc07-f5b9-df62-d856-b3d49453127a.htm" />
+  <HelpKINode Title="Departamento.Finalize method" Url="html/d8c97e15-b3b2-ec22-6411-e62abc7fe119.htm" />
+  <HelpKINode Title="Departamento.Funcionario field" Url="html/ef088514-d8ce-5fa8-fff2-6dcc1ee8f870.htm" />
+  <HelpKINode Title="Departamento.nome field" Url="html/aef7828d-e4e6-9e26-f619-cd2950f9fe1a.htm" />
+  <HelpKINode Title="Departamento._DepartamentoID property" Url="html/2c35b165-d429-9f95-3434-c95db9023273.htm" />
+  <HelpKINode Title="Departamento._Descricao property" Url="html/c912ab7e-cee5-8ab7-cc87-0393112d9115.htm" />
+  <HelpKINode Title="Departamento._Funcionario property" Url="html/e7e40792-207d-f963-997e-5cd3afd970e9.htm" />
+  <HelpKINode Title="Departamento._Nome property" Url="html/d92e17c3-91d4-24fe-1749-2e9cee28cceb.htm" />
+  <HelpKINode Title="DepartamentoBO class">
+    <HelpKINode Title="DepartamentoBO Class" Url="html/9723a2f4-6d2f-73d7-d541-6fa27f7b77cf.htm" />
+    <HelpKINode Title="about DepartamentoBO class" Url="html/9723a2f4-6d2f-73d7-d541-6fa27f7b77cf.htm" />
+    <HelpKINode Title="constructor" Url="html/724b01d9-94c3-6ed2-0309-0379d36ac9cd.htm" />
+    <HelpKINode Title="fields" Url="html/a22f05dd-906b-4d9d-f01b-ac72c6d7b70e.htm" />
+    <HelpKINode Title="methods" Url="html/1f71d564-1168-e3d8-c83f-65a365ef7da8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="DepartamentoBO.Apagar method" Url="html/a5092fa4-3c00-5ab7-a983-a4191f03051b.htm" />
+  <HelpKINode Title="DepartamentoBO.Buscar method" Url="html/0b1a1d81-eacf-20c9-5bea-6ef2f2096c6c.htm" />
+  <HelpKINode Title="DepartamentoBO.BuscarPorID method" Url="html/6b037513-a5bb-9d29-7524-3ba661d72ed0.htm" />
+  <HelpKINode Title="DepartamentoBO.BuscarTodos method" Url="html/02854d6d-ed2e-4386-a3e7-c595d03ed258.htm" />
+  <HelpKINode Title="DepartamentoBO.DepartamentoBO constructor" Url="html/724b01d9-94c3-6ed2-0309-0379d36ac9cd.htm" />
+  <HelpKINode Title="DepartamentoBO.Dispose method" Url="html/e0e9263f-2d68-b204-984e-47038c821973.htm" />
+  <HelpKINode Title="DepartamentoBO.Finalize method" Url="html/55e97889-fb37-a252-e86d-31471512570b.htm" />
+  <HelpKINode Title="DepartamentoBO.Gravar method" Url="html/bb4371fa-91cb-ab92-c1ea-ca9794b9007d.htm" />
+  <HelpKINode Title="DepartamentoBO.lista field" Url="html/137f7a3b-f608-43bc-c7cd-165247d86398.htm" />
+  <HelpKINode Title="DepartamentoBO.objDepartamentoDao field" Url="html/7287eae3-8c1c-8d67-cf29-af90f0526ec2.htm" />
+  <HelpKINode Title="DepartamentoBO.objFuncionarioBO field" Url="html/3ed5dde0-19ed-bc24-5eeb-dca36a841720.htm" />
+  <HelpKINode Title="DepartamentoDAO class">
+    <HelpKINode Title="DepartamentoDAO Class" Url="html/dd0105f6-f241-b17e-580b-d7ce4e879932.htm" />
+    <HelpKINode Title="about DepartamentoDAO class" Url="html/dd0105f6-f241-b17e-580b-d7ce4e879932.htm" />
+    <HelpKINode Title="constructor" Url="html/decd20b6-dc9d-13ef-c84c-4123286b7078.htm" />
+    <HelpKINode Title="fields" Url="html/322d2a15-972e-71f9-2cce-db84893c6b18.htm" />
+    <HelpKINode Title="methods" Url="html/9da2d09f-94c5-3745-3892-927585937e2e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="DepartamentoDAO.Alterar method" Url="html/cd61bef0-67eb-b2cd-c25c-8b1edf8edd8b.htm" />
+  <HelpKINode Title="DepartamentoDAO.Apagar method" Url="html/713842cd-beb9-00c0-8bd5-d16e2d60b332.htm" />
+  <HelpKINode Title="DepartamentoDAO.comando field" Url="html/0403ed6d-4d08-61a3-1e4f-beebb3ba2883.htm" />
+  <HelpKINode Title="DepartamentoDAO.DepartamentoDAO constructor" Url="html/decd20b6-dc9d-13ef-c84c-4123286b7078.htm" />
+  <HelpKINode Title="DepartamentoDAO.Dispose method" Url="html/a781cbd7-bb29-6f0d-4034-41921e1a7e71.htm" />
+  <HelpKINode Title="DepartamentoDAO.Finalize method" Url="html/35e323d7-3acf-f5e8-80a0-cf27e1e60400.htm" />
+  <HelpKINode Title="DepartamentoDAO.Inserir method" Url="html/04e717c5-90bb-503a-224e-5f8ba08ec941.htm" />
+  <HelpKINode Title="DepartamentoDAO.Localizar method" Url="html/81724ae6-c4ea-c791-1031-51d4961d2431.htm" />
+  <HelpKINode Title="DepartamentoDAO.LocalizarPorID method" Url="html/bf109599-005f-493b-967c-ef1eca23fde1.htm" />
+  <HelpKINode Title="DepartamentoDAO.LocalizarTodos method" Url="html/0cf4c4fb-7965-44ff-5df1-8931ebc0ec9e.htm" />
+  <HelpKINode Title="DepartamentoDAO.objFuncionarioDAO field" Url="html/83b26ba0-ec2f-edf0-0f62-c65dfd7b01e6.htm" />
+  <HelpKINode Title="DepartamentoDAO.sql field" Url="html/890bf226-3643-ae78-79bb-57c243e03f93.htm" />
+  <HelpKINode Title="departamentoID field" Url="html/486db376-41eb-d01b-2726-bac4e13dd387.htm" />
+  <HelpKINode Title="descricao field">
+    <HelpKINode Title="Departamento.descricao Field" Url="html/0d27e534-787a-3aa7-641c-d5bc05facdbf.htm" />
+    <HelpKINode Title="Perfil.descricao Field" Url="html/570f6c1c-9d21-c99a-9419-15c6fb3e9bed.htm" />
+  </HelpKINode>
+  <HelpKINode Title="DescriptografaSenha method" Url="html/f459085f-f3fc-9a87-c92c-757fb9739e49.htm" />
+  <HelpKINode Title="digitalizacao field" Url="html/96ff3c43-3b4a-7183-445e-94273d262903.htm" />
+  <HelpKINode Title="Dispose method">
+    <HelpKINode Title="ConexaoBanco.Dispose Method " Url="html/63290319-1cef-5e7b-c778-2c8a76bc4fed.htm" />
+    <HelpKINode Title="Departamento.Dispose Method " Url="html/58b0cc07-f5b9-df62-d856-b3d49453127a.htm" />
+    <HelpKINode Title="DepartamentoBO.Dispose Method " Url="html/e0e9263f-2d68-b204-984e-47038c821973.htm" />
+    <HelpKINode Title="DepartamentoDAO.Dispose Method " Url="html/a781cbd7-bb29-6f0d-4034-41921e1a7e71.htm" />
+    <HelpKINode Title="Documento.Dispose Method " Url="html/bb30fd25-7609-563a-4009-ad8d036069e0.htm" />
+    <HelpKINode Title="DocumentoBO.Dispose Method " Url="html/00209e88-b385-f92a-1ff6-d93beb98511b.htm" />
+    <HelpKINode Title="DocumentoDAO.Dispose Method " Url="html/1e776b71-f934-fafa-86d4-35974753e2c8.htm" />
+    <HelpKINode Title="Entidade.Dispose Method " Url="html/9b900296-fd06-177f-700e-13ef778a59d5.htm" />
+    <HelpKINode Title="EntidadeBO.Dispose Method " Url="html/c4d5b8a5-0749-7503-29c0-e4014829f08b.htm" />
+    <HelpKINode Title="EntidadeDAO.Dispose Method " Url="html/9701bffc-df53-afa3-d013-da244e6a3fb4.htm" />
+    <HelpKINode Title="Funcionario.Dispose Method " Url="html/0823f372-6ba1-11b0-aaec-b702161b3e62.htm" />
+    <HelpKINode Title="FuncionarioBO.Dispose Method " Url="html/0ab57655-cec2-5d2f-9195-bdfff1abe16c.htm" />
+    <HelpKINode Title="FuncionarioDAO.Dispose Method " Url="html/fd9838e0-7da2-796e-063c-1f74ea01aae3.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.Dispose Method " Url="html/10fbda3a-7f30-016a-a47c-dbf2e4b2532b.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.Dispose Method " Url="html/a6813091-c4bb-2bdb-e717-30225494055e.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentos.Dispose Method " Url="html/4c4a7294-8c45-23b7-3373-72c0dcd32ba4.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.Dispose Method " Url="html/1a2f54b9-3182-88ed-fd79-fe288d4e5b20.htm" />
+    <HelpKINode Title="ItemMembrosDocumentos.Dispose Method " Url="html/df1d2146-4819-22cb-2283-7efd88ca7adc.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.Dispose Method " Url="html/2577886f-5139-6f48-1530-4be8eb6bc759.htm" />
+    <HelpKINode Title="Membros.Dispose Method " Url="html/19eb3f35-e936-3599-70f2-d38027e78061.htm" />
+    <HelpKINode Title="MembrosBO.Dispose Method " Url="html/1a26ae84-165f-a73e-ce18-9cf16858ed68.htm" />
+    <HelpKINode Title="MembrosDAO.Dispose Method " Url="html/9f9dfb42-5a2c-ef7b-8d78-23eda42ac45f.htm" />
+    <HelpKINode Title="Perfil.Dispose Method " Url="html/7c26ecb3-bc76-e039-e797-d789b5f11730.htm" />
+    <HelpKINode Title="PerfilBO.Dispose Method " Url="html/43ada7dd-d943-b21e-8878-0ea387823bfc.htm" />
+    <HelpKINode Title="PerfilDAO.Dispose Method " Url="html/f3779e38-e677-4cff-4da6-4e8a24865f2a.htm" />
+    <HelpKINode Title="TipoDocumento.Dispose Method " Url="html/c5a813a5-a9a4-0199-b8ee-3f1faafe0aa4.htm" />
+    <HelpKINode Title="TipoDocumentoBO.Dispose Method " Url="html/4b0b1991-061e-3a50-0726-3aca5c54ee06.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.Dispose Method " Url="html/12f4cb0d-dad6-5587-2559-fca9d2fb67ae.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Documento class">
+    <HelpKINode Title="Documento Class" Url="html/8353d3b2-69a9-1c70-e05c-5138eb03b239.htm" />
+    <HelpKINode Title="about Documento class" Url="html/8353d3b2-69a9-1c70-e05c-5138eb03b239.htm" />
+    <HelpKINode Title="constructor" Url="html/6aa89e2e-e4bf-3f4e-81ea-c208de535871.htm" />
+    <HelpKINode Title="fields" Url="html/5397b90a-fa18-6779-11ff-049dcfc8d8ab.htm" />
+    <HelpKINode Title="methods" Url="html/4e7d9a63-d297-476c-7a2e-ae1cd9c180ff.htm" />
+    <HelpKINode Title="properties" Url="html/3f0d9462-0c02-7222-9671-5569582a21f0.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Documento.anoDocumento field" Url="html/01cb612f-dd78-3ff5-a4e0-93ba81dae719.htm" />
+  <HelpKINode Title="Documento.departamento field" Url="html/d0d31d0c-7583-54b9-4abe-b0177c002c86.htm" />
+  <HelpKINode Title="Documento.digitalizacao field" Url="html/96ff3c43-3b4a-7183-445e-94273d262903.htm" />
+  <HelpKINode Title="Documento.Dispose method" Url="html/bb30fd25-7609-563a-4009-ad8d036069e0.htm" />
+  <HelpKINode Title="Documento.Documento constructor" Url="html/6aa89e2e-e4bf-3f4e-81ea-c208de535871.htm" />
+  <HelpKINode Title="Documento.documentoID field" Url="html/c3f965c0-7f5a-e38d-e6fa-57efc4b9cb8e.htm" />
+  <HelpKINode Title="Documento.Finalize method" Url="html/cbc6dfb6-9e40-2127-0bbe-12d74b595cee.htm" />
+  <HelpKINode Title="Documento.numeroDocumento field" Url="html/0b1f0012-b91c-7154-b8ce-2295f15db786.htm" />
+  <HelpKINode Title="Documento.paragrafo field" Url="html/675d23ae-52b2-7ea0-9bfb-c1d9d9e58e8e.htm" />
+  <HelpKINode Title="Documento.texto field" Url="html/b394504f-52c8-ecf8-2a90-24790f071c0d.htm" />
+  <HelpKINode Title="Documento.tipoDocumento field" Url="html/17c7db4c-5f9c-6b8a-c172-662954261289.htm" />
+  <HelpKINode Title="Documento.tratamento field" Url="html/1ffe1bad-5b6c-5e5e-86d6-d73a68c131d3.htm" />
+  <HelpKINode Title="Documento._AnoDocumento property" Url="html/b399bce3-3bab-b143-1010-bfef7b225c77.htm" />
+  <HelpKINode Title="Documento._Departamento property" Url="html/b8d31168-99d5-f110-1021-5230f8759169.htm" />
+  <HelpKINode Title="Documento._Digitalizacao property" Url="html/b3c2c5f0-5abf-7838-bea8-dd893520a171.htm" />
+  <HelpKINode Title="Documento._DocumentoID property" Url="html/9b1cab48-13b7-eb6e-24fa-52feb0ae936b.htm" />
+  <HelpKINode Title="Documento._NumeroDocumento property" Url="html/18038971-6a6e-5524-4e02-1791cc9afbd0.htm" />
+  <HelpKINode Title="Documento._Paragrafo property" Url="html/3c2760e5-36d1-a5fa-00cf-c08820a18f3f.htm" />
+  <HelpKINode Title="Documento._Texto property" Url="html/4b60bd85-27a5-4cf0-4d07-853cbe81eae0.htm" />
+  <HelpKINode Title="Documento._TipoDocumento property" Url="html/4113480f-b099-ed99-ebdc-f531d3e7d7e0.htm" />
+  <HelpKINode Title="Documento._Tratamento property" Url="html/80530de5-8e8a-b673-d58f-869de8222d20.htm" />
+  <HelpKINode Title="DocumentoBO class">
+    <HelpKINode Title="DocumentoBO Class" Url="html/370a4e4d-5daf-e545-efd7-9df4c96d94c3.htm" />
+    <HelpKINode Title="about DocumentoBO class" Url="html/370a4e4d-5daf-e545-efd7-9df4c96d94c3.htm" />
+    <HelpKINode Title="constructor" Url="html/06d357cc-6d46-0f6e-220b-a2429528f93b.htm" />
+    <HelpKINode Title="fields" Url="html/3222d264-b573-b529-dd00-0c352cac02e5.htm" />
+    <HelpKINode Title="methods" Url="html/b9a2587f-6578-9925-f317-47f157d18053.htm" />
+  </HelpKINode>
+  <HelpKINode Title="DocumentoBO.Apagar method" Url="html/af839cbd-e73b-8619-9a41-621626e3108f.htm" />
+  <HelpKINode Title="DocumentoBO.Buscar method" Url="html/552251a0-6c95-8e05-d426-8471f56efc64.htm" />
+  <HelpKINode Title="DocumentoBO.BuscarPorId method" Url="html/938cd422-2f7e-4507-7ded-686bc307c3fb.htm" />
+  <HelpKINode Title="DocumentoBO.BuscarTodosCrescente method" Url="html/5b124f52-82c0-144f-94e2-25a7055085ae.htm" />
+  <HelpKINode Title="DocumentoBO.BuscarTodosDecrecente method" Url="html/19a5ccf3-e93c-2cff-c5d0-4a1bb7fde031.htm" />
+  <HelpKINode Title="DocumentoBO.BuscarUltimoRegistro method" Url="html/0127841e-a9f8-1411-3b7d-3f1e3695a012.htm" />
+  <HelpKINode Title="DocumentoBO.ControleNumeroDocumento method" Url="html/acf4beab-6482-c921-c352-dc473ca31e09.htm" />
+  <HelpKINode Title="DocumentoBO.Dispose method" Url="html/00209e88-b385-f92a-1ff6-d93beb98511b.htm" />
+  <HelpKINode Title="DocumentoBO.DocumentoBO constructor" Url="html/06d357cc-6d46-0f6e-220b-a2429528f93b.htm" />
+  <HelpKINode Title="DocumentoBO.Finalize method" Url="html/0a7ad309-6e2a-8ff1-5d28-40152a303230.htm" />
+  <HelpKINode Title="DocumentoBO.Gravar method" Url="html/1dfd577b-83cd-65a0-23ec-179f608d2e24.htm" />
+  <HelpKINode Title="DocumentoBO.objDepartamentoBO field" Url="html/9a8bea12-aa62-3862-f312-e07457be74f0.htm" />
+  <HelpKINode Title="DocumentoBO.objDocumento field" Url="html/e9aeb878-a2f6-87da-26ae-2dc525e04774.htm" />
+  <HelpKINode Title="DocumentoBO.objDocumentoDao field" Url="html/43af92dd-2e64-35c8-12d0-86640bfc6417.htm" />
+  <HelpKINode Title="DocumentoBO.objEntidadeBO field" Url="html/b59d5132-9823-6b24-ac6b-2c4e69a08394.htm" />
+  <HelpKINode Title="DocumentoBO.objMembrosBO field" Url="html/cb463221-dfc2-118e-2296-d99d03ad08fc.htm" />
+  <HelpKINode Title="DocumentoDAO class">
+    <HelpKINode Title="DocumentoDAO Class" Url="html/f968109d-77bc-413d-48ea-2e9b68b2bbe9.htm" />
+    <HelpKINode Title="about DocumentoDAO class" Url="html/f968109d-77bc-413d-48ea-2e9b68b2bbe9.htm" />
+    <HelpKINode Title="constructor" Url="html/11491a11-253d-6c2c-3416-8ff568e208c3.htm" />
+    <HelpKINode Title="fields" Url="html/27432f9c-ad23-b4fb-f7ed-c5e6fd46648e.htm" />
+    <HelpKINode Title="methods" Url="html/55d6d211-bf1a-40d0-c2ba-380527bec220.htm" />
+  </HelpKINode>
+  <HelpKINode Title="DocumentoDAO.Alterar method" Url="html/86bd1310-1b2f-20c5-bab2-df63599ec14e.htm" />
+  <HelpKINode Title="DocumentoDAO.Apagar method" Url="html/11b61106-e812-b046-cdde-43e82061900f.htm" />
+  <HelpKINode Title="DocumentoDAO.comando field" Url="html/c9b2b5de-1080-b0b9-95f8-a95f554ad8e6.htm" />
+  <HelpKINode Title="DocumentoDAO.Dispose method" Url="html/1e776b71-f934-fafa-86d4-35974753e2c8.htm" />
+  <HelpKINode Title="DocumentoDAO.DocumentoDAO constructor" Url="html/11491a11-253d-6c2c-3416-8ff568e208c3.htm" />
+  <HelpKINode Title="DocumentoDAO.Finalize method" Url="html/e5696bbe-6563-88f2-34f3-82db911fbe4f.htm" />
+  <HelpKINode Title="DocumentoDAO.Inserir method" Url="html/fcb714a0-0e76-f0f0-01ad-f749a201f3ff.htm" />
+  <HelpKINode Title="DocumentoDAO.Localizar method" Url="html/4a65c1b7-a4ea-4983-0742-13dd55004709.htm" />
+  <HelpKINode Title="DocumentoDAO.LocalizarPorId method" Url="html/b27d3a49-cd67-e063-d402-d7b649bb2472.htm" />
+  <HelpKINode Title="DocumentoDAO.LocalizarTodosCrescente method" Url="html/05ee35d0-9414-40ac-0aee-13327f3854c7.htm" />
+  <HelpKINode Title="DocumentoDAO.LocalizarTodosDecrescente method" Url="html/700f2fda-a229-d1aa-1b4f-feeb9053157e.htm" />
+  <HelpKINode Title="DocumentoDAO.LocalizarUltimoRegistro method" Url="html/e28dc5a6-424e-380c-560f-1abf81aa1703.htm" />
+  <HelpKINode Title="DocumentoDAO.objDepartamento field" Url="html/7a7f01ea-2c9e-cbf9-8cdc-f535b8779376.htm" />
+  <HelpKINode Title="DocumentoDAO.objEntidade field" Url="html/2f4a8356-9a87-9b95-83a3-c4538c197959.htm" />
+  <HelpKINode Title="DocumentoDAO.objMembros field" Url="html/e245d5da-9431-9c48-54b0-ef0fc40bb07b.htm" />
+  <HelpKINode Title="DocumentoDAO.sql field" Url="html/b518111d-bf5f-3418-e379-3616c77aa80e.htm" />
+  <HelpKINode Title="documentoID field" Url="html/c3f965c0-7f5a-e38d-e6fa-57efc4b9cb8e.htm" />
+  <HelpKINode Title="documentos enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="dtCasamento field" Url="html/7ea6620d-bcde-0edf-2311-1f61bfccd37f.htm" />
+  <HelpKINode Title="dtNascimento field">
+    <HelpKINode Title="Funcionario.dtNascimento Field" Url="html/49bd1e69-387f-a7b1-3454-73dbdcc12a0e.htm" />
+    <HelpKINode Title="Membros.dtNascimento Field" Url="html/574c1b73-6ea4-b235-82bb-09a6c8df114e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="email field">
+    <HelpKINode Title="Funcionario.email Field" Url="html/fec4bec3-244f-43c1-8214-041e4fb3cf08.htm" />
+    <HelpKINode Title="Membros.email Field" Url="html/fc7de6e8-ee8a-5135-e02b-69ebd943edcb.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Entidade class">
+    <HelpKINode Title="Entidade Class" Url="html/235575e4-a305-d9b0-a35f-7b72c2007cfa.htm" />
+    <HelpKINode Title="about Entidade class" Url="html/235575e4-a305-d9b0-a35f-7b72c2007cfa.htm" />
+    <HelpKINode Title="constructor" Url="html/85a0a038-5e73-36ff-bcc8-057404a2373a.htm" />
+    <HelpKINode Title="fields" Url="html/f1b03751-7c43-bcef-75ce-f6638887de5e.htm" />
+    <HelpKINode Title="methods" Url="html/86db3115-29c6-0ada-2d1f-687ef0f7c89e.htm" />
+    <HelpKINode Title="properties" Url="html/adf29223-0c42-1a79-0086-7d7455761437.htm" />
+  </HelpKINode>
+  <HelpKINode Title="entidade enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Entidade.bairro field" Url="html/ed89ac3e-9408-2e14-277a-f4da85f6415e.htm" />
+  <HelpKINode Title="Entidade.cep field" Url="html/cdaf3b02-d069-e78a-50c7-feb77ac09d85.htm" />
+  <HelpKINode Title="Entidade.cidade field" Url="html/e0cb2b17-adee-7e99-d712-82b568d928fa.htm" />
+  <HelpKINode Title="Entidade.cnpj field" Url="html/2a97b340-04d8-be4e-27e4-c79b4d19408c.htm" />
+  <HelpKINode Title="Entidade.contato field" Url="html/3d7aea57-1e23-9b99-8878-1f0aba52871b.htm" />
+  <HelpKINode Title="Entidade.Dispose method" Url="html/9b900296-fd06-177f-700e-13ef778a59d5.htm" />
+  <HelpKINode Title="Entidade.Entidade constructor" Url="html/85a0a038-5e73-36ff-bcc8-057404a2373a.htm" />
+  <HelpKINode Title="Entidade.entidadeID field" Url="html/599ca5a8-657b-9dd1-edd7-a4e5a5602b22.htm" />
+  <HelpKINode Title="Entidade.estado field" Url="html/2a979814-9bbd-add3-4113-80d144a9f0f9.htm" />
+  <HelpKINode Title="Entidade.Finalize method" Url="html/1511780c-cb78-85d3-e6aa-0125735a7349.htm" />
+  <HelpKINode Title="Entidade.logradouro field" Url="html/52965f6e-937a-c1dc-3832-eda434537ca1.htm" />
+  <HelpKINode Title="Entidade.nome field" Url="html/3c66a070-df67-c566-57d3-0c0ce30ebc9a.htm" />
+  <HelpKINode Title="Entidade.numero field" Url="html/6c43e850-9292-f150-d3e6-6745067f58be.htm" />
+  <HelpKINode Title="Entidade.telefone field" Url="html/18c17d88-5912-7887-a326-068dc37b2433.htm" />
+  <HelpKINode Title="Entidade._Bairro property" Url="html/51d51635-d910-97e3-2cba-e77c2ff7eaff.htm" />
+  <HelpKINode Title="Entidade._Cep property" Url="html/51082884-d326-5476-d73e-55b1386cfeae.htm" />
+  <HelpKINode Title="Entidade._Cidade property" Url="html/6b8e94bb-2056-e7d3-707e-5d88c0b81c27.htm" />
+  <HelpKINode Title="Entidade._Cnpj property" Url="html/39371333-d30b-2c4d-1b90-80d61a86ea99.htm" />
+  <HelpKINode Title="Entidade._Contato property" Url="html/f278a25e-3483-d945-a210-c84182b89456.htm" />
+  <HelpKINode Title="Entidade._EntidadeID property" Url="html/56e76644-6b2c-efca-b658-c3499d0852ec.htm" />
+  <HelpKINode Title="Entidade._Estado property" Url="html/63eb5a50-a1b1-3f70-7ada-13c3f591561d.htm" />
+  <HelpKINode Title="Entidade._Logradouro property" Url="html/11a5cf8b-220f-149c-1908-9b4e72b15ff1.htm" />
+  <HelpKINode Title="Entidade._Nome property" Url="html/628f5850-972f-6ac8-e70e-d9c29c906aef.htm" />
+  <HelpKINode Title="Entidade._Numero property" Url="html/87bf3a07-ec1c-3d21-d5d5-f320099b9b9a.htm" />
+  <HelpKINode Title="Entidade._Telefone property" Url="html/8bf01681-b064-e974-0a0d-4a6b7c94f16f.htm" />
+  <HelpKINode Title="EntidadeBO class">
+    <HelpKINode Title="EntidadeBO Class" Url="html/d9eb1c1c-3ea8-30c8-d2be-803dfb7c78f8.htm" />
+    <HelpKINode Title="about EntidadeBO class" Url="html/d9eb1c1c-3ea8-30c8-d2be-803dfb7c78f8.htm" />
+    <HelpKINode Title="constructor" Url="html/90c8f4c7-f510-9c13-c321-dccae84cd1b4.htm" />
+    <HelpKINode Title="fields" Url="html/04d4071b-d25e-9b9d-1a78-abed0746bf8a.htm" />
+    <HelpKINode Title="methods" Url="html/b7c25ee1-6a43-aaf4-3e2a-4b6984ee47f0.htm" />
+  </HelpKINode>
+  <HelpKINode Title="EntidadeBO.Apagar method" Url="html/8fc75ec3-5146-1467-ae43-d9a746208614.htm" />
+  <HelpKINode Title="EntidadeBO.Buscar method" Url="html/56d16ba2-d94d-0f43-3566-d8790eee8266.htm" />
+  <HelpKINode Title="EntidadeBO.BuscarPorID method" Url="html/46544a7d-2443-8b9d-337c-bedb3e951f61.htm" />
+  <HelpKINode Title="EntidadeBO.BuscarTodos method" Url="html/905991b7-2c40-4a46-f6ab-28f7a5ec7f7a.htm" />
+  <HelpKINode Title="EntidadeBO.Dispose method" Url="html/c4d5b8a5-0749-7503-29c0-e4014829f08b.htm" />
+  <HelpKINode Title="EntidadeBO.EntidadeBO constructor" Url="html/90c8f4c7-f510-9c13-c321-dccae84cd1b4.htm" />
+  <HelpKINode Title="EntidadeBO.Finalize method" Url="html/bfd82e0c-c553-12b6-c0f4-9e4aefc3072a.htm" />
+  <HelpKINode Title="EntidadeBO.Gravar method" Url="html/cb346448-c644-07f0-25eb-d95988027103.htm" />
+  <HelpKINode Title="EntidadeBO.objEntidadeDao field" Url="html/cc5fb6f0-8984-f4e4-7aff-b941cf5608ad.htm" />
+  <HelpKINode Title="EntidadeDAO class">
+    <HelpKINode Title="EntidadeDAO Class" Url="html/1cbdc279-0c8a-7b1c-93ac-6caa1a2a7920.htm" />
+    <HelpKINode Title="about EntidadeDAO class" Url="html/1cbdc279-0c8a-7b1c-93ac-6caa1a2a7920.htm" />
+    <HelpKINode Title="constructor" Url="html/f9dcae52-347d-e119-9805-954bddafe258.htm" />
+    <HelpKINode Title="fields" Url="html/967bd848-34f4-a28d-03c0-27c665b67724.htm" />
+    <HelpKINode Title="methods" Url="html/de28ccab-6080-6dfe-6ff1-7dfdfc724704.htm" />
+  </HelpKINode>
+  <HelpKINode Title="EntidadeDAO.Alterar method" Url="html/b0052bf4-63c9-b1e2-7c5a-10c1849b3a89.htm" />
+  <HelpKINode Title="EntidadeDAO.Apagar method" Url="html/1e4c2616-46d0-fead-b16e-986791dca204.htm" />
+  <HelpKINode Title="EntidadeDAO.comando field" Url="html/f85bd821-8fbc-31f4-d38c-3125957cafa5.htm" />
+  <HelpKINode Title="EntidadeDAO.Dispose method" Url="html/9701bffc-df53-afa3-d013-da244e6a3fb4.htm" />
+  <HelpKINode Title="EntidadeDAO.EntidadeDAO constructor" Url="html/f9dcae52-347d-e119-9805-954bddafe258.htm" />
+  <HelpKINode Title="EntidadeDAO.Finalize method" Url="html/5d43709f-dee1-7056-3dd0-20da022bdfa2.htm" />
+  <HelpKINode Title="EntidadeDAO.Inserir method" Url="html/d2ca775d-d478-08e3-5965-a1ea4fdac904.htm" />
+  <HelpKINode Title="EntidadeDAO.LocalizaPorID method" Url="html/a756c7cf-c70d-dd40-39f3-6f2c67284c53.htm" />
+  <HelpKINode Title="EntidadeDAO.LocalizaPorNome method" Url="html/4569c4a9-6eaa-4410-df4e-c32c5aaeee03.htm" />
+  <HelpKINode Title="EntidadeDAO.LocalizaTodos method" Url="html/d693af29-0ce6-f9e6-4fe5-f145e53e6511.htm" />
+  <HelpKINode Title="EntidadeDAO.sql field" Url="html/b281d19f-ed8b-3250-e4f4-cfa22fd2c565.htm" />
+  <HelpKINode Title="entidadeID field" Url="html/599ca5a8-657b-9dd1-edd7-a4e5a5602b22.htm" />
+  <HelpKINode Title="Enviado enumeration member" Url="html/7a2f6542-0e9d-43ac-0096-bf5da43095bf.htm" />
+  <HelpKINode Title="estado field">
+    <HelpKINode Title="Entidade.estado Field" Url="html/2a979814-9bbd-add3-4113-80d144a9f0f9.htm" />
+    <HelpKINode Title="Funcionario.estado Field" Url="html/96339403-fd61-9880-0645-8dd7fb3e66f6.htm" />
+    <HelpKINode Title="Membros.estado Field" Url="html/b812b307-cb91-dd06-51e9-1cc49a78cf2e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="estadoCivil field">
+    <HelpKINode Title="Funcionario.estadoCivil Field" Url="html/5614821c-31cb-4513-5966-5fbdeb0a6690.htm" />
+    <HelpKINode Title="Membros.estadoCivil Field" Url="html/d9d39cb7-0118-80e9-1d91-2d69618e40f7.htm" />
+  </HelpKINode>
+  <HelpKINode Title="excluir field" Url="html/9a68266c-4086-24fa-b685-7ef01b7ba17f.htm" />
+  <HelpKINode Title="Finalize method">
+    <HelpKINode Title="ConexaoBanco.Finalize Method " Url="html/15d8efde-d2a0-a36f-0053-8ab99e0e1d9d.htm" />
+    <HelpKINode Title="Departamento.Finalize Method " Url="html/d8c97e15-b3b2-ec22-6411-e62abc7fe119.htm" />
+    <HelpKINode Title="DepartamentoBO.Finalize Method " Url="html/55e97889-fb37-a252-e86d-31471512570b.htm" />
+    <HelpKINode Title="DepartamentoDAO.Finalize Method " Url="html/35e323d7-3acf-f5e8-80a0-cf27e1e60400.htm" />
+    <HelpKINode Title="Documento.Finalize Method " Url="html/cbc6dfb6-9e40-2127-0bbe-12d74b595cee.htm" />
+    <HelpKINode Title="DocumentoBO.Finalize Method " Url="html/0a7ad309-6e2a-8ff1-5d28-40152a303230.htm" />
+    <HelpKINode Title="DocumentoDAO.Finalize Method " Url="html/e5696bbe-6563-88f2-34f3-82db911fbe4f.htm" />
+    <HelpKINode Title="Entidade.Finalize Method " Url="html/1511780c-cb78-85d3-e6aa-0125735a7349.htm" />
+    <HelpKINode Title="EntidadeBO.Finalize Method " Url="html/bfd82e0c-c553-12b6-c0f4-9e4aefc3072a.htm" />
+    <HelpKINode Title="EntidadeDAO.Finalize Method " Url="html/5d43709f-dee1-7056-3dd0-20da022bdfa2.htm" />
+    <HelpKINode Title="Funcionario.Finalize Method " Url="html/d4404636-7d5f-f65a-61c0-12a7a135f687.htm" />
+    <HelpKINode Title="FuncionarioBO.Finalize Method " Url="html/dd1e7213-dc6d-fc92-13dc-0f7d992e907a.htm" />
+    <HelpKINode Title="FuncionarioDAO.Finalize Method " Url="html/ac3843df-4187-1bc0-5c7a-4bf29a25deff.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.Finalize Method " Url="html/b097aabd-a0f5-b1f7-4913-4c3885ae6dad.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.Finalize Method " Url="html/5a45c698-a5cd-7db7-0961-59a4ca30db56.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentos.Finalize Method " Url="html/9dfa9bf0-67cc-cb41-85eb-6a502a82e3c4.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.Finalize Method " Url="html/94b4cd7d-ba67-bac9-fac7-30c4a67471fe.htm" />
+    <HelpKINode Title="ItemMembrosDocumentos.Finalize Method " Url="html/b3aa33a4-60af-671c-8622-2c00036e8adb.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.Finalize Method " Url="html/403997d6-260f-d499-cc95-4471df7ceccd.htm" />
+    <HelpKINode Title="Membros.Finalize Method " Url="html/66c9a0ca-5ce3-2a22-5dc4-b9dc85176b20.htm" />
+    <HelpKINode Title="MembrosBO.Finalize Method " Url="html/55f1e206-f4f7-600a-d53f-342051827208.htm" />
+    <HelpKINode Title="MembrosDAO.Finalize Method " Url="html/a08c8ba7-c27d-71b7-d703-2d4c75c41d7d.htm" />
+    <HelpKINode Title="Perfil.Finalize Method " Url="html/ca700284-26dd-c45d-b418-13bd7a92933b.htm" />
+    <HelpKINode Title="PerfilBO.Finalize Method " Url="html/483ce402-7cfd-3546-f9d3-f568b4828c63.htm" />
+    <HelpKINode Title="PerfilDAO.Finalize Method " Url="html/58c7f826-f677-0e7a-b8c4-63d36a29440a.htm" />
+    <HelpKINode Title="TipoDocumento.Finalize Method " Url="html/3c8311be-a551-16af-8d47-2a69e17c8db6.htm" />
+    <HelpKINode Title="TipoDocumentoBO.Finalize Method " Url="html/dd7a43f7-e1f7-f73d-8b1b-d3aeca942d3a.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.Finalize Method " Url="html/929c92f6-c9b9-257b-c216-a8c84fcd7efd.htm" />
+  </HelpKINode>
+  <HelpKINode Title="firmaTrabalho field" Url="html/e0c963af-9c7e-e083-8153-e66807d6c482.htm" />
+  <HelpKINode Title="foto field">
+    <HelpKINode Title="Funcionario.foto Field" Url="html/1e8fd39e-d473-0e2b-eada-b5d9f83faab8.htm" />
+    <HelpKINode Title="Membros.foto Field" Url="html/1ebe2c2f-2aa5-39e2-7b8d-0f0805268b35.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Funcionario class">
+    <HelpKINode Title="Funcionario Class" Url="html/d26863d7-cb8a-afd6-bb75-ed70f6e6560f.htm" />
+    <HelpKINode Title="about Funcionario class" Url="html/d26863d7-cb8a-afd6-bb75-ed70f6e6560f.htm" />
+    <HelpKINode Title="constructor" Url="html/5056113e-7390-ab25-a896-b603d031ed45.htm" />
+    <HelpKINode Title="fields" Url="html/d3396d9c-dc38-e5f8-cf6e-537b5c039713.htm" />
+    <HelpKINode Title="methods" Url="html/8514db50-0e51-5419-2b3d-05e2f3a60df4.htm" />
+    <HelpKINode Title="properties" Url="html/e698a853-b611-ad6d-de02-aa0a95e18f52.htm" />
+  </HelpKINode>
+  <HelpKINode Title="funcionario enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Funcionario field" Url="html/ef088514-d8ce-5fa8-fff2-6dcc1ee8f870.htm" />
+  <HelpKINode Title="Funcionario.bairro field" Url="html/7e67cae1-5437-be71-9f5e-50de438f60e5.htm" />
+  <HelpKINode Title="Funcionario.cep field" Url="html/06a6499d-c12f-749c-048d-1fb0f29aa3b0.htm" />
+  <HelpKINode Title="Funcionario.cidade field" Url="html/c192defa-f058-c2e4-5e1b-18eff391c934.htm" />
+  <HelpKINode Title="Funcionario.Departamento field" Url="html/6c1ac68a-4953-8770-1c3f-5d1f23dd3502.htm" />
+  <HelpKINode Title="Funcionario.Dispose method" Url="html/0823f372-6ba1-11b0-aaec-b702161b3e62.htm" />
+  <HelpKINode Title="Funcionario.dtNascimento field" Url="html/49bd1e69-387f-a7b1-3454-73dbdcc12a0e.htm" />
+  <HelpKINode Title="Funcionario.email field" Url="html/fec4bec3-244f-43c1-8214-041e4fb3cf08.htm" />
+  <HelpKINode Title="Funcionario.estado field" Url="html/96339403-fd61-9880-0645-8dd7fb3e66f6.htm" />
+  <HelpKINode Title="Funcionario.estadoCivil field" Url="html/5614821c-31cb-4513-5966-5fbdeb0a6690.htm" />
+  <HelpKINode Title="Funcionario.Finalize method" Url="html/d4404636-7d5f-f65a-61c0-12a7a135f687.htm" />
+  <HelpKINode Title="Funcionario.foto field" Url="html/1e8fd39e-d473-0e2b-eada-b5d9f83faab8.htm" />
+  <HelpKINode Title="Funcionario.Funcionario constructor" Url="html/5056113e-7390-ab25-a896-b603d031ed45.htm" />
+  <HelpKINode Title="Funcionario.funcionarioID field" Url="html/a5c2de76-f0dc-ceab-c574-fbf64e8ee6d1.htm" />
+  <HelpKINode Title="Funcionario.logradouro field" Url="html/2ae128b7-dee0-f6a3-78bc-0c65040e19e2.htm" />
+  <HelpKINode Title="Funcionario.mae field" Url="html/5d249ebe-f1e0-102f-5d09-16ecc81d2538.htm" />
+  <HelpKINode Title="Funcionario.nome field" Url="html/4c03d5a9-bbed-bf32-491e-b66da4c99240.htm" />
+  <HelpKINode Title="Funcionario.numero field" Url="html/1a4fd915-734a-8d85-cf0c-745658cbf6a3.htm" />
+  <HelpKINode Title="Funcionario.pai field" Url="html/0462893f-a49b-4acf-5e13-1c3a3efb1c6a.htm" />
+  <HelpKINode Title="Funcionario.Perfil field" Url="html/283bd2c1-0996-717e-bbbd-4e6ae2cf113f.htm" />
+  <HelpKINode Title="Funcionario.salario field" Url="html/82c27fac-169a-12cf-5cdc-ce1c66ae637c.htm" />
+  <HelpKINode Title="Funcionario.senha field" Url="html/dbdaf0eb-d704-29c9-1e94-646510f6dc1e.htm" />
+  <HelpKINode Title="Funcionario.telefone field" Url="html/8dd27ed5-97d1-fa8f-408a-8c7c72cf3f63.htm" />
+  <HelpKINode Title="Funcionario.usuario field" Url="html/70cfc6ef-c9cd-74a8-b2f5-19dadcc6954a.htm" />
+  <HelpKINode Title="Funcionario._Bairro property" Url="html/62bebf99-56cf-d4e2-778f-6fc6eee0aa21.htm" />
+  <HelpKINode Title="Funcionario._Cep property" Url="html/40affffc-e3b5-6fba-0f5e-502f903bd311.htm" />
+  <HelpKINode Title="Funcionario._Cidade property" Url="html/3f65eeb3-c941-bb98-166e-1bc8c65c6838.htm" />
+  <HelpKINode Title="Funcionario._Departamento property" Url="html/d5d1d5da-2f00-8082-95b5-78cd19f5f5ac.htm" />
+  <HelpKINode Title="Funcionario._DtNascimento property" Url="html/a5780984-8638-a90c-5f8d-ccb9d080fbc2.htm" />
+  <HelpKINode Title="Funcionario._Email property" Url="html/09b06b7e-3572-6df8-b78b-e24d3ecff5bd.htm" />
+  <HelpKINode Title="Funcionario._Estado property" Url="html/1297acec-2d53-f2e6-4750-bebbf259ba6b.htm" />
+  <HelpKINode Title="Funcionario._EstadoCivil property" Url="html/22d4de7b-6ba9-892e-8325-2579830e78de.htm" />
+  <HelpKINode Title="Funcionario._Foto property" Url="html/fec07dce-4c09-7f6b-0c80-f43f5582ead4.htm" />
+  <HelpKINode Title="Funcionario._FuncionarioID property" Url="html/e09128a3-4215-0f2a-8acf-f5f0a47c471c.htm" />
+  <HelpKINode Title="Funcionario._Logradouro property" Url="html/527e10aa-213f-4dba-5c7f-6fd2c2f885b0.htm" />
+  <HelpKINode Title="Funcionario._Mae property" Url="html/12bc7d74-332e-d2fc-c072-21bbf0e52c38.htm" />
+  <HelpKINode Title="Funcionario._Nome property" Url="html/f64685b6-0597-8bb2-1ff0-c0beaa7eb86a.htm" />
+  <HelpKINode Title="Funcionario._Numero property" Url="html/139d21ae-c115-46b6-09c1-3dfe174d5541.htm" />
+  <HelpKINode Title="Funcionario._Pai property" Url="html/7c9319a7-0665-9e91-294b-dd664b22320d.htm" />
+  <HelpKINode Title="Funcionario._Perfil property" Url="html/256cc65d-a812-ff2f-a94b-50ccae3b15dd.htm" />
+  <HelpKINode Title="Funcionario._Salario property" Url="html/c624feb3-7bca-d790-26d8-329b9bdb199a.htm" />
+  <HelpKINode Title="Funcionario._Senha property" Url="html/1f3fc663-7d19-b98a-d6dd-c3e2779204ba.htm" />
+  <HelpKINode Title="Funcionario._Telefone property" Url="html/2d8ebfca-d0c3-2ca3-ae85-8f93a8caff83.htm" />
+  <HelpKINode Title="Funcionario._Usuario property" Url="html/9c02a5a7-29d8-5857-4f9c-d39dfcb4d645.htm" />
+  <HelpKINode Title="FuncionarioBO class">
+    <HelpKINode Title="FuncionarioBO Class" Url="html/a4c18b21-84c4-f956-ac46-8c177baeffa6.htm" />
+    <HelpKINode Title="about FuncionarioBO class" Url="html/a4c18b21-84c4-f956-ac46-8c177baeffa6.htm" />
+    <HelpKINode Title="constructor" Url="html/02eb8aa7-0e84-9863-8f57-a45b525c1319.htm" />
+    <HelpKINode Title="fields" Url="html/38f1079d-5146-b79a-941c-a8fbd52fa5c1.htm" />
+    <HelpKINode Title="methods" Url="html/cee75dd9-17e1-d6ac-96c6-bf17642f1d0f.htm" />
+  </HelpKINode>
+  <HelpKINode Title="FuncionarioBO.Apagar method" Url="html/d91cc9bf-3896-e6df-ecef-7f0d7368552e.htm" />
+  <HelpKINode Title="FuncionarioBO.Buscar method" Url="html/c8f06a9e-f543-3be3-1249-5e3a5f58bcbe.htm" />
+  <HelpKINode Title="FuncionarioBO.BuscarPorId method" Url="html/57ef7726-19e4-e4d0-3f1b-532d4b3c0e15.htm" />
+  <HelpKINode Title="FuncionarioBO.Dispose method" Url="html/0ab57655-cec2-5d2f-9195-bdfff1abe16c.htm" />
+  <HelpKINode Title="FuncionarioBO.Finalize method" Url="html/dd1e7213-dc6d-fc92-13dc-0f7d992e907a.htm" />
+  <HelpKINode Title="FuncionarioBO.FuncionarioBO constructor" Url="html/02eb8aa7-0e84-9863-8f57-a45b525c1319.htm" />
+  <HelpKINode Title="FuncionarioBO.Gravar method" Url="html/3b576a15-8f55-0521-0e70-83f6fe25e0e3.htm" />
+  <HelpKINode Title="FuncionarioBO.objFuncionarioDao field" Url="html/01d8ad35-db32-f0d7-0e92-5c4580efe70e.htm" />
+  <HelpKINode Title="FuncionarioBO.objPerfilBO field" Url="html/7fd523eb-272c-b6f3-da29-b0188ca9ee11.htm" />
+  <HelpKINode Title="FuncionarioBO.ValidaUsuario method" Url="html/d757b344-77e8-e99d-4a1f-0ebe6c138166.htm" />
+  <HelpKINode Title="FuncionarioDAO class">
+    <HelpKINode Title="FuncionarioDAO Class" Url="html/d45c7b72-f833-7eb5-f5de-b3445868d0be.htm" />
+    <HelpKINode Title="about FuncionarioDAO class" Url="html/d45c7b72-f833-7eb5-f5de-b3445868d0be.htm" />
+    <HelpKINode Title="constructor" Url="html/73d7f348-e1a0-0609-f112-10b9583636fc.htm" />
+    <HelpKINode Title="fields" Url="html/b4b435bf-4586-f181-51c3-6b17d3edaef0.htm" />
+    <HelpKINode Title="methods" Url="html/5d2a5542-67e4-5577-f78a-79286ed3a8ab.htm" />
+  </HelpKINode>
+  <HelpKINode Title="FuncionarioDAO.Alterar method" Url="html/1a67abed-b5c7-a042-9305-63327acd6a9a.htm" />
+  <HelpKINode Title="FuncionarioDAO.Apagar method" Url="html/a471062c-1e22-936b-ddfe-22cfd140c9cb.htm" />
+  <HelpKINode Title="FuncionarioDAO.comando field" Url="html/98e24bfb-9a7c-82c8-c0b5-f5c857496764.htm" />
+  <HelpKINode Title="FuncionarioDAO.Dispose method" Url="html/fd9838e0-7da2-796e-063c-1f74ea01aae3.htm" />
+  <HelpKINode Title="FuncionarioDAO.Finalize method" Url="html/ac3843df-4187-1bc0-5c7a-4bf29a25deff.htm" />
+  <HelpKINode Title="FuncionarioDAO.FuncionarioDAO constructor" Url="html/73d7f348-e1a0-0609-f112-10b9583636fc.htm" />
+  <HelpKINode Title="FuncionarioDAO.Inserir method" Url="html/a7ae92ef-7932-6d36-56dd-f1abace88318.htm" />
+  <HelpKINode Title="FuncionarioDAO.Localizar method" Url="html/f0b89c70-f167-6a91-bc4c-1a364a52e837.htm" />
+  <HelpKINode Title="FuncionarioDAO.LocalizarUsuario method" Url="html/26941fcc-19ed-0272-656d-42eaeb4d870c.htm" />
+  <HelpKINode Title="FuncionarioDAO.PerfilDAO field" Url="html/68dfc539-f794-daae-084d-103263cd6d8c.htm" />
+  <HelpKINode Title="FuncionarioDAO.sql field" Url="html/0f398642-50ea-3d33-ba9a-acfc190d28d1.htm" />
+  <HelpKINode Title="funcionarioID field" Url="html/a5c2de76-f0dc-ceab-c574-fbf64e8ee6d1.htm" />
+  <HelpKINode Title="Gravar method">
+    <HelpKINode Title="DepartamentoBO.Gravar Method " Url="html/bb4371fa-91cb-ab92-c1ea-ca9794b9007d.htm" />
+    <HelpKINode Title="DocumentoBO.Gravar Method " Url="html/1dfd577b-83cd-65a0-23ec-179f608d2e24.htm" />
+    <HelpKINode Title="EntidadeBO.Gravar Method " Url="html/cb346448-c644-07f0-25eb-d95988027103.htm" />
+    <HelpKINode Title="FuncionarioBO.Gravar Method " Url="html/3b576a15-8f55-0521-0e70-83f6fe25e0e3.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.Gravar Method " Url="html/8a3d45b9-45ea-e835-6637-181dd4117778.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.Gravar Method " Url="html/aca962fc-82f7-3660-8720-f23468c7b3de.htm" />
+    <HelpKINode Title="MembrosBO.Gravar Method " Url="html/eba953d0-264c-92a4-2334-207fcb252f7c.htm" />
+    <HelpKINode Title="PerfilBO.Gravar Method " Url="html/0086e94e-4023-b607-360b-46b58ceea864.htm" />
+    <HelpKINode Title="TipoDocumentoBO.Gravar Method " Url="html/e04209b2-0d90-4cd1-f0fe-ea24a10f2c04.htm" />
+  </HelpKINode>
+  <HelpKINode Title="incluir field" Url="html/8adb8f28-0411-257b-124e-02c52161b1ba.htm" />
+  <HelpKINode Title="Inserir method">
+    <HelpKINode Title="DepartamentoDAO.Inserir Method " Url="html/04e717c5-90bb-503a-224e-5f8ba08ec941.htm" />
+    <HelpKINode Title="DocumentoDAO.Inserir Method " Url="html/fcb714a0-0e76-f0f0-01ad-f749a201f3ff.htm" />
+    <HelpKINode Title="EntidadeDAO.Inserir Method " Url="html/d2ca775d-d478-08e3-5965-a1ea4fdac904.htm" />
+    <HelpKINode Title="FuncionarioDAO.Inserir Method " Url="html/a7ae92ef-7932-6d36-56dd-f1abace88318.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.Inserir Method " Url="html/232b1e65-afca-6d14-3ef0-87953ef17735.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.Inserir Method " Url="html/0b3cd235-f35f-ab62-62de-516c7bed73e5.htm" />
+    <HelpKINode Title="MembrosDAO.Inserir Method " Url="html/7150074a-701a-6e87-0059-3982fb2170bd.htm" />
+    <HelpKINode Title="PerfilDAO.Inserir Method " Url="html/df73a40e-3978-2b27-89eb-dbe9efc91968.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.Inserir Method " Url="html/4d4f8ed0-63a2-3206-9697-02ab2ba5da87.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemEntidadeDocumentoBo class">
+    <HelpKINode Title="ItemEntidadeDocumentoBo Class" Url="html/8b2a8fb6-767c-05ab-95bd-cd390d087943.htm" />
+    <HelpKINode Title="about ItemEntidadeDocumentoBo class" Url="html/8b2a8fb6-767c-05ab-95bd-cd390d087943.htm" />
+    <HelpKINode Title="constructor" Url="html/fc9b1b92-a9bf-8595-ede8-e48b9013ec93.htm" />
+    <HelpKINode Title="fields" Url="html/a1cdf92b-886c-8670-8f24-55e645b00bc9.htm" />
+    <HelpKINode Title="methods" Url="html/ab5922fd-ef82-9f95-eedf-fa33bff629b9.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemEntidadeDocumentoBo.Apagar method" Url="html/335fe019-28ea-a0ae-4187-0877bf0063f2.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.Buscar method" Url="html/093de506-93dc-1541-e2ea-707d2af151d2.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.Dispose method" Url="html/10fbda3a-7f30-016a-a47c-dbf2e4b2532b.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.Finalize method" Url="html/b097aabd-a0f5-b1f7-4913-4c3885ae6dad.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.Gravar method" Url="html/8a3d45b9-45ea-e835-6637-181dd4117778.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.ItemEntidadeDocumentoBo constructor" Url="html/fc9b1b92-a9bf-8595-ede8-e48b9013ec93.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.lista field" Url="html/4fd55349-da0f-092f-d83e-015720d40502.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo.objItemEntidadeDocumentoDao field" Url="html/5ed32730-8471-ef9d-1669-43c39b8097a0.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo._Documento field" Url="html/715be0ec-975c-65f7-6625-f6d0d57c3c72.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoBo._Entidade field" Url="html/4688ff27-0d99-be3d-91bc-aa8497389879.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO class">
+    <HelpKINode Title="ItemEntidadeDocumentoDAO Class" Url="html/57e612dc-d638-75b3-5aff-537295124172.htm" />
+    <HelpKINode Title="about ItemEntidadeDocumentoDAO class" Url="html/57e612dc-d638-75b3-5aff-537295124172.htm" />
+    <HelpKINode Title="constructor" Url="html/16698580-fd3f-5c55-efb9-3def041e051c.htm" />
+    <HelpKINode Title="fields" Url="html/d9531aa1-2e7c-c3a9-a4d5-848dfb20f10e.htm" />
+    <HelpKINode Title="methods" Url="html/59230d60-e99c-1f62-841c-b7957e5dc36c.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.Alterar method" Url="html/f9d1ee02-6982-57d8-ab0b-94ef00706171.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.Apagar method" Url="html/9436f50d-a646-dfdf-12e1-010106f22fb0.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.comando field" Url="html/b400db9b-81c2-cdbc-8fd2-fa081e8a6029.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.Dispose method" Url="html/a6813091-c4bb-2bdb-e717-30225494055e.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.Finalize method" Url="html/5a45c698-a5cd-7db7-0961-59a4ca30db56.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.Inserir method" Url="html/232b1e65-afca-6d14-3ef0-87953ef17735.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.ItemEntidadeDocumentoDAO constructor" Url="html/16698580-fd3f-5c55-efb9-3def041e051c.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.LocalizarPorDocumentoID method" Url="html/57f3108c-557f-421a-e424-bec66c42c1fc.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.objDocumento field" Url="html/cb80c577-0ec7-16ed-f4c8-359ede349bf4.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO.sql field" Url="html/6a6aad61-5caf-cfa5-8ea2-b907321f8507.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentoDAO._Entidade field" Url="html/f697cc32-78e0-2f02-5b10-1ee53e9548c6.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos class">
+    <HelpKINode Title="ItemEntidadeDocumentos Class" Url="html/0dd9321c-522b-0423-f7d2-beea24767d45.htm" />
+    <HelpKINode Title="about ItemEntidadeDocumentos class" Url="html/0dd9321c-522b-0423-f7d2-beea24767d45.htm" />
+    <HelpKINode Title="constructor" Url="html/d2a5a39d-8298-fd22-9d56-a0aa23e719b6.htm" />
+    <HelpKINode Title="fields" Url="html/05c03140-fb81-ab46-b064-d4c538289fb2.htm" />
+    <HelpKINode Title="methods" Url="html/97b4d071-609d-6ccd-1e72-6a310a9280c4.htm" />
+    <HelpKINode Title="properties" Url="html/7145af7d-cb39-5a67-64c1-528dedd969eb.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemEntidadeDocumentos.Dispose method" Url="html/4c4a7294-8c45-23b7-3373-72c0dcd32ba4.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos.Finalize method" Url="html/9dfa9bf0-67cc-cb41-85eb-6a502a82e3c4.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos.ItemEntidadeDocumentos constructor" Url="html/d2a5a39d-8298-fd22-9d56-a0aa23e719b6.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos.itemEntidadeDocumentosID field" Url="html/1c57878f-0a85-5d0a-f8ec-f564d639b63b.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos.ListaEntidade field" Url="html/9bd73c16-758e-cee3-5053-3aacd00b8410.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos._Documento field" Url="html/34024b6d-ef43-73b8-5adc-70be638b1e3e.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos._Entidade field" Url="html/ed4225e7-d34b-f923-58ca-c3870b180f09.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos._ItemEntidadeDocumentosID property" Url="html/9d15a2e1-4063-8da4-32ef-94aa5502d564.htm" />
+  <HelpKINode Title="ItemEntidadeDocumentos._ListaEntidade property" Url="html/d41e18d9-67de-4d90-d3c5-cd1cdee47123.htm" />
+  <HelpKINode Title="itemEntidadeDocumentosID field" Url="html/1c57878f-0a85-5d0a-f8ec-f564d639b63b.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO class">
+    <HelpKINode Title="ItemMembrosDocumentoDAO Class" Url="html/7ce4d24f-4433-4446-8f50-a479b8adc792.htm" />
+    <HelpKINode Title="about ItemMembrosDocumentoDAO class" Url="html/7ce4d24f-4433-4446-8f50-a479b8adc792.htm" />
+    <HelpKINode Title="constructor" Url="html/01d65518-b5e4-eb83-05a2-15aaed926167.htm" />
+    <HelpKINode Title="fields" Url="html/dbfac11d-5a03-dca2-eb11-051fced19677.htm" />
+    <HelpKINode Title="methods" Url="html/43be3e13-37d4-5d8d-f805-17514179d8d5.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemMembrosDocumentoDAO.Alterar method" Url="html/8597e33b-0f2f-659b-9302-e6298ad308dc.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.Apagar method" Url="html/d509587b-c42c-9ba2-43c0-e2cf57630d62.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.comando field" Url="html/f81bb9f6-71cd-4d40-6a64-234a52231811.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.Dispose method" Url="html/1a2f54b9-3182-88ed-fd79-fe288d4e5b20.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.Finalize method" Url="html/94b4cd7d-ba67-bac9-fac7-30c4a67471fe.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.Inserir method" Url="html/0b3cd235-f35f-ab62-62de-516c7bed73e5.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.ItemMembrosDocumentoDAO constructor" Url="html/01d65518-b5e4-eb83-05a2-15aaed926167.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.LocalizarPorMembrosID method" Url="html/59d24c44-f9bd-839a-efb0-e67c9bd589a6.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.objDocumento field" Url="html/0264c4c5-c28f-d074-f0a7-2d654668787d.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.objMembros field" Url="html/0c7536ca-53f9-10f3-207b-c076678c65a2.htm" />
+  <HelpKINode Title="ItemMembrosDocumentoDAO.sql field" Url="html/06fb59d3-fab2-c703-0fef-03ce4246111b.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos class">
+    <HelpKINode Title="ItemMembrosDocumentos Class" Url="html/cbafda1c-ffb6-8f8c-5e9e-b0f2ab4acf5a.htm" />
+    <HelpKINode Title="about ItemMembrosDocumentos class" Url="html/cbafda1c-ffb6-8f8c-5e9e-b0f2ab4acf5a.htm" />
+    <HelpKINode Title="constructor" Url="html/5ab90346-d266-f500-99f0-0cae7534fb7a.htm" />
+    <HelpKINode Title="fields" Url="html/8258166f-a277-9856-f052-34e982fdc6e3.htm" />
+    <HelpKINode Title="methods" Url="html/b377658e-696f-c79d-2ec1-95590d0e645d.htm" />
+    <HelpKINode Title="properties" Url="html/d8ba8943-cc74-3178-4adc-e6a9ef2902e0.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemMembrosDocumentos.Dispose method" Url="html/df1d2146-4819-22cb-2283-7efd88ca7adc.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos.Finalize method" Url="html/b3aa33a4-60af-671c-8622-2c00036e8adb.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos.ItemMembrosDocumentos constructor" Url="html/5ab90346-d266-f500-99f0-0cae7534fb7a.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos.itemMembrosDocumentosID field" Url="html/21f8985d-4047-652b-1490-3adb02d826f0.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos.ListaMembros field" Url="html/9a66626e-79bc-8ad6-960c-ae7913b9e2d0.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos._Documento field" Url="html/b183d467-f2bb-2114-e228-5abbe48d9425.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos._ItemMembrosDocumentosID property" Url="html/e14eb3ab-5d6c-534f-b7ce-aefe9833f597.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos._ListaMembros property" Url="html/98107ef0-cf2a-321d-e6ce-b554c155b28c.htm" />
+  <HelpKINode Title="ItemMembrosDocumentos._Membros field" Url="html/24d169d2-7e1b-cb07-c918-56366b3036f8.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo class">
+    <HelpKINode Title="ItemMembrosDocumentosBo Class" Url="html/1701d7dc-67cf-eeb6-d7dc-da1fb7787a3e.htm" />
+    <HelpKINode Title="about ItemMembrosDocumentosBo class" Url="html/1701d7dc-67cf-eeb6-d7dc-da1fb7787a3e.htm" />
+    <HelpKINode Title="constructor" Url="html/7c8c8e1b-f352-29bf-6675-9f2b8222890d.htm" />
+    <HelpKINode Title="fields" Url="html/e37e5823-9df1-5411-84fc-4beb41c4eef1.htm" />
+    <HelpKINode Title="methods" Url="html/331d358b-94a8-e2b0-e70a-9a699b554e6c.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ItemMembrosDocumentosBo.Apagar method" Url="html/e3e5848a-35b5-6e92-bcce-3c9a69f3f133.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.Buscar method" Url="html/f54fab09-b2ed-d8be-734b-6eb4743d345d.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.Dispose method" Url="html/2577886f-5139-6f48-1530-4be8eb6bc759.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.Finalize method" Url="html/403997d6-260f-d499-cc95-4471df7ceccd.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.Gravar method" Url="html/aca962fc-82f7-3660-8720-f23468c7b3de.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.ItemMembrosDocumentosBo constructor" Url="html/7c8c8e1b-f352-29bf-6675-9f2b8222890d.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.lista field" Url="html/bffa7ba6-455b-aae0-cf15-6d3f58110e84.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo.objItemMembrosDocumentoDao field" Url="html/30391401-d130-1987-8f67-fb0c4e5d8f3f.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo._Documento field" Url="html/d5ec03f9-cc00-4f2d-9aba-b219a8d09dd4.htm" />
+  <HelpKINode Title="ItemMembrosDocumentosBo._Membros field" Url="html/cf1553ea-7bdb-cffc-30d2-5b356f97abc3.htm" />
+  <HelpKINode Title="itemMembrosDocumentosID field" Url="html/21f8985d-4047-652b-1490-3adb02d826f0.htm" />
+  <HelpKINode Title="lista field">
+    <HelpKINode Title="DepartamentoBO.lista Field" Url="html/137f7a3b-f608-43bc-c7cd-165247d86398.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoBo.lista Field" Url="html/4fd55349-da0f-092f-d83e-015720d40502.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo.lista Field" Url="html/bffa7ba6-455b-aae0-cf15-6d3f58110e84.htm" />
+    <HelpKINode Title="MembrosBO.lista Field" Url="html/a7c300cb-6b07-d597-70e8-b4388e85498f.htm" />
+    <HelpKINode Title="PerfilBO.lista Field" Url="html/a64931e0-5e57-4d62-664d-8c468f555479.htm" />
+  </HelpKINode>
+  <HelpKINode Title="ListaEntidade field" Url="html/9bd73c16-758e-cee3-5053-3aacd00b8410.htm" />
+  <HelpKINode Title="ListaMembros field" Url="html/9a66626e-79bc-8ad6-960c-ae7913b9e2d0.htm" />
+  <HelpKINode Title="LocalizaPorID method" Url="html/a756c7cf-c70d-dd40-39f3-6f2c67284c53.htm" />
+  <HelpKINode Title="LocalizaPorNome method" Url="html/4569c4a9-6eaa-4410-df4e-c32c5aaeee03.htm" />
+  <HelpKINode Title="Localizar method">
+    <HelpKINode Title="DepartamentoDAO.Localizar Method " Url="html/81724ae6-c4ea-c791-1031-51d4961d2431.htm" />
+    <HelpKINode Title="DocumentoDAO.Localizar Method " Url="html/4a65c1b7-a4ea-4983-0742-13dd55004709.htm" />
+    <HelpKINode Title="FuncionarioDAO.Localizar Method " Url="html/f0b89c70-f167-6a91-bc4c-1a364a52e837.htm" />
+    <HelpKINode Title="PerfilDAO.Localizar Method " Url="html/f6f291a4-79e7-c0fa-27d7-61efd861ba8a.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LocalizarPorDocumentoID method" Url="html/57f3108c-557f-421a-e424-bec66c42c1fc.htm" />
+  <HelpKINode Title="LocalizarPorID method">
+    <HelpKINode Title="DepartamentoDAO.LocalizarPorID Method " Url="html/bf109599-005f-493b-967c-ef1eca23fde1.htm" />
+    <HelpKINode Title="MembrosDAO.LocalizarPorID Method " Url="html/05a633fe-6b8d-f432-bd66-e14237e7c9fb.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.LocalizarPorID Method " Url="html/f860d089-c36e-44b0-b272-9770f8340f9e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LocalizarPorId method">
+    <HelpKINode Title="DocumentoDAO.LocalizarPorId Method " Url="html/b27d3a49-cd67-e063-d402-d7b649bb2472.htm" />
+    <HelpKINode Title="PerfilDAO.LocalizarPorId Method " Url="html/f80d4878-8fdb-a92a-9276-d02667bff6bd.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LocalizarPorMembrosID method" Url="html/59d24c44-f9bd-839a-efb0-e67c9bd589a6.htm" />
+  <HelpKINode Title="LocalizarPorNome method">
+    <HelpKINode Title="MembrosDAO.LocalizarPorNome Method " Url="html/7ae4c80a-7c3f-2634-2299-64abc362f424.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.LocalizarPorNome Method " Url="html/8f054e10-299c-09e2-dcb4-a2c3baf7f737.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LocalizarTodos method">
+    <HelpKINode Title="DepartamentoDAO.LocalizarTodos Method " Url="html/0cf4c4fb-7965-44ff-5df1-8931ebc0ec9e.htm" />
+    <HelpKINode Title="MembrosDAO.LocalizarTodos Method " Url="html/61d59631-ec5a-05d9-dace-942a4101e757.htm" />
+    <HelpKINode Title="PerfilDAO.LocalizarTodos Method " Url="html/9d15a8e0-48a9-c880-1b4a-7c34f9e1f792.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.LocalizarTodos Method " Url="html/729e2365-c771-09ce-5fdc-ee9180b6642e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="LocalizarTodosCrescente method" Url="html/05ee35d0-9414-40ac-0aee-13327f3854c7.htm" />
+  <HelpKINode Title="LocalizarTodosDecrescente method" Url="html/700f2fda-a229-d1aa-1b4f-feeb9053157e.htm" />
+  <HelpKINode Title="LocalizarUltimoRegistro method" Url="html/e28dc5a6-424e-380c-560f-1abf81aa1703.htm" />
+  <HelpKINode Title="LocalizarUsuario method" Url="html/26941fcc-19ed-0272-656d-42eaeb4d870c.htm" />
+  <HelpKINode Title="LocalizaTodos method" Url="html/d693af29-0ce6-f9e6-4fe5-f145e53e6511.htm" />
+  <HelpKINode Title="logradouro field">
+    <HelpKINode Title="Entidade.logradouro Field" Url="html/52965f6e-937a-c1dc-3832-eda434537ca1.htm" />
+    <HelpKINode Title="Funcionario.logradouro Field" Url="html/2ae128b7-dee0-f6a3-78bc-0c65040e19e2.htm" />
+    <HelpKINode Title="Membros.logradouro Field" Url="html/9f91b2fc-dbb0-6eab-b99e-8910938e5244.htm" />
+  </HelpKINode>
+  <HelpKINode Title="mae field">
+    <HelpKINode Title="Funcionario.mae Field" Url="html/5d249ebe-f1e0-102f-5d09-16ecc81d2538.htm" />
+    <HelpKINode Title="Membros.mae Field" Url="html/610d6872-f348-4394-4d62-c1452f0491e8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Membros class">
+    <HelpKINode Title="Membros Class" Url="html/3dd9d023-d781-6331-3586-37742f5e5448.htm" />
+    <HelpKINode Title="about Membros class" Url="html/3dd9d023-d781-6331-3586-37742f5e5448.htm" />
+    <HelpKINode Title="constructor" Url="html/34af3d93-f8ba-4582-1001-1542e7b64529.htm" />
+    <HelpKINode Title="fields" Url="html/4fbc5997-e1d9-19a0-cb48-4cb5108cf30c.htm" />
+    <HelpKINode Title="methods" Url="html/3b7bb7cd-5cbb-46d4-512b-66e9f7b2e125.htm" />
+    <HelpKINode Title="properties" Url="html/8809799a-7a66-8c64-c8ed-6d375676b2f0.htm" />
+  </HelpKINode>
+  <HelpKINode Title="membros enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Membros.bairro field" Url="html/7ce4a4f0-fcb5-0ccf-16c5-252b7a5a3b79.htm" />
+  <HelpKINode Title="Membros.cep field" Url="html/f7c5aa9b-acfd-7f50-854b-82ebb8ae5ef4.htm" />
+  <HelpKINode Title="Membros.cidade field" Url="html/5ac9e6b9-37ba-0100-a0db-26528d4b4803.htm" />
+  <HelpKINode Title="Membros.conjugue field" Url="html/5c3141cd-2761-fd9c-78e2-0c088fe58578.htm" />
+  <HelpKINode Title="Membros.Dispose method" Url="html/19eb3f35-e936-3599-70f2-d38027e78061.htm" />
+  <HelpKINode Title="Membros.dtCasamento field" Url="html/7ea6620d-bcde-0edf-2311-1f61bfccd37f.htm" />
+  <HelpKINode Title="Membros.dtNascimento field" Url="html/574c1b73-6ea4-b235-82bb-09a6c8df114e.htm" />
+  <HelpKINode Title="Membros.email field" Url="html/fc7de6e8-ee8a-5135-e02b-69ebd943edcb.htm" />
+  <HelpKINode Title="Membros.estado field" Url="html/b812b307-cb91-dd06-51e9-1cc49a78cf2e.htm" />
+  <HelpKINode Title="Membros.estadoCivil field" Url="html/d9d39cb7-0118-80e9-1d91-2d69618e40f7.htm" />
+  <HelpKINode Title="Membros.Finalize method" Url="html/66c9a0ca-5ce3-2a22-5dc4-b9dc85176b20.htm" />
+  <HelpKINode Title="Membros.firmaTrabalho field" Url="html/e0c963af-9c7e-e083-8153-e66807d6c482.htm" />
+  <HelpKINode Title="Membros.foto field" Url="html/1ebe2c2f-2aa5-39e2-7b8d-0f0805268b35.htm" />
+  <HelpKINode Title="Membros.logradouro field" Url="html/9f91b2fc-dbb0-6eab-b99e-8910938e5244.htm" />
+  <HelpKINode Title="Membros.mae field" Url="html/610d6872-f348-4394-4d62-c1452f0491e8.htm" />
+  <HelpKINode Title="Membros.Membros constructor" Url="html/34af3d93-f8ba-4582-1001-1542e7b64529.htm" />
+  <HelpKINode Title="Membros.membrosID field" Url="html/788e9de7-9078-8a86-5dc5-fca5c21550b7.htm" />
+  <HelpKINode Title="Membros.nome field" Url="html/d5ba7b6c-f575-45f1-e757-f8aef43c5bea.htm" />
+  <HelpKINode Title="Membros.numero field" Url="html/686cf876-8cbb-7b2a-3f69-f4c3d8932459.htm" />
+  <HelpKINode Title="Membros.pai field" Url="html/7325b182-0c2e-b369-7a73-9c6742379162.htm" />
+  <HelpKINode Title="Membros.telefone field" Url="html/3f4ea665-b7e2-8087-c7e9-4f55307efef4.htm" />
+  <HelpKINode Title="Membros._Bairro property" Url="html/ac81f104-9f34-db6d-a548-31270c659e22.htm" />
+  <HelpKINode Title="Membros._Cep property" Url="html/ab184308-7300-15dd-f026-a57b89f63912.htm" />
+  <HelpKINode Title="Membros._Cidade property" Url="html/02e6733d-8e97-f85a-1070-f393c34e9c53.htm" />
+  <HelpKINode Title="Membros._Conjugue property" Url="html/9ec374d5-b2c0-0199-8314-06d531554b25.htm" />
+  <HelpKINode Title="Membros._DtCasamento property" Url="html/3a2adc98-8e9e-b092-0820-c7c36a15d9a3.htm" />
+  <HelpKINode Title="Membros._DtNascimento property" Url="html/d998fdaf-1050-d9d1-2639-94947359a1bc.htm" />
+  <HelpKINode Title="Membros._Email property" Url="html/1752dbc5-5e15-39c4-2223-a8207c48af21.htm" />
+  <HelpKINode Title="Membros._Estado property" Url="html/a7d6b1b0-6eb5-1c62-11b1-06042ec2015a.htm" />
+  <HelpKINode Title="Membros._EstadoCivil property" Url="html/d9ef11dd-85a2-16f7-0e50-f65e81caca36.htm" />
+  <HelpKINode Title="Membros._FirmaTrabalho property" Url="html/7c1d4371-4bdf-ecb5-e3c0-8e070bf2e34a.htm" />
+  <HelpKINode Title="Membros._Foto property" Url="html/c8f8fddb-dbb8-5a06-1fa6-931fa9cbf79e.htm" />
+  <HelpKINode Title="Membros._Logradouro property" Url="html/cbafa889-92b4-8032-9d59-9465116d6e2f.htm" />
+  <HelpKINode Title="Membros._Mae property" Url="html/9180fffe-2a90-2a74-cbb2-56b44f0465f6.htm" />
+  <HelpKINode Title="Membros._MembrosID property" Url="html/76d39f85-668c-98f4-06ac-dd1d437975f2.htm" />
+  <HelpKINode Title="Membros._Nome property" Url="html/64dcc5c3-658d-0a7d-1d58-5ac9316d8126.htm" />
+  <HelpKINode Title="Membros._Numero property" Url="html/e761b4d8-0703-29c4-26e4-caf7dd974f49.htm" />
+  <HelpKINode Title="Membros._Pai property" Url="html/d29fba4e-40d7-deb0-1d39-cbc42876a351.htm" />
+  <HelpKINode Title="Membros._Telefone property" Url="html/04b98eb1-4d66-dd62-447e-2d4c5e7b2999.htm" />
+  <HelpKINode Title="MembrosBO class">
+    <HelpKINode Title="MembrosBO Class" Url="html/e0ef2282-ea57-ef9e-9c7b-75b5b8511a9b.htm" />
+    <HelpKINode Title="about MembrosBO class" Url="html/e0ef2282-ea57-ef9e-9c7b-75b5b8511a9b.htm" />
+    <HelpKINode Title="constructor" Url="html/12871f4e-9f6a-3b7e-91fe-1699d7fe5156.htm" />
+    <HelpKINode Title="fields" Url="html/90b9a9af-67e5-ec87-6ee7-a15f19b033b6.htm" />
+    <HelpKINode Title="methods" Url="html/fd1b3db9-21ab-8543-765a-d7e289acb1c5.htm" />
+  </HelpKINode>
+  <HelpKINode Title="MembrosBO.Apagar method" Url="html/32c17bae-10eb-7d57-282e-3898ac076541.htm" />
+  <HelpKINode Title="MembrosBO.Buscar method" Url="html/0ef17a5b-9fae-8bb5-a6e9-bde9eb3b22e8.htm" />
+  <HelpKINode Title="MembrosBO.BuscarPorID method" Url="html/87e5bc93-d464-a6aa-4eb8-8dfc8ad27f16.htm" />
+  <HelpKINode Title="MembrosBO.BuscarTodos method" Url="html/d6203901-f5eb-8d22-d35f-86c8dceca929.htm" />
+  <HelpKINode Title="MembrosBO.Dispose method" Url="html/1a26ae84-165f-a73e-ce18-9cf16858ed68.htm" />
+  <HelpKINode Title="MembrosBO.Finalize method" Url="html/55f1e206-f4f7-600a-d53f-342051827208.htm" />
+  <HelpKINode Title="MembrosBO.Gravar method" Url="html/eba953d0-264c-92a4-2334-207fcb252f7c.htm" />
+  <HelpKINode Title="MembrosBO.lista field" Url="html/a7c300cb-6b07-d597-70e8-b4388e85498f.htm" />
+  <HelpKINode Title="MembrosBO.MembrosBO constructor" Url="html/12871f4e-9f6a-3b7e-91fe-1699d7fe5156.htm" />
+  <HelpKINode Title="MembrosBO.objMembrosDao field" Url="html/e9736d4c-5e60-d283-94fa-411deccce958.htm" />
+  <HelpKINode Title="MembrosDAO class">
+    <HelpKINode Title="MembrosDAO Class" Url="html/c1d92287-54f8-c531-a0b4-1b07b1a108b1.htm" />
+    <HelpKINode Title="about MembrosDAO class" Url="html/c1d92287-54f8-c531-a0b4-1b07b1a108b1.htm" />
+    <HelpKINode Title="constructor" Url="html/a0e1fe7a-5b02-f1d2-e624-3fd31b25ca74.htm" />
+    <HelpKINode Title="fields" Url="html/2f184e03-c266-d66e-b971-6d5112117d1b.htm" />
+    <HelpKINode Title="methods" Url="html/0492e82e-1880-dc07-f8e4-be64229d8584.htm" />
+  </HelpKINode>
+  <HelpKINode Title="MembrosDAO.Alterar method" Url="html/6683d4b4-ed61-63f6-b008-92c5d80c51cd.htm" />
+  <HelpKINode Title="MembrosDAO.Apagar method" Url="html/9c5224c5-1865-2dac-0a56-2df691310530.htm" />
+  <HelpKINode Title="MembrosDAO.comando field" Url="html/97fc217b-9abe-1588-78fb-82e5f4bb437e.htm" />
+  <HelpKINode Title="MembrosDAO.Dispose method" Url="html/9f9dfb42-5a2c-ef7b-8d78-23eda42ac45f.htm" />
+  <HelpKINode Title="MembrosDAO.Finalize method" Url="html/a08c8ba7-c27d-71b7-d703-2d4c75c41d7d.htm" />
+  <HelpKINode Title="MembrosDAO.Inserir method" Url="html/7150074a-701a-6e87-0059-3982fb2170bd.htm" />
+  <HelpKINode Title="MembrosDAO.LocalizarPorID method" Url="html/05a633fe-6b8d-f432-bd66-e14237e7c9fb.htm" />
+  <HelpKINode Title="MembrosDAO.LocalizarPorNome method" Url="html/7ae4c80a-7c3f-2634-2299-64abc362f424.htm" />
+  <HelpKINode Title="MembrosDAO.LocalizarTodos method" Url="html/61d59631-ec5a-05d9-dace-942a4101e757.htm" />
+  <HelpKINode Title="MembrosDAO.MembrosDAO constructor" Url="html/a0e1fe7a-5b02-f1d2-e624-3fd31b25ca74.htm" />
+  <HelpKINode Title="MembrosDAO.sql field" Url="html/ea118f4f-20bc-f2e8-0410-c775c69ef919.htm" />
+  <HelpKINode Title="membrosID field" Url="html/788e9de7-9078-8a86-5dc5-fca5c21550b7.htm" />
+  <HelpKINode Title="modelo field" Url="html/6917dce7-2006-7568-bfc8-0163ac916495.htm" />
+  <HelpKINode Title="Negocio.BO namespace" Url="html/8d27a22a-90ce-2174-4c1d-805b461c734f.htm" />
+  <HelpKINode Title="Negocio.BO.Criptografar class" Url="html/6400c81f-ebad-81d8-56fc-a30676cf1845.htm" />
+  <HelpKINode Title="Negocio.BO.DepartamentoBO class" Url="html/9723a2f4-6d2f-73d7-d541-6fa27f7b77cf.htm" />
+  <HelpKINode Title="Negocio.BO.DocumentoBO class" Url="html/370a4e4d-5daf-e545-efd7-9df4c96d94c3.htm" />
+  <HelpKINode Title="Negocio.BO.EntidadeBO class" Url="html/d9eb1c1c-3ea8-30c8-d2be-803dfb7c78f8.htm" />
+  <HelpKINode Title="Negocio.BO.FuncionarioBO class" Url="html/a4c18b21-84c4-f956-ac46-8c177baeffa6.htm" />
+  <HelpKINode Title="Negocio.BO.ItemEntidadeDocumentoBo class" Url="html/8b2a8fb6-767c-05ab-95bd-cd390d087943.htm" />
+  <HelpKINode Title="Negocio.BO.ItemMembrosDocumentosBo class" Url="html/1701d7dc-67cf-eeb6-d7dc-da1fb7787a3e.htm" />
+  <HelpKINode Title="Negocio.BO.MembrosBO class" Url="html/e0ef2282-ea57-ef9e-9c7b-75b5b8511a9b.htm" />
+  <HelpKINode Title="Negocio.BO.PerfilBO class" Url="html/4dd233a8-4e2d-79a9-5f35-74956955e9d5.htm" />
+  <HelpKINode Title="Negocio.BO.TipoDocumentoBO class" Url="html/580fc266-33e6-0aa2-432c-3727753012bf.htm" />
+  <HelpKINode Title="Negocio.DAO namespace" Url="html/65529f27-6e5e-9bd1-edc4-09edf187fdc8.htm" />
+  <HelpKINode Title="Negocio.DAO.ConexaoBanco class" Url="html/f09ef7a1-32e6-4670-db34-09ea5a4cfaed.htm" />
+  <HelpKINode Title="Negocio.DAO.DepartamentoDAO class" Url="html/dd0105f6-f241-b17e-580b-d7ce4e879932.htm" />
+  <HelpKINode Title="Negocio.DAO.DocumentoDAO class" Url="html/f968109d-77bc-413d-48ea-2e9b68b2bbe9.htm" />
+  <HelpKINode Title="Negocio.DAO.EntidadeDAO class" Url="html/1cbdc279-0c8a-7b1c-93ac-6caa1a2a7920.htm" />
+  <HelpKINode Title="Negocio.DAO.FuncionarioDAO class" Url="html/d45c7b72-f833-7eb5-f5de-b3445868d0be.htm" />
+  <HelpKINode Title="Negocio.DAO.ItemEntidadeDocumentoDAO class" Url="html/57e612dc-d638-75b3-5aff-537295124172.htm" />
+  <HelpKINode Title="Negocio.DAO.ItemMembrosDocumentoDAO class" Url="html/7ce4d24f-4433-4446-8f50-a479b8adc792.htm" />
+  <HelpKINode Title="Negocio.DAO.MembrosDAO class" Url="html/c1d92287-54f8-c531-a0b4-1b07b1a108b1.htm" />
+  <HelpKINode Title="Negocio.DAO.PerfilDAO class" Url="html/e65c05e2-d110-6de4-8040-6898ad0b6cec.htm" />
+  <HelpKINode Title="Negocio.DAO.TipoDocumentoDAO class" Url="html/0915183b-4b50-abfa-724c-df054e1b63ed.htm" />
+  <HelpKINode Title="Negocio.Model namespace" Url="html/27b2c957-f7b8-bff7-2caa-c9136c521f37.htm" />
+  <HelpKINode Title="Negocio.Model.Departamento class" Url="html/d6a0a0d0-0fe0-320f-8332-2d39b5bffa2b.htm" />
+  <HelpKINode Title="Negocio.Model.Documento class" Url="html/8353d3b2-69a9-1c70-e05c-5138eb03b239.htm" />
+  <HelpKINode Title="Negocio.Model.Entidade class" Url="html/235575e4-a305-d9b0-a35f-7b72c2007cfa.htm" />
+  <HelpKINode Title="Negocio.Model.Funcionario class" Url="html/d26863d7-cb8a-afd6-bb75-ed70f6e6560f.htm" />
+  <HelpKINode Title="Negocio.Model.ItemEntidadeDocumentos class" Url="html/0dd9321c-522b-0423-f7d2-beea24767d45.htm" />
+  <HelpKINode Title="Negocio.Model.ItemMembrosDocumentos class" Url="html/cbafda1c-ffb6-8f8c-5e9e-b0f2ab4acf5a.htm" />
+  <HelpKINode Title="Negocio.Model.Membros class" Url="html/3dd9d023-d781-6331-3586-37742f5e5448.htm" />
+  <HelpKINode Title="Negocio.Model.Paginas enumeration" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Negocio.Model.Perfil class" Url="html/6aeb8197-b73b-6174-4009-77995c53df8b.htm" />
+  <HelpKINode Title="Negocio.Model.Status enumeration" Url="html/7a2f6542-0e9d-43ac-0096-bf5da43095bf.htm" />
+  <HelpKINode Title="Negocio.Model.TipoDocumento class" Url="html/948e254d-4945-e146-a49a-549de3828acf.htm" />
+  <HelpKINode Title="nome field">
+    <HelpKINode Title="Departamento.nome Field" Url="html/aef7828d-e4e6-9e26-f619-cd2950f9fe1a.htm" />
+    <HelpKINode Title="Entidade.nome Field" Url="html/3c66a070-df67-c566-57d3-0c0ce30ebc9a.htm" />
+    <HelpKINode Title="Funcionario.nome Field" Url="html/4c03d5a9-bbed-bf32-491e-b66da4c99240.htm" />
+    <HelpKINode Title="Membros.nome Field" Url="html/d5ba7b6c-f575-45f1-e757-f8aef43c5bea.htm" />
+    <HelpKINode Title="Perfil.nome Field" Url="html/b4fac3ef-f69e-c9ea-9f0a-58cc03410c45.htm" />
+    <HelpKINode Title="TipoDocumento.nome Field" Url="html/5ad606d5-e0ee-bfc1-3afc-55d7a9f3e63a.htm" />
+  </HelpKINode>
+  <HelpKINode Title="numero field">
+    <HelpKINode Title="Entidade.numero Field" Url="html/6c43e850-9292-f150-d3e6-6745067f58be.htm" />
+    <HelpKINode Title="Funcionario.numero Field" Url="html/1a4fd915-734a-8d85-cf0c-745658cbf6a3.htm" />
+    <HelpKINode Title="Membros.numero Field" Url="html/686cf876-8cbb-7b2a-3f69-f4c3d8932459.htm" />
+  </HelpKINode>
+  <HelpKINode Title="numeroDocumento field" Url="html/0b1f0012-b91c-7154-b8ce-2295f15db786.htm" />
+  <HelpKINode Title="objDepartamento field" Url="html/7a7f01ea-2c9e-cbf9-8cdc-f535b8779376.htm" />
+  <HelpKINode Title="objDepartamentoBO field" Url="html/9a8bea12-aa62-3862-f312-e07457be74f0.htm" />
+  <HelpKINode Title="objDepartamentoDao field" Url="html/7287eae3-8c1c-8d67-cf29-af90f0526ec2.htm" />
+  <HelpKINode Title="objDocumento field">
+    <HelpKINode Title="DocumentoBO.objDocumento Field" Url="html/e9aeb878-a2f6-87da-26ae-2dc525e04774.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.objDocumento Field" Url="html/cb80c577-0ec7-16ed-f4c8-359ede349bf4.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.objDocumento Field" Url="html/0264c4c5-c28f-d074-f0a7-2d654668787d.htm" />
+  </HelpKINode>
+  <HelpKINode Title="objDocumentoDao field" Url="html/43af92dd-2e64-35c8-12d0-86640bfc6417.htm" />
+  <HelpKINode Title="objEntidade field" Url="html/2f4a8356-9a87-9b95-83a3-c4538c197959.htm" />
+  <HelpKINode Title="objEntidadeBO field" Url="html/b59d5132-9823-6b24-ac6b-2c4e69a08394.htm" />
+  <HelpKINode Title="objEntidadeDao field" Url="html/cc5fb6f0-8984-f4e4-7aff-b941cf5608ad.htm" />
+  <HelpKINode Title="objFuncionarioBO field" Url="html/3ed5dde0-19ed-bc24-5eeb-dca36a841720.htm" />
+  <HelpKINode Title="objFuncionarioDao field" Url="html/01d8ad35-db32-f0d7-0e92-5c4580efe70e.htm" />
+  <HelpKINode Title="objFuncionarioDAO field" Url="html/83b26ba0-ec2f-edf0-0f62-c65dfd7b01e6.htm" />
+  <HelpKINode Title="objItemEntidadeDocumentoDao field" Url="html/5ed32730-8471-ef9d-1669-43c39b8097a0.htm" />
+  <HelpKINode Title="objItemMembrosDocumentoDao field" Url="html/30391401-d130-1987-8f67-fb0c4e5d8f3f.htm" />
+  <HelpKINode Title="objMembros field">
+    <HelpKINode Title="DocumentoDAO.objMembros Field" Url="html/e245d5da-9431-9c48-54b0-ef0fc40bb07b.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.objMembros Field" Url="html/0c7536ca-53f9-10f3-207b-c076678c65a2.htm" />
+  </HelpKINode>
+  <HelpKINode Title="objMembrosBO field" Url="html/cb463221-dfc2-118e-2296-d99d03ad08fc.htm" />
+  <HelpKINode Title="objMembrosDao field" Url="html/e9736d4c-5e60-d283-94fa-411deccce958.htm" />
+  <HelpKINode Title="objPerfil field" Url="html/7ae7b116-9c0a-7062-8390-3c66c26bcd46.htm" />
+  <HelpKINode Title="objPerfilBO field" Url="html/7fd523eb-272c-b6f3-da29-b0188ca9ee11.htm" />
+  <HelpKINode Title="objPerfilDao field" Url="html/8a1c4f7f-9cc4-01d3-6f41-35ab01a4fc06.htm" />
+  <HelpKINode Title="objTipoDocumentoDao field" Url="html/9fb6a01c-7fa2-0aeb-71a6-79ac078cd015.htm" />
+  <HelpKINode Title="Paginas enumeration" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="pai field">
+    <HelpKINode Title="Funcionario.pai Field" Url="html/0462893f-a49b-4acf-5e13-1c3a3efb1c6a.htm" />
+    <HelpKINode Title="Membros.pai Field" Url="html/7325b182-0c2e-b369-7a73-9c6742379162.htm" />
+  </HelpKINode>
+  <HelpKINode Title="paragrafo field" Url="html/675d23ae-52b2-7ea0-9bfb-c1d9d9e58e8e.htm" />
+  <HelpKINode Title="Perfil class">
+    <HelpKINode Title="Perfil Class" Url="html/6aeb8197-b73b-6174-4009-77995c53df8b.htm" />
+    <HelpKINode Title="about Perfil class" Url="html/6aeb8197-b73b-6174-4009-77995c53df8b.htm" />
+    <HelpKINode Title="constructor" Url="html/23a678d9-d7a1-024d-1dca-db83d780bbc3.htm" />
+    <HelpKINode Title="fields" Url="html/3527362b-3b67-d8c6-5380-affe50d62cdc.htm" />
+    <HelpKINode Title="methods" Url="html/c900e63a-b699-efca-c2b2-7f2149e9f23b.htm" />
+    <HelpKINode Title="properties" Url="html/25604198-b2b1-1874-20a5-0d243e946b08.htm" />
+  </HelpKINode>
+  <HelpKINode Title="perfil enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="Perfil field" Url="html/283bd2c1-0996-717e-bbbd-4e6ae2cf113f.htm" />
+  <HelpKINode Title="Perfil.alterar field" Url="html/394fb653-e86b-6a84-54c6-a2b6c7d901ad.htm" />
+  <HelpKINode Title="Perfil.descricao field" Url="html/570f6c1c-9d21-c99a-9419-15c6fb3e9bed.htm" />
+  <HelpKINode Title="Perfil.Dispose method" Url="html/7c26ecb3-bc76-e039-e797-d789b5f11730.htm" />
+  <HelpKINode Title="Perfil.excluir field" Url="html/9a68266c-4086-24fa-b685-7ef01b7ba17f.htm" />
+  <HelpKINode Title="Perfil.Finalize method" Url="html/ca700284-26dd-c45d-b418-13bd7a92933b.htm" />
+  <HelpKINode Title="Perfil.incluir field" Url="html/8adb8f28-0411-257b-124e-02c52161b1ba.htm" />
+  <HelpKINode Title="Perfil.nome field" Url="html/b4fac3ef-f69e-c9ea-9f0a-58cc03410c45.htm" />
+  <HelpKINode Title="Perfil.Perfil constructor" Url="html/23a678d9-d7a1-024d-1dca-db83d780bbc3.htm" />
+  <HelpKINode Title="Perfil.perfilID field" Url="html/45ec2be8-d711-8810-4854-11ffa738ddd6.htm" />
+  <HelpKINode Title="Perfil.pesquisar field" Url="html/521972ed-10e9-05d4-c081-7be113292581.htm" />
+  <HelpKINode Title="Perfil._Alterar property" Url="html/5b3cbe90-8f83-4265-1531-3f4c57961af6.htm" />
+  <HelpKINode Title="Perfil._Descricao property" Url="html/4e6a7f83-9eb5-0f00-dadb-c6a9b2949294.htm" />
+  <HelpKINode Title="Perfil._Excluir property" Url="html/61adcc50-283c-dac8-4a1e-dd438473d97a.htm" />
+  <HelpKINode Title="Perfil._Incluir property" Url="html/72629460-3532-64ff-934c-cd217e9e172f.htm" />
+  <HelpKINode Title="Perfil._Nome property" Url="html/e6679c6c-619e-2384-dae2-deb465204602.htm" />
+  <HelpKINode Title="Perfil._PerfilID property" Url="html/88f580ae-d798-dc33-8f55-d83be135a4ef.htm" />
+  <HelpKINode Title="Perfil._Pesquisar property" Url="html/8e7c7c9e-bc6b-4999-b179-e1555753c23b.htm" />
+  <HelpKINode Title="PerfilBO class">
+    <HelpKINode Title="PerfilBO Class" Url="html/4dd233a8-4e2d-79a9-5f35-74956955e9d5.htm" />
+    <HelpKINode Title="about PerfilBO class" Url="html/4dd233a8-4e2d-79a9-5f35-74956955e9d5.htm" />
+    <HelpKINode Title="constructor" Url="html/17fb8cf1-908a-695b-00fc-17a0f4ffc833.htm" />
+    <HelpKINode Title="fields" Url="html/b71f0704-20a8-3123-97df-65887452d59a.htm" />
+    <HelpKINode Title="methods" Url="html/1cd06ae7-5607-9c24-67af-8c72f2b46a11.htm" />
+  </HelpKINode>
+  <HelpKINode Title="PerfilBO.Apagar method" Url="html/6b366f05-ed1d-54c1-ba6c-77ba903fe09b.htm" />
+  <HelpKINode Title="PerfilBO.BuscaPorId method" Url="html/3a957976-be19-b1a7-68cd-80188017aebc.htm" />
+  <HelpKINode Title="PerfilBO.Buscar method" Url="html/425e85fb-61f8-1c82-3973-b5d9f79a7f9d.htm" />
+  <HelpKINode Title="PerfilBO.BuscarTodos method" Url="html/c3283123-4026-1dd7-526f-4def56d6d9cd.htm" />
+  <HelpKINode Title="PerfilBO.Dispose method" Url="html/43ada7dd-d943-b21e-8878-0ea387823bfc.htm" />
+  <HelpKINode Title="PerfilBO.Finalize method" Url="html/483ce402-7cfd-3546-f9d3-f568b4828c63.htm" />
+  <HelpKINode Title="PerfilBO.Gravar method" Url="html/0086e94e-4023-b607-360b-46b58ceea864.htm" />
+  <HelpKINode Title="PerfilBO.lista field" Url="html/a64931e0-5e57-4d62-664d-8c468f555479.htm" />
+  <HelpKINode Title="PerfilBO.objPerfil field" Url="html/7ae7b116-9c0a-7062-8390-3c66c26bcd46.htm" />
+  <HelpKINode Title="PerfilBO.objPerfilDao field" Url="html/8a1c4f7f-9cc4-01d3-6f41-35ab01a4fc06.htm" />
+  <HelpKINode Title="PerfilBO.PerfilBO constructor" Url="html/17fb8cf1-908a-695b-00fc-17a0f4ffc833.htm" />
+  <HelpKINode Title="PerfilDAO class">
+    <HelpKINode Title="PerfilDAO Class" Url="html/e65c05e2-d110-6de4-8040-6898ad0b6cec.htm" />
+    <HelpKINode Title="about PerfilDAO class" Url="html/e65c05e2-d110-6de4-8040-6898ad0b6cec.htm" />
+    <HelpKINode Title="constructor" Url="html/3a6ba3c4-737d-c7ae-a16e-84a3070e7215.htm" />
+    <HelpKINode Title="fields" Url="html/36f4120f-c697-a576-1d88-216d1e529957.htm" />
+    <HelpKINode Title="methods" Url="html/d2685ca9-62c1-dedd-39a3-c0a593a2a281.htm" />
+  </HelpKINode>
+  <HelpKINode Title="PerfilDAO field" Url="html/68dfc539-f794-daae-084d-103263cd6d8c.htm" />
+  <HelpKINode Title="PerfilDAO.Alterar method" Url="html/7d481682-a3e2-7b8e-243f-4f8ae422b24c.htm" />
+  <HelpKINode Title="PerfilDAO.Apagar method" Url="html/980de785-10de-543a-27b4-827643a36077.htm" />
+  <HelpKINode Title="PerfilDAO.comando field" Url="html/e163d92e-7894-5c4c-1c57-cbc74ddf97b0.htm" />
+  <HelpKINode Title="PerfilDAO.Dispose method" Url="html/f3779e38-e677-4cff-4da6-4e8a24865f2a.htm" />
+  <HelpKINode Title="PerfilDAO.Finalize method" Url="html/58c7f826-f677-0e7a-b8c4-63d36a29440a.htm" />
+  <HelpKINode Title="PerfilDAO.Inserir method" Url="html/df73a40e-3978-2b27-89eb-dbe9efc91968.htm" />
+  <HelpKINode Title="PerfilDAO.Localizar method" Url="html/f6f291a4-79e7-c0fa-27d7-61efd861ba8a.htm" />
+  <HelpKINode Title="PerfilDAO.LocalizarPorId method" Url="html/f80d4878-8fdb-a92a-9276-d02667bff6bd.htm" />
+  <HelpKINode Title="PerfilDAO.LocalizarTodos method" Url="html/9d15a8e0-48a9-c880-1b4a-7c34f9e1f792.htm" />
+  <HelpKINode Title="PerfilDAO.PerfilDAO constructor" Url="html/3a6ba3c4-737d-c7ae-a16e-84a3070e7215.htm" />
+  <HelpKINode Title="PerfilDAO.sql field" Url="html/31863559-0e0c-b14f-7df5-0a4e3de71a91.htm" />
+  <HelpKINode Title="perfilID field" Url="html/45ec2be8-d711-8810-4854-11ffa738ddd6.htm" />
+  <HelpKINode Title="pesquisar field" Url="html/521972ed-10e9-05d4-c081-7be113292581.htm" />
+  <HelpKINode Title="Recebido enumeration member" Url="html/7a2f6542-0e9d-43ac-0096-bf5da43095bf.htm" />
+  <HelpKINode Title="salario field" Url="html/82c27fac-169a-12cf-5cdc-ce1c66ae637c.htm" />
+  <HelpKINode Title="senha field" Url="html/dbdaf0eb-d704-29c9-1e94-646510f6dc1e.htm" />
+  <HelpKINode Title="sql field">
+    <HelpKINode Title="DepartamentoDAO.sql Field" Url="html/890bf226-3643-ae78-79bb-57c243e03f93.htm" />
+    <HelpKINode Title="DocumentoDAO.sql Field" Url="html/b518111d-bf5f-3418-e379-3616c77aa80e.htm" />
+    <HelpKINode Title="EntidadeDAO.sql Field" Url="html/b281d19f-ed8b-3250-e4f4-cfa22fd2c565.htm" />
+    <HelpKINode Title="FuncionarioDAO.sql Field" Url="html/0f398642-50ea-3d33-ba9a-acfc190d28d1.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO.sql Field" Url="html/6a6aad61-5caf-cfa5-8ea2-b907321f8507.htm" />
+    <HelpKINode Title="ItemMembrosDocumentoDAO.sql Field" Url="html/06fb59d3-fab2-c703-0fef-03ce4246111b.htm" />
+    <HelpKINode Title="MembrosDAO.sql Field" Url="html/ea118f4f-20bc-f2e8-0410-c775c69ef919.htm" />
+    <HelpKINode Title="PerfilDAO.sql Field" Url="html/31863559-0e0c-b14f-7df5-0a4e3de71a91.htm" />
+    <HelpKINode Title="TipoDocumentoDAO.sql Field" Url="html/7f3e49b1-db44-6b20-1932-1f031105713b.htm" />
+  </HelpKINode>
+  <HelpKINode Title="Status enumeration" Url="html/7a2f6542-0e9d-43ac-0096-bf5da43095bf.htm" />
+  <HelpKINode Title="telefone field">
+    <HelpKINode Title="Entidade.telefone Field" Url="html/18c17d88-5912-7887-a326-068dc37b2433.htm" />
+    <HelpKINode Title="Funcionario.telefone Field" Url="html/8dd27ed5-97d1-fa8f-408a-8c7c72cf3f63.htm" />
+    <HelpKINode Title="Membros.telefone Field" Url="html/3f4ea665-b7e2-8087-c7e9-4f55307efef4.htm" />
+  </HelpKINode>
+  <HelpKINode Title="texto field" Url="html/b394504f-52c8-ecf8-2a90-24790f071c0d.htm" />
+  <HelpKINode Title="TipoDocumento class">
+    <HelpKINode Title="TipoDocumento Class" Url="html/948e254d-4945-e146-a49a-549de3828acf.htm" />
+    <HelpKINode Title="about TipoDocumento class" Url="html/948e254d-4945-e146-a49a-549de3828acf.htm" />
+    <HelpKINode Title="constructor" Url="html/a0773e36-5be8-0fb5-f171-fa35f717305e.htm" />
+    <HelpKINode Title="fields" Url="html/5aefc91a-4d37-f626-4620-bd6a2fc5151f.htm" />
+    <HelpKINode Title="methods" Url="html/a5e41087-716f-5dea-a16d-f4a6da30e820.htm" />
+    <HelpKINode Title="properties" Url="html/acb5ebd6-6476-4308-a8e0-c9e5e9683a19.htm" />
+  </HelpKINode>
+  <HelpKINode Title="tipoDocumento enumeration member" Url="html/b8281dcb-1d83-8a3c-9ecd-6afe35ccf249.htm" />
+  <HelpKINode Title="tipoDocumento field" Url="html/17c7db4c-5f9c-6b8a-c172-662954261289.htm" />
+  <HelpKINode Title="TipoDocumento.Dispose method" Url="html/c5a813a5-a9a4-0199-b8ee-3f1faafe0aa4.htm" />
+  <HelpKINode Title="TipoDocumento.Finalize method" Url="html/3c8311be-a551-16af-8d47-2a69e17c8db6.htm" />
+  <HelpKINode Title="TipoDocumento.modelo field" Url="html/6917dce7-2006-7568-bfc8-0163ac916495.htm" />
+  <HelpKINode Title="TipoDocumento.nome field" Url="html/5ad606d5-e0ee-bfc1-3afc-55d7a9f3e63a.htm" />
+  <HelpKINode Title="TipoDocumento.TipoDocumento constructor" Url="html/a0773e36-5be8-0fb5-f171-fa35f717305e.htm" />
+  <HelpKINode Title="TipoDocumento.tipoDocumentoID field" Url="html/e8b1fbd0-60f6-6bda-6377-15a42c923733.htm" />
+  <HelpKINode Title="TipoDocumento._Modelo property" Url="html/27b46734-2767-fbc7-47b5-714547c2dede.htm" />
+  <HelpKINode Title="TipoDocumento._Nome property" Url="html/6a318e65-e361-7f0d-192a-4d92fe8155f8.htm" />
+  <HelpKINode Title="TipoDocumento._TipoDocumentoID property" Url="html/5593916f-a7c9-161f-240b-a41d22324fc1.htm" />
+  <HelpKINode Title="TipoDocumentoBO class">
+    <HelpKINode Title="TipoDocumentoBO Class" Url="html/580fc266-33e6-0aa2-432c-3727753012bf.htm" />
+    <HelpKINode Title="about TipoDocumentoBO class" Url="html/580fc266-33e6-0aa2-432c-3727753012bf.htm" />
+    <HelpKINode Title="constructor" Url="html/c612ca34-a071-f1af-6b59-ca502ad597f6.htm" />
+    <HelpKINode Title="fields" Url="html/0b063d2d-d514-ba32-6e5f-78b7f3ac131e.htm" />
+    <HelpKINode Title="methods" Url="html/3ec1db2e-bdf5-d6fc-36d0-12269cfc984d.htm" />
+  </HelpKINode>
+  <HelpKINode Title="TipoDocumentoBO.Apagar method" Url="html/1b80a716-8c2c-0229-331d-38756b13747b.htm" />
+  <HelpKINode Title="TipoDocumentoBO.Buscar method" Url="html/f616f736-a1d3-1010-5ecc-4a0d553e25d6.htm" />
+  <HelpKINode Title="TipoDocumentoBO.BuscarPorId method" Url="html/cdec05f1-f8e2-d448-52fa-0349a0f92336.htm" />
+  <HelpKINode Title="TipoDocumentoBO.BuscarTodos method" Url="html/bc82de68-b560-fa72-d10a-728afa5249e2.htm" />
+  <HelpKINode Title="TipoDocumentoBO.Dispose method" Url="html/4b0b1991-061e-3a50-0726-3aca5c54ee06.htm" />
+  <HelpKINode Title="TipoDocumentoBO.Finalize method" Url="html/dd7a43f7-e1f7-f73d-8b1b-d3aeca942d3a.htm" />
+  <HelpKINode Title="TipoDocumentoBO.Gravar method" Url="html/e04209b2-0d90-4cd1-f0fe-ea24a10f2c04.htm" />
+  <HelpKINode Title="TipoDocumentoBO.objTipoDocumentoDao field" Url="html/9fb6a01c-7fa2-0aeb-71a6-79ac078cd015.htm" />
+  <HelpKINode Title="TipoDocumentoBO.TipoDocumentoBO constructor" Url="html/c612ca34-a071-f1af-6b59-ca502ad597f6.htm" />
+  <HelpKINode Title="TipoDocumentoDAO class">
+    <HelpKINode Title="TipoDocumentoDAO Class" Url="html/0915183b-4b50-abfa-724c-df054e1b63ed.htm" />
+    <HelpKINode Title="about TipoDocumentoDAO class" Url="html/0915183b-4b50-abfa-724c-df054e1b63ed.htm" />
+    <HelpKINode Title="constructor" Url="html/447c4666-3947-4aca-66f8-bf6cd2df882d.htm" />
+    <HelpKINode Title="fields" Url="html/01392c29-3c81-f81b-f9b1-375a3c2808de.htm" />
+    <HelpKINode Title="methods" Url="html/6af01e28-1c9e-6453-c14a-97347c961641.htm" />
+  </HelpKINode>
+  <HelpKINode Title="TipoDocumentoDAO.Alterar method" Url="html/545aea31-618e-0cd5-a8ac-3a3aabe8ebd2.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.Apagar method" Url="html/274b8791-158d-a175-c5f0-577900568cd8.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.comando field" Url="html/6a2eaa68-8e28-8b1d-0df1-00f0ace666c5.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.Dispose method" Url="html/12f4cb0d-dad6-5587-2559-fca9d2fb67ae.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.Finalize method" Url="html/929c92f6-c9b9-257b-c216-a8c84fcd7efd.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.Inserir method" Url="html/4d4f8ed0-63a2-3206-9697-02ab2ba5da87.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.LocalizarPorID method" Url="html/f860d089-c36e-44b0-b272-9770f8340f9e.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.LocalizarPorNome method" Url="html/8f054e10-299c-09e2-dcb4-a2c3baf7f737.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.LocalizarTodos method" Url="html/729e2365-c771-09ce-5fdc-ee9180b6642e.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.sql field" Url="html/7f3e49b1-db44-6b20-1932-1f031105713b.htm" />
+  <HelpKINode Title="TipoDocumentoDAO.TipoDocumentoDAO constructor" Url="html/447c4666-3947-4aca-66f8-bf6cd2df882d.htm" />
+  <HelpKINode Title="tipoDocumentoID field" Url="html/e8b1fbd0-60f6-6bda-6377-15a42c923733.htm" />
+  <HelpKINode Title="tratamento field" Url="html/1ffe1bad-5b6c-5e5e-86d6-d73a68c131d3.htm" />
+  <HelpKINode Title="usuario field" Url="html/70cfc6ef-c9cd-74a8-b2f5-19dadcc6954a.htm" />
+  <HelpKINode Title="ValidaUsuario method" Url="html/d757b344-77e8-e99d-4a1f-0ebe6c138166.htm" />
+  <HelpKINode Title="_Alterar property" Url="html/5b3cbe90-8f83-4265-1531-3f4c57961af6.htm" />
+  <HelpKINode Title="_AnoDocumento property" Url="html/b399bce3-3bab-b143-1010-bfef7b225c77.htm" />
+  <HelpKINode Title="_Bairro property">
+    <HelpKINode Title="Entidade._Bairro Property " Url="html/51d51635-d910-97e3-2cba-e77c2ff7eaff.htm" />
+    <HelpKINode Title="Funcionario._Bairro Property " Url="html/62bebf99-56cf-d4e2-778f-6fc6eee0aa21.htm" />
+    <HelpKINode Title="Membros._Bairro Property " Url="html/ac81f104-9f34-db6d-a548-31270c659e22.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Cep property">
+    <HelpKINode Title="Entidade._Cep Property " Url="html/51082884-d326-5476-d73e-55b1386cfeae.htm" />
+    <HelpKINode Title="Funcionario._Cep Property " Url="html/40affffc-e3b5-6fba-0f5e-502f903bd311.htm" />
+    <HelpKINode Title="Membros._Cep Property " Url="html/ab184308-7300-15dd-f026-a57b89f63912.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_chave field" Url="html/83671889-f343-6836-b9b2-c2a96cb7bf6a.htm" />
+  <HelpKINode Title="_Cidade property">
+    <HelpKINode Title="Entidade._Cidade Property " Url="html/6b8e94bb-2056-e7d3-707e-5d88c0b81c27.htm" />
+    <HelpKINode Title="Funcionario._Cidade Property " Url="html/3f65eeb3-c941-bb98-166e-1bc8c65c6838.htm" />
+    <HelpKINode Title="Membros._Cidade Property " Url="html/02e6733d-8e97-f85a-1070-f393c34e9c53.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Cnpj property" Url="html/39371333-d30b-2c4d-1b90-80d61a86ea99.htm" />
+  <HelpKINode Title="_Conjugue property" Url="html/9ec374d5-b2c0-0199-8314-06d531554b25.htm" />
+  <HelpKINode Title="_Contato property" Url="html/f278a25e-3483-d945-a210-c84182b89456.htm" />
+  <HelpKINode Title="_Departamento property">
+    <HelpKINode Title="Documento._Departamento Property " Url="html/b8d31168-99d5-f110-1021-5230f8759169.htm" />
+    <HelpKINode Title="Funcionario._Departamento Property " Url="html/d5d1d5da-2f00-8082-95b5-78cd19f5f5ac.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_DepartamentoID property" Url="html/2c35b165-d429-9f95-3434-c95db9023273.htm" />
+  <HelpKINode Title="_Descricao property">
+    <HelpKINode Title="Departamento._Descricao Property " Url="html/c912ab7e-cee5-8ab7-cc87-0393112d9115.htm" />
+    <HelpKINode Title="Perfil._Descricao Property " Url="html/4e6a7f83-9eb5-0f00-dadb-c6a9b2949294.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Digitalizacao property" Url="html/b3c2c5f0-5abf-7838-bea8-dd893520a171.htm" />
+  <HelpKINode Title="_Documento field">
+    <HelpKINode Title="ItemEntidadeDocumentoBo._Documento Field" Url="html/715be0ec-975c-65f7-6625-f6d0d57c3c72.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentos._Documento Field" Url="html/34024b6d-ef43-73b8-5adc-70be638b1e3e.htm" />
+    <HelpKINode Title="ItemMembrosDocumentos._Documento Field" Url="html/b183d467-f2bb-2114-e228-5abbe48d9425.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo._Documento Field" Url="html/d5ec03f9-cc00-4f2d-9aba-b219a8d09dd4.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_DocumentoID property" Url="html/9b1cab48-13b7-eb6e-24fa-52feb0ae936b.htm" />
+  <HelpKINode Title="_DtCasamento property" Url="html/3a2adc98-8e9e-b092-0820-c7c36a15d9a3.htm" />
+  <HelpKINode Title="_DtNascimento property">
+    <HelpKINode Title="Funcionario._DtNascimento Property " Url="html/a5780984-8638-a90c-5f8d-ccb9d080fbc2.htm" />
+    <HelpKINode Title="Membros._DtNascimento Property " Url="html/d998fdaf-1050-d9d1-2639-94947359a1bc.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Email property">
+    <HelpKINode Title="Funcionario._Email Property " Url="html/09b06b7e-3572-6df8-b78b-e24d3ecff5bd.htm" />
+    <HelpKINode Title="Membros._Email Property " Url="html/1752dbc5-5e15-39c4-2223-a8207c48af21.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Entidade field">
+    <HelpKINode Title="ItemEntidadeDocumentoBo._Entidade Field" Url="html/4688ff27-0d99-be3d-91bc-aa8497389879.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentoDAO._Entidade Field" Url="html/f697cc32-78e0-2f02-5b10-1ee53e9548c6.htm" />
+    <HelpKINode Title="ItemEntidadeDocumentos._Entidade Field" Url="html/ed4225e7-d34b-f923-58ca-c3870b180f09.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_EntidadeID property" Url="html/56e76644-6b2c-efca-b658-c3499d0852ec.htm" />
+  <HelpKINode Title="_Estado property">
+    <HelpKINode Title="Entidade._Estado Property " Url="html/63eb5a50-a1b1-3f70-7ada-13c3f591561d.htm" />
+    <HelpKINode Title="Funcionario._Estado Property " Url="html/1297acec-2d53-f2e6-4750-bebbf259ba6b.htm" />
+    <HelpKINode Title="Membros._Estado Property " Url="html/a7d6b1b0-6eb5-1c62-11b1-06042ec2015a.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_EstadoCivil property">
+    <HelpKINode Title="Funcionario._EstadoCivil Property " Url="html/22d4de7b-6ba9-892e-8325-2579830e78de.htm" />
+    <HelpKINode Title="Membros._EstadoCivil Property " Url="html/d9ef11dd-85a2-16f7-0e50-f65e81caca36.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Excluir property" Url="html/61adcc50-283c-dac8-4a1e-dd438473d97a.htm" />
+  <HelpKINode Title="_FirmaTrabalho property" Url="html/7c1d4371-4bdf-ecb5-e3c0-8e070bf2e34a.htm" />
+  <HelpKINode Title="_Foto property">
+    <HelpKINode Title="Funcionario._Foto Property " Url="html/fec07dce-4c09-7f6b-0c80-f43f5582ead4.htm" />
+    <HelpKINode Title="Membros._Foto Property " Url="html/c8f8fddb-dbb8-5a06-1fa6-931fa9cbf79e.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Funcionario property" Url="html/e7e40792-207d-f963-997e-5cd3afd970e9.htm" />
+  <HelpKINode Title="_FuncionarioID property" Url="html/e09128a3-4215-0f2a-8acf-f5f0a47c471c.htm" />
+  <HelpKINode Title="_Incluir property" Url="html/72629460-3532-64ff-934c-cd217e9e172f.htm" />
+  <HelpKINode Title="_ItemEntidadeDocumentosID property" Url="html/9d15a2e1-4063-8da4-32ef-94aa5502d564.htm" />
+  <HelpKINode Title="_ItemMembrosDocumentosID property" Url="html/e14eb3ab-5d6c-534f-b7ce-aefe9833f597.htm" />
+  <HelpKINode Title="_ListaEntidade property" Url="html/d41e18d9-67de-4d90-d3c5-cd1cdee47123.htm" />
+  <HelpKINode Title="_ListaMembros property" Url="html/98107ef0-cf2a-321d-e6ce-b554c155b28c.htm" />
+  <HelpKINode Title="_Logradouro property">
+    <HelpKINode Title="Entidade._Logradouro Property " Url="html/11a5cf8b-220f-149c-1908-9b4e72b15ff1.htm" />
+    <HelpKINode Title="Funcionario._Logradouro Property " Url="html/527e10aa-213f-4dba-5c7f-6fd2c2f885b0.htm" />
+    <HelpKINode Title="Membros._Logradouro Property " Url="html/cbafa889-92b4-8032-9d59-9465116d6e2f.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Mae property">
+    <HelpKINode Title="Funcionario._Mae Property " Url="html/12bc7d74-332e-d2fc-c072-21bbf0e52c38.htm" />
+    <HelpKINode Title="Membros._Mae Property " Url="html/9180fffe-2a90-2a74-cbb2-56b44f0465f6.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Membros field">
+    <HelpKINode Title="ItemMembrosDocumentos._Membros Field" Url="html/24d169d2-7e1b-cb07-c918-56366b3036f8.htm" />
+    <HelpKINode Title="ItemMembrosDocumentosBo._Membros Field" Url="html/cf1553ea-7bdb-cffc-30d2-5b356f97abc3.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_MembrosID property" Url="html/76d39f85-668c-98f4-06ac-dd1d437975f2.htm" />
+  <HelpKINode Title="_Modelo property" Url="html/27b46734-2767-fbc7-47b5-714547c2dede.htm" />
+  <HelpKINode Title="_Nome property">
+    <HelpKINode Title="Departamento._Nome Property " Url="html/d92e17c3-91d4-24fe-1749-2e9cee28cceb.htm" />
+    <HelpKINode Title="Entidade._Nome Property " Url="html/628f5850-972f-6ac8-e70e-d9c29c906aef.htm" />
+    <HelpKINode Title="Funcionario._Nome Property " Url="html/f64685b6-0597-8bb2-1ff0-c0beaa7eb86a.htm" />
+    <HelpKINode Title="Membros._Nome Property " Url="html/64dcc5c3-658d-0a7d-1d58-5ac9316d8126.htm" />
+    <HelpKINode Title="Perfil._Nome Property " Url="html/e6679c6c-619e-2384-dae2-deb465204602.htm" />
+    <HelpKINode Title="TipoDocumento._Nome Property " Url="html/6a318e65-e361-7f0d-192a-4d92fe8155f8.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Numero property">
+    <HelpKINode Title="Entidade._Numero Property " Url="html/87bf3a07-ec1c-3d21-d5d5-f320099b9b9a.htm" />
+    <HelpKINode Title="Funcionario._Numero Property " Url="html/139d21ae-c115-46b6-09c1-3dfe174d5541.htm" />
+    <HelpKINode Title="Membros._Numero Property " Url="html/e761b4d8-0703-29c4-26e4-caf7dd974f49.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_NumeroDocumento property" Url="html/18038971-6a6e-5524-4e02-1791cc9afbd0.htm" />
+  <HelpKINode Title="_Pai property">
+    <HelpKINode Title="Funcionario._Pai Property " Url="html/7c9319a7-0665-9e91-294b-dd664b22320d.htm" />
+    <HelpKINode Title="Membros._Pai Property " Url="html/d29fba4e-40d7-deb0-1d39-cbc42876a351.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Paragrafo property" Url="html/3c2760e5-36d1-a5fa-00cf-c08820a18f3f.htm" />
+  <HelpKINode Title="_Perfil property" Url="html/256cc65d-a812-ff2f-a94b-50ccae3b15dd.htm" />
+  <HelpKINode Title="_PerfilID property" Url="html/88f580ae-d798-dc33-8f55-d83be135a4ef.htm" />
+  <HelpKINode Title="_Pesquisar property" Url="html/8e7c7c9e-bc6b-4999-b179-e1555753c23b.htm" />
+  <HelpKINode Title="_Salario property" Url="html/c624feb3-7bca-d790-26d8-329b9bdb199a.htm" />
+  <HelpKINode Title="_Senha property" Url="html/1f3fc663-7d19-b98a-d6dd-c3e2779204ba.htm" />
+  <HelpKINode Title="_Telefone property">
+    <HelpKINode Title="Entidade._Telefone Property " Url="html/8bf01681-b064-e974-0a0d-4a6b7c94f16f.htm" />
+    <HelpKINode Title="Funcionario._Telefone Property " Url="html/2d8ebfca-d0c3-2ca3-ae85-8f93a8caff83.htm" />
+    <HelpKINode Title="Membros._Telefone Property " Url="html/04b98eb1-4d66-dd62-447e-2d4c5e7b2999.htm" />
+  </HelpKINode>
+  <HelpKINode Title="_Texto property" Url="html/4b60bd85-27a5-4cf0-4d07-853cbe81eae0.htm" />
+  <HelpKINode Title="_TipoDocumento property" Url="html/4113480f-b099-ed99-ebdc-f531d3e7d7e0.htm" />
+  <HelpKINode Title="_TipoDocumentoID property" Url="html/5593916f-a7c9-161f-240b-a41d22324fc1.htm" />
+  <HelpKINode Title="_Tratamento property" Url="html/80530de5-8e8a-b673-d58f-869de8222d20.htm" />
+  <HelpKINode Title="_Usuario property" Url="html/9c02a5a7-29d8-5857-4f9c-d39dfcb4d645.htm" />
+</HelpKI>

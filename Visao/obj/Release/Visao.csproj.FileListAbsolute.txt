@@ -1,0 +1,10 @@
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\bin\Visao.dll.config
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\bin\Visao.dll
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\bin\Visao.pdb
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\bin\Negocio.dll
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\bin\Negocio.pdb
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\obj\Release\Visao.csprojResolveAssemblyReference.cache
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\obj\Release\RdlCompile.cache
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\obj\Release\RdlCompile.compiled
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\obj\Release\Visao.dll
+D:\Cesar\Documents\Uniron\TCC\Projeto\SIPAD\Visao\obj\Release\Visao.pdb

@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{E756CB19-4012-430E-B42D-485D1A31E6B5}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Negocio</RootNamespace>
+    <AssemblyName>Negocio</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <DocumentationFile>bin\Debug\Negocio.XML</DocumentationFile>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="BO\Criptografar.cs" />
+    <Compile Include="BO\DepartamentoBO.cs" />
+    <Compile Include="BO\DocumentoBO.cs" />
+    <Compile Include="BO\EntidadeBO.cs" />
+    <Compile Include="BO\FuncionarioBO.cs" />
+    <Compile Include="BO\ItemEntidadeDocumentoBo.cs" />
+    <Compile Include="BO\ItemMembrosDocumentosBo.cs" />
+    <Compile Include="BO\MembrosBO.cs" />
+    <Compile Include="BO\PerfilBO.cs" />
+    <Compile Include="BO\TipoDocumentoBO.cs" />
+    <Compile Include="DAO\ConexaoBanco.cs" />
+    <Compile Include="DAO\DepartamentoDAO.cs" />
+    <Compile Include="DAO\DocumentoDAO.cs" />
+    <Compile Include="DAO\EntidadeDAO.cs" />
+    <Compile Include="DAO\FuncionarioDAO.cs" />
+    <Compile Include="DAO\ItemEntidadeDocumentoDAO.cs" />
+    <Compile Include="DAO\ItemMembrosDocumentoDAO.cs" />
+    <Compile Include="DAO\MembrosDAO.cs" />
+    <Compile Include="DAO\PerfilDAO.cs" />
+    <Compile Include="DAO\TipoDocumentoDAO.cs" />
+    <Compile Include="Model\Departamento.cs" />
+    <Compile Include="Model\Documento.cs" />
+    <Compile Include="Model\Entidade.cs" />
+    <Compile Include="Model\Funcionario.cs" />
+    <Compile Include="Model\ItemEntidadeDocumentos.cs" />
+    <Compile Include="Model\ItemMembrosDocumentos.cs" />
+    <Compile Include="Model\Membros.cs" />
+    <Compile Include="Model\Paginas.cs" />
+    <Compile Include="Model\Perfil.cs" />
+    <Compile Include="Model\Status.cs" />
+    <Compile Include="Model\TipoDocumento.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>
